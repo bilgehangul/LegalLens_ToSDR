@@ -1,0 +1,43 @@
+{
+  "run_id": "v4_e2b-ft-tosdr_1113_1504",
+  "arm": "zero_shot",
+  "model": "gemma4-2b-v4ft-tosdr_only-vllm",
+  "provider": "vllm",
+  "prompt": "prompts/stage_a/v4_extract.txt",
+  "chunking": "legal_structure",
+  "split": "data/evaluation_set/test.parquet",
+  "documents": 73,
+  "services": 25,
+  "v4_manifest_parity": {
+    "pass": true,
+    "message": "V4 PASS: 73 chunks all accounted for (71 candidates, 2 failure)"
+  },
+  "v16_yield": {
+    "pass": true,
+    "message": "V16 PASS: 2671 candidates from 73 chunks, 2 failures (2.7%)"
+  },
+  "chunks": 73,
+  "candidates": 2671,
+  "parse_failures": 2,
+  "empty_but_valid": 0,
+  "short_titles": 269,
+  "candidates_per_chunk": 36.59,
+  "quote_verified": 2421,
+  "unparsed_judgments": 0,
+  "wall_clock_s": 531.9,
+  "output_cap": 16384,
+  "truncated_responses": 13,
+  "partial_chunks": 15,
+  "first_object_only_chunks": 0,
+  "blocked_responses": 0,
+  "context_overflow": 0,
+  "output_cap_clipped_by_window": 0,
+  "objects_dropped_missing_keys": 0,
+  "malformed_json_objects_skipped": 0,
+  "finish_reasons": {
+    "length": 13,
+    "stop": 60
+  },
+  "raw_responses_file": "raw_responses.jsonl",
+  "replayed_from_raw_responses": 0
+}

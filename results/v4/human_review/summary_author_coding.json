@@ -1,0 +1,183 @@
+{
+ "coding": "Coding stated by the reviewer on 2026-11-15, used for all four decks:\n  accept  = both sides describe the same clause and give the same judgment\n  decline = both sides describe the same clause but the judgment differs\n  unsure  = the two sides do not describe the same clause (not a match)\nSo a pair is a real match when the decision is accept or decline.\nNine cards of set_A_matches carry a note saying the pair is on a different topic while the\ndecision is accept or decline. The reviewer confirmed on 2026-11-15 that these are\nmismatches, so they are counted as unsure (OVERRIDES below).",
+ "sets": {
+  "A": {
+   "run": "v4_31b-ft-tosdr_1113_1719",
+   "matches": {
+    "n_cards": 383,
+    "accept": 281,
+    "decline": 80,
+    "unsure": 22,
+    "n_overridden_to_unsure": 9,
+    "real_match": {
+     "k": 361,
+     "n": 383,
+     "share": 0.9425587467362925,
+     "lo": 0.9145640250388931,
+     "hi": 0.9617639698465354
+    },
+    "same_judgment_among_real": {
+     "k": 281,
+     "n": 361,
+     "share": 0.778393351800554,
+     "lo": 0.7327440282448064,
+     "hi": 0.8181802022862333
+    },
+    "same_grade_label_among_real": {
+     "k": 265,
+     "n": 361,
+     "share": 0.7340720221606648,
+     "lo": 0.6862040765341392,
+     "hi": 0.7770108237631032
+    },
+    "by_tier": {
+     "1": {
+      "k": 323,
+      "n": 344,
+      "share": 0.938953488372093,
+      "lo": 0.9084831032896071,
+      "hi": 0.9597285267192822
+     },
+     "2": {
+      "k": 31,
+      "n": 31,
+      "share": 1.0,
+      "lo": 0.889744602991977,
+      "hi": 1.0
+     },
+     "3": {
+      "k": 7,
+      "n": 8,
+      "share": 0.875,
+      "lo": 0.5291118149439162,
+      "hi": 0.9775825088000281
+     }
+    }
+   },
+   "missed": {
+    "n_cards": 60,
+    "accept": 11,
+    "decline": 0,
+    "unsure": 49,
+    "n_overridden_to_unsure": 0,
+    "real_match": {
+     "k": 11,
+     "n": 60,
+     "share": 0.18333333333333332,
+     "lo": 0.10557796842900966,
+     "hi": 0.2991975384926676
+    },
+    "same_judgment_among_real": {
+     "k": 11,
+     "n": 11,
+     "share": 1.0,
+     "lo": 0.7411670300055737,
+     "hi": 1.0
+    },
+    "same_grade_label_among_real": {
+     "k": 11,
+     "n": 11,
+     "share": 1.0,
+     "lo": 0.7411670300055737,
+     "hi": 1.0
+    }
+   },
+   "coverage": {
+    "matcher": 0.5494978479196556,
+    "confirmed_matches_only": 0.5179340028694405,
+    "estimate_with_missed": 0.6005260640841702,
+    "n_unmatched_present": 314,
+    "note": "estimate_with_missed scales the missed-sample share to all unmatched present points; the sample shows only the nearest finding per point, so it is a lower bound on misses"
+   }
+  },
+  "B": {
+   "run": "v4_31b-zs_1113_0113",
+   "matches": {
+    "n_cards": 254,
+    "accept": 140,
+    "decline": 105,
+    "unsure": 9,
+    "n_overridden_to_unsure": 0,
+    "real_match": {
+     "k": 245,
+     "n": 254,
+     "share": 0.9645669291338582,
+     "lo": 0.9340425808155676,
+     "hi": 0.9812485481748586
+    },
+    "same_judgment_among_real": {
+     "k": 140,
+     "n": 245,
+     "share": 0.5714285714285714,
+     "lo": 0.5088295809421913,
+     "hi": 0.6318222226493312
+    },
+    "same_grade_label_among_real": {
+     "k": 128,
+     "n": 245,
+     "share": 0.5224489795918368,
+     "lo": 0.46004048910474904,
+     "hi": 0.5841643634525867
+    },
+    "by_tier": {
+     "1": {
+      "k": 204,
+      "n": 213,
+      "share": 0.9577464788732394,
+      "lo": 0.9216609540108868,
+      "hi": 0.9776135712852535
+     },
+     "2": {
+      "k": 26,
+      "n": 26,
+      "share": 1.0,
+      "lo": 0.871271076371412,
+      "hi": 1.0
+     },
+     "3": {
+      "k": 15,
+      "n": 15,
+      "share": 1.0,
+      "lo": 0.7961166964035129,
+      "hi": 1.0
+     }
+    }
+   },
+   "missed": {
+    "n_cards": 60,
+    "accept": 2,
+    "decline": 10,
+    "unsure": 48,
+    "n_overridden_to_unsure": 0,
+    "real_match": {
+     "k": 12,
+     "n": 60,
+     "share": 0.2,
+     "lo": 0.1182850527328094,
+     "hi": 0.31781805908772687
+    },
+    "same_judgment_among_real": {
+     "k": 2,
+     "n": 12,
+     "share": 0.16666666666666666,
+     "lo": 0.04696514175692082,
+     "hi": 0.4480308646118111
+    },
+    "same_grade_label_among_real": {
+     "k": 2,
+     "n": 12,
+     "share": 0.16666666666666666,
+     "lo": 0.04696514175692082,
+     "hi": 0.4480308646118111
+    }
+   },
+   "coverage": {
+    "matcher": 0.36441893830703015,
+    "confirmed_matches_only": 0.351506456241033,
+    "estimate_with_missed": 0.478622668579627,
+    "n_unmatched_present": 443,
+    "note": "estimate_with_missed scales the missed-sample share to all unmatched present points; the sample shows only the nearest finding per point, so it is a lower bound on misses"
+   }
+  }
+ }
+}

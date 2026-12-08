@@ -1,0 +1,697 @@
+{"service": "pexgle", "point_id": 6425, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 6431, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 6429, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 6432, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 6423, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "pexgle", "point_id": 20199, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "pexgle", "point_id": 20197, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20195, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20200, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20206, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20214, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20212, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20203, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20211, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20210, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20209, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20207, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20205, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20202, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20201, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20219, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20216, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "pexgle", "point_id": 20217, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20218, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20208, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20215, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20213, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 20204, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "pexgle", "point_id": 20196, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "pexgle", "point_id": 20198, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 20220, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "pexgle", "point_id": 6424, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "pexgle", "point_id": 6427, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31671, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31651, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31653, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "forbes", "point_id": 31655, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31658, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31656, "truth": "good", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "forbes", "point_id": 31652, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "forbes", "point_id": 31659, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31663, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31665, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31660, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31668, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31674, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31664, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31672, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31670, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "forbes", "point_id": 31667, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "forbes", "point_id": 31661, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31673, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31654, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31650, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "forbes", "point_id": 31657, "truth": "good", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "forbes", "point_id": 31666, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 19713, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 20941, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 20942, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 20943, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 39435, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 65747, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 72942, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 75628, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75632, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75635, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75653, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75658, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75655, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 75656, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75667, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75671, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75675, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 75680, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 75642, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 144239, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 75637, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 192317, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 197095, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 204773, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 233204, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 237259, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 240403, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 257959, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 304999, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 161564, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 106433, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 122668, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 117532, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 103193, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 156710, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 247709, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 266306, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 267970, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 292023, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 295279, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 5542, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 20940, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 19712, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 68684, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 200780, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 75629, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 75624, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75678, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75679, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75654, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75676, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 181511, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "apple services", "point_id": 75661, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "apple services", "point_id": 67814, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 71286, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "apple services", "point_id": 306604, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6796, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crowdmark", "point_id": 6815, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6817, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crowdmark", "point_id": 6818, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crowdmark", "point_id": 6816, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6819, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6805, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crowdmark", "point_id": 6801, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6800, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crowdmark", "point_id": 6814, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6810, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6799, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6802, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6812, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "crowdmark", "point_id": 6806, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6808, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6804, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6803, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crowdmark", "point_id": 6809, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "nextdns", "point_id": 13295, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "nextdns", "point_id": 8271, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "nextdns", "point_id": 8270, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "nextdns", "point_id": 14200, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "nextdns", "point_id": 22510, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13224, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "orchid vpn", "point_id": 13225, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "orchid vpn", "point_id": 13229, "truth": "good", "named": "bad", "anon": "good", "named_raw": "bad", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13232, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13227, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13226, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13230, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "orchid vpn", "point_id": 13236, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13238, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 13237, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "orchid vpn", "point_id": 13231, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "orchid vpn", "point_id": 13228, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 15496, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "orchid vpn", "point_id": 15495, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "orchid vpn", "point_id": 15494, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "orchid vpn", "point_id": 15209, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8678, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "sparknotes", "point_id": 8679, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8690, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "sparknotes", "point_id": 8682, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8684, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8691, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8694, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "sparknotes", "point_id": 8687, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8686, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8683, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8688, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8696, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8692, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8689, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8699, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8700, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "sparknotes", "point_id": 8695, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8698, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "sparknotes", "point_id": 8680, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "sparknotes", "point_id": 8685, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "sparknotes", "point_id": 8693, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21641, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21638, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "instabridge", "point_id": 21633, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21635, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21649, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "instabridge", "point_id": 21647, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "instabridge", "point_id": 21653, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "instabridge", "point_id": 21648, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "instabridge", "point_id": 21645, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21650, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21654, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "instabridge", "point_id": 21636, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21655, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21644, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "instabridge", "point_id": 21660, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14930, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14925, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14927, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14931, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14990, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14924, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14946, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14938, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14937, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14945, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14962, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14967, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14968, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14970, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14972, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14974, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14976, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 14977, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14973, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14978, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14979, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14981, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14983, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 14975, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 14980, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 15012, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14985, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14996, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14989, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14986, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14987, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 14988, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 15004, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 15005, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 15008, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 14998, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 15011, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 15006, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 15001, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 15009, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14999, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 15007, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 15010, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 15013, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 15003, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 15002, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14984, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14966, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 27732, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 32517, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14936, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14964, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "cisco", "point_id": 14963, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14969, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "cisco", "point_id": 14993, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14982, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 15014, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "cisco", "point_id": 14994, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16768, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16771, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16763, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16765, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16772, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16774, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "Bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16775, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16777, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16778, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16781, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16784, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16786, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16790, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16791, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16794, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16793, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16797, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16804, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16798, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16799, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16800, "truth": "bad", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16766, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16773, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16788, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16815, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16807, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16802, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16806, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16805, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16776, "truth": "blocker", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16789, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16795, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16796, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16780, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16783, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16779, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16785, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16811, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16812, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16814, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16819, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16813, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16816, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16818, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16820, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16769, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16770, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16808, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16809, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16792, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16803, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16801, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16764, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16767, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16787, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16782, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "crain's chicago business", "point_id": 16810, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "crain's chicago business", "point_id": 16817, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "crain's chicago business", "point_id": 16821, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15158, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "alan thomson simulation", "point_id": 15149, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15148, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15155, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15154, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15152, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15156, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15160, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15150, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15141, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15144, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15164, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15139, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15142, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15147, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "alan thomson simulation", "point_id": 15153, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15162, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15165, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "alan thomson simulation", "point_id": 15157, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15166, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15621, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15627, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15625, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "alan thomson simulation", "point_id": 15159, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15624, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "alan thomson simulation", "point_id": 15622, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15623, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 26471, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15163, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "alan thomson simulation", "point_id": 15143, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "alan thomson simulation", "point_id": 15140, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "alan thomson simulation", "point_id": 15161, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 17236, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17237, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17241, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17257, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17258, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17259, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 17231, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17234, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17255, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17253, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 17235, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17245, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17228, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 17229, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17233, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 17240, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17244, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17247, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17248, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17249, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17251, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "expressvpn", "point_id": 17252, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 17254, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 23090, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 23088, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 23089, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17238, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17239, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "expressvpn", "point_id": 17250, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "expressvpn", "point_id": 35697, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 876, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 1015, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 1048, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 1347, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "Bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 965, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 1329, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20049, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20064, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20055, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20039, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20051, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20052, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20046, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20043, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20048, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20045, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20041, "truth": "neutral", "named": "good", "anon": "bad", "named_raw": "good", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20042, "truth": "good", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20065, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20066, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20056, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20054, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20059, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20060, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20067, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20063, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20073, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20074, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20072, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20070, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20040, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20069, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20058, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20044, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20053, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "tumblr", "point_id": 20071, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20047, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20062, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 26946, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 26944, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 26943, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 26948, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20057, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20061, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 20068, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 1254, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 681, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 20050, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "tumblr", "point_id": 35050, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 35047, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 35048, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "tumblr", "point_id": 35051, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "vpn.ac", "point_id": 19943, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19416, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "vpn.ac", "point_id": 19414, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19426, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19421, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "vpn.ac", "point_id": 19415, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19423, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "vpn.ac", "point_id": 19425, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "vpn.ac", "point_id": 19418, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19419, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19424, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19427, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19428, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19420, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "vpn.ac", "point_id": 19422, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "vpn.ac", "point_id": 19944, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 20541, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 20542, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 20546, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 20543, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "doctolib", "point_id": 20549, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 20550, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 20544, "truth": "neutral", "named": "good", "anon": "bad", "named_raw": "good", "anon_raw": "bad"}
+{"service": "doctolib", "point_id": 20545, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 23331, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23337, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "doctolib", "point_id": 23330, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23329, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23328, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23336, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 23335, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23332, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23333, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "doctolib", "point_id": 23339, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23334, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "doctolib", "point_id": 23338, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "chapril", "point_id": 19554, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "chapril", "point_id": 19566, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19556, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "chapril", "point_id": 19562, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19553, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19563, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "chapril", "point_id": 19559, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "chapril", "point_id": 19557, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "chapril", "point_id": 19564, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19558, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19561, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19565, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19567, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "chapril", "point_id": 19568, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "chapril", "point_id": 19607, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19606, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "chapril", "point_id": 19552, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "google analytics", "point_id": 20013, "truth": "neutral", "named": "good", "anon": "bad", "named_raw": "good", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20017, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20023, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20021, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20022, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20015, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "google analytics", "point_id": 20019, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20016, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20033, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "google analytics", "point_id": 20031, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "google analytics", "point_id": 20030, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "google analytics", "point_id": 20012, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20027, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "google analytics", "point_id": 20024, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20032, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20025, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "google analytics", "point_id": 20029, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20020, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "google analytics", "point_id": 20026, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20014, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "google analytics", "point_id": 20028, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "askfm", "point_id": 5406, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "askfm", "point_id": 5390, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5415, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "askfm", "point_id": 5389, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "askfm", "point_id": 5412, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5410, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5391, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5394, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5398, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5399, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "askfm", "point_id": 5413, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5414, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5392, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5396, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5400, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5401, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5402, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5403, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5395, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5407, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5397, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5405, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "askfm", "point_id": 5409, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "askfm", "point_id": 5393, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5404, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "askfm", "point_id": 5411, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 5661, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "fur affinity", "point_id": 5666, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "fur affinity", "point_id": 5673, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "fur affinity", "point_id": 5662, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 5664, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 5663, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "Bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 5677, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 5675, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "fur affinity", "point_id": 8726, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 8725, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "fur affinity", "point_id": 8730, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "fur affinity", "point_id": 8728, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 8724, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "fur affinity", "point_id": 8731, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 8722, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "fur affinity", "point_id": 8729, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 8721, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "fur affinity", "point_id": 8720, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "fur affinity", "point_id": 8727, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "fur affinity", "point_id": 8723, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "privacy guides", "point_id": 25388, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 26868, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 26867, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "privacy guides", "point_id": 28544, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28534, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28533, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28532, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28540, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "privacy guides", "point_id": 28536, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "privacy guides", "point_id": 28542, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28539, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28538, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28545, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "privacy guides", "point_id": 28541, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "privacy guides", "point_id": 28543, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28547, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28535, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "privacy guides", "point_id": 28546, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "privacy guides", "point_id": 26869, "truth": "good", "named": "good", "anon": "bad", "named_raw": "good", "anon_raw": "bad"}
+{"service": "privacy guides", "point_id": 28537, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29093, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29089, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29091, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "moodle", "point_id": 29092, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "moodle", "point_id": 29090, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "moodle", "point_id": 29125, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29213, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "moodle", "point_id": 29193, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29197, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29199, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29215, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29214, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29216, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29217, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29223, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29228, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29437, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29192, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "moodle", "point_id": 29087, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29119, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29120, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "moodle", "point_id": 29124, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 4241, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 5201, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 5208, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 5205, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 5209, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 7392, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 5210, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 5203, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 5204, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 5207, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 24015, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 7709, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 24005, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 24007, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 24016, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 24011, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 5197, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 5198, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 24014, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 24017, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 24009, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 24012, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 24008, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 24013, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "atlassian", "point_id": 5202, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "atlassian", "point_id": 7391, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "atlassian", "point_id": 5200, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 14832, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14831, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14833, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14843, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 10233, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10226, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10229, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10231, "truth": "blocker", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10227, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10239, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 10235, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 10240, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 10237, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 10234, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 10243, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10232, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10230, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10236, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 10244, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10241, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 10283, "truth": "neutral", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 8383, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 8483, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 8486, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 8487, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14844, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 14841, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14838, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14837, "truth": "good", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14836, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14842, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14840, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 14834, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 8485, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 10242, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 8484, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "bandcamp", "point_id": 8488, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 10282, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 14839, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "bandcamp", "point_id": 14835, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "bandcamp", "point_id": 10291, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 28060, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "leetify", "point_id": 28061, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "Bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 28056, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 28356, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 28355, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 29870, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 29872, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 29873, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 29875, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 29877, "truth": "neutral", "named": "neutral", "anon": "good", "named_raw": "neutral", "anon_raw": "good"}
+{"service": "leetify", "point_id": 29878, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "leetify", "point_id": 29871, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 28589, "truth": "neutral", "named": "good", "anon": "bad", "named_raw": "good", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 29874, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 28057, "truth": "neutral", "named": "good", "anon": "neutral", "named_raw": "good", "anon_raw": "neutral"}
+{"service": "leetify", "point_id": 28588, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 43189, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 109055, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 186529, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 273811, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 318355, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 298667, "truth": "bad", "named": "neutral", "anon": "bad", "named_raw": "neutral", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 206958, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "leetify", "point_id": 266232, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "leetify", "point_id": 147338, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "leetify", "point_id": 303544, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "leetify", "point_id": 318357, "truth": "bad", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21356, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21358, "truth": "neutral", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21355, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21357, "truth": "good", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21362, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "10minutemail", "point_id": 21364, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21371, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "10minutemail", "point_id": 21370, "truth": "good", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "10minutemail", "point_id": 21361, "truth": "neutral", "named": "neutral", "anon": "neutral", "named_raw": "neutral", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21368, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21367, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21366, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21365, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21363, "truth": "bad", "named": "bad", "anon": "neutral", "named_raw": "bad", "anon_raw": "neutral"}
+{"service": "10minutemail", "point_id": 21359, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21373, "truth": "neutral", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21375, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21360, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21374, "truth": "neutral", "named": "good", "anon": "good", "named_raw": "good", "anon_raw": "good"}
+{"service": "10minutemail", "point_id": 21369, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}
+{"service": "10minutemail", "point_id": 21372, "truth": "bad", "named": "bad", "anon": "bad", "named_raw": "bad", "anon_raw": "bad"}

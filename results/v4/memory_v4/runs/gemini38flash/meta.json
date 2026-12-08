@@ -1,0 +1,17 @@
+{
+ "model_config": "v4/models/api_gemini38_flash.yaml",
+ "max_tokens": 4096,
+ "seed": 20261117,
+ "n_services": 25,
+ "n_points": 697,
+ "n_items": 197,
+ "usage": {
+  "model": "gemini-3.8-flash",
+  "n_calls": 1839,
+  "prompt_tokens": 177475,
+  "completion_tokens": 7957,
+  "reasoning_tokens": 447885,
+  "transport_errors": 0,
+  "is_reasoning": true
+ }
+}

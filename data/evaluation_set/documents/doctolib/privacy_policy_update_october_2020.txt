@@ -1,0 +1,205 @@
+Vous êtes professionnel de santé ?Besoin d'aide ?Se connecterGérer mes RDV 
+ À propos de nous 
+ Nos investisseurs 
+ Carrières 
+ Presse 
+ RetourPolitique de protection des données à caractère personnel - Version octobre 2020 PRÉAMBULE Les informations qui touchent à notre santé sont personnelles.
+À ce titre, elles doivent être protégées avec le plus grand soin.
+ 
+ Le respect de la vie privée est un droit fondamental et l’une des valeurs essentielles de Doctolib. 
+ Doctolib s’engage à respecter la réglementation française et européenne sur la protection des données personnelles, en particulier le Règlement (UE) général sur la protection des données du 27 avril 2016 (“RGPD”) et la Loi Informatique et Libertés du 6 janvier 1978 modifiée (“LIL”). 
+ Nous travaillons avec les autorités en charge de la protection des données, au niveau européen et pour chaque pays où nous sommes implantés, avec les acteurs publics responsables de l’organisation du système de santé, ainsi qu’avec l’ensemble des représentants des patients, des professionnels et des établissements de santé, pour nous assurer que nous respectons l’intégralité de nos obligations légales en matière de protection des données personnelles de santé. 
+ Doctolib dispose d’une équipe dédiée à la protection des données à caractère personnel, incluant notamment un Délégué à la Protection des Données déclaré auprès de la CNIL, une équipe de sécurité, une équipe juridique et des ingénieurs spécialisés en protection des données. 
+ Les données à caractère personnel (y compris de santé) des patients qui utilisent les services de Doctolib sont hébergées par un hébergeur d'infrastructure physique et infogéreur ayant reçu la certification HDS (Hébergeur de Données de Santé).
+ 
+ Pour plus d’informations sur les engagements pris par Doctolib pour protéger les données à caractère personnel de santé des ses utilisateurs, vous pouvez consulter notre Charte de protection des données à destination des patients ainsi que celle à destination des professionnels de santé. DÉFINITIONS Les termes utilisés dans la présente Politique de protection des données à caractère personnel (ci-après “Politique”) avec des majuscules ont été définis ici. OBJET DE LA PRÉSENTE POLITIQUE Par la présente Politique, Doctolib informe les Utilisateurs de la manière dont Doctolib et les Acteurs de Santé traitent leurs Données à caractère personnel. 
+Elle s’applique à tous les Utilisateurs de la Plateforme Doctolib. ORIGINE DES DONNEES A CARACTERE PERSONNEL Les Utilisateurs sont informés des finalités pour lesquelles leurs Données à caractère personnel sont collectées via (i) les informations mentionnées dans les différents formulaires en ligne de collecte de données .
+(ii) la Politique sur les Cookies et (iii) la présente Politique de protection des données à caractère personnel. 1.
+Les Données à caractère personnel collectées auprès de l'Utilisateur Toutes les Données à caractère personnel concernant les Utilisateurs et/ou leurs Proches sont collectées auprès de ces derniers par (i) Doctolib lors de la création de leurs Comptes Utilisateur ou via les formulaires ou autre documents qu’ils complètent dans le cadre de l’utilisation des Services.
+ou par (ii) les Acteurs de Santé, Abonnés Doctolib, lors de la Prise de rendez-vous en ligne et plus généralement dans le cadre de toute consultation ou suivi du Patient. 2.
+Les Données à caractère personnel que Doctolib collecte automatiquement lors de l’utilisation des Services .
+ Doctolib recueille automatiquement, en recourant notamment à des Cookies, des Données à caractère personnel lors de l’Utilisation par les Utilisateurs des Services. IDENTITÉ DES RESPONSABLES DE TRAITEMENT Le responsable du traitement est, au sens du RGPD, la personne qui détermine les moyens et les finalités du traitement.
+Le sous-traitant est une personne traitant des données à caractère personnel pour le compte du responsable du traitement.
+Il agit sous l’autorité du responsable du traitement et sur instruction de celui-ci. 
+ En fonction des Données à caractère personnel traitées, Doctolib est susceptible d’agir en qualité de Responsable de traitement ou de Sous-traitant pour le compte des Acteurs de santé.
+ 
+ Doctolib est Responsable de traitement des Données à caractère personnel des Utilisateurs recueillies dans le cadre de la création et gestion du Compte Utilisateur, de leur navigation sur le Site et de leur utilisation de la Plateforme Doctolib.
+ 
+ Les Acteurs de santé, Abonnés des Services, sont Responsables de traitement des Données à caractère personnel recueillies dans le cadre de toute consultation ou suivi du Patient.
+Doctolib intervient alors en tant que Sous-traitant.
+ 
+ Qu’elle soit responsable de traitement ou sous-traitant, Doctolib prend les mesures propres à assurer la protection et la confidentialité des Données à caractère personnel qu’elle détient ou qu’elle traite dans le respect des dispositions du RGPD et des législations nationales.
+ FINALITÉS ET TRAITEMENTS DES DONNEES A CARACTERE PERSONNEL COLLECTEES 1.
+Nécessité de la collecte Lors de son utilisation de la Plateforme, l’Utilisateur communique à Doctolib certaines Données à caractère personnel nécessaires à la fourniture du Service demandé.
+Si l’Utilisateur ne souhaite pas communiquer les informations qui lui sont demandées, ou s’oppose à leur utilisation par Doctolib, il se peut que l’Utilisateur ne puisse pas accéder à certaines parties du Site ou des Services et que Doctolib soit dans l’impossibilité de répondre à sa demande. 2.
+Durées de conservation Toutes les Données à caractère personnel collectées sont traitées et conservées pour une durée limitée en fonction de la finalité du traitement et de la législation applicable aux Services. 
+ Doctolib détermine les durées de conservation des Données à caractère personnel uniquement en sa qualité de Responsable de Traitement.
+Dans le cadre des traitements effectués en qualité de Sous-traitant, Doctolib agit uniquement sur instruction des Responsables de Traitement et ne détermine pas elle-même la durée de conservation des Données à caractère personnel. 
+ Pour toute question ou précision sur la durée de conservation des Données à caractère personnel pour lesquelles Doctolib n’est que Sous-traitant, nous vous recommandons de vous adresser directement à votre Acteur de santé, Responsable de traitement.
+ 
+ A l’expiration des durées de conservation, les Données à caractère personnel des Utilisateurs sont supprimées de façon définitive ou anonymisées. 
+ Compte tenu des obligations légales d’archivage s’imposant aux Acteurs de Santé, ceux-ci sont susceptibles de conserver, sur leurs propres outils, les Données à caractère personnel des Utilisateurs pour des durées plus longues que celles indiquées ci-dessous afin d’assurer aux Patients un suivi médical et une prise en charge optimale. 3.
+Description des Traitements La Liste des Traitements pour lesquels Doctolib agit en qualité de Responsable de Traitement ou en qualité de Sous-traitant est disponible ici.
+ SOUS TRAITANTS ET DESTINATAIRES DES DONNEES A CARACTERE PERSONNEL LES DONNÉES À CARACTÈRE PERSONNEL DE L’UTILISATEUR NE SONT PAS TRANSMISES À DES ACTEURS COMMERCIAUX OU PUBLICITAIRES SANS CONSENTEMENT 
+ 
+ Usage interne : Les Données à caractère personnel de l’Utilisateur peuvent être traitées par les employés de Doctolib SAS et ses filiales, dans la limite de leurs attributions respectives et ce exclusivement afin de réaliser les finalités de la présente politique. 
+ Doctolib recourt également, pour quelques activités liées à son fonctionnement, aux prestations fournies par plusieurs sociétés spécialisées (mailing, analyse d’audience) dont la liste peut être communiquée aux personnes concernées sur demande adressée à contact.dataprivacy@doctolib.com.
+ 
+ 
+ Hébergement : Afin de respecter les dispositions du Code de la santé publique concernant les Données à caractère personnel de Santé, Doctolib a recours à Amazon Web Services en tant qu’ Hébergeur de Données de Santé (certifié HDS). 
+ 
+ L’ENSEMBLE DES DONNÉES À CARACTÈRE PERSONNEL DE SANTÉ SONT HÉBERGÉES AU SEIN DE L’UNION EUROPÉENNE .
+ 
+ 
+ Transfert transfrontalier : Afin de fournir ses Services, Doctolib peut avoir recours à des prestataires se situant hors de l’Union européenne.
+Si le transfert a lieu vers un pays tiers dans lequel la législation n'a pas été reconnue comme offrant un niveau de protection adéquat des Données à caractère personnel, Doctolib veille à ce que les mesures nécessaires soient mises en place conformément à la Loi Informatique et Libertés et au RGPD. LES DROITS DES UTILISATEURS 1.
+Droits des Utilisateurs sur leurs Données à caractère personnel Conformément à la réglementation européenne en vigueur, les Utilisateurs de Doctolib disposent des droits suivants : 
+ 
+ 
+ 
+ Droit d'accès (article 15 RGPD) et de rectification (article 16 RGPD), de mise à jour, de complétude des Données à caractère personnel des Utilisateurs : les Utilisateurs ont le droit d’accéder aux Données à caractère personnel les concernant dont dispose Doctolib et en demander la rectification ou la mise à jour. 
+ 
+ 
+ 
+ Droit à l’effacement des Données à caractère personnel des Utilisateurs (article 17 du RGPD), lorsqu (i) ’elles ne sont plus nécessaires, (ii) l’Utilisateur a retiré son consentement, (iii) l’Utilisateur s’oppose au traitement, (iv) le traitement est illicite ou pour respecter une obligation légale.
+en savoir plus 
+ 
+ 
+ 
+ Droit de retirer à tout moment un consentement (article 13-2c RGPD) si ce traitement est fondé sur le consentement. 
+ 
+ 
+ 
+ Droit à la limitation du traitement des Données à caractère personnel des Utilisateurs (article 18 RGPD) : Ce droit signifie que le traitement des Données à caractère personnel des Utilisateurs auquel Doctolib peut procéder est limité, de sorte que les Données à caractère personnel sont conservées, mais que Doctolib ne peut pas les utiliser ni les traiter. 
+ 
+ 
+ 
+ Droit d’opposition au traitement des Données à caractère personnel des Utilisateurs (article 21 RGPD) : Les Utilisateurs peuvent à tout moment s’opposer au traitement de leurs Données à caractère personnel lorsque le traitement est basé sur l’intérêt légitime de Doctolib.
+ 
+ 
+ 
+ 
+ Droit à la portabilité des Données à caractère personnel que les Utilisateurs auront fournies, lorsque ces Données à caractère personnel font l’objet de traitements automatisés fondés sur leur consentement ou sur un contrat (article 20 RGPD).
+Les Utilisateurs ont le droit de déplacer, copier ou transmettre les Données à caractère personnel les concernant de la base de donnée de Doctolib vers une autre. 
+ 
+ 
+ 
+ Droit de définir le sort des Données à caractère personnel des Utilisateurs après leur mort et de choisir à qui Doctolib devra communiquer (ou non) ses Données à caractère personnel à un tiers qu’ils auront préalablement désigné.
+En savoir plus.
+Dès que Doctolib a connaissance du décès d’un Utilisateur et à défaut d’instructions de sa part, Doctolib s’engage à détruire ses Données à caractère personnel, sauf si leur conservation s’avère nécessaire à des fins probatoires ou pour répondre à une obligation légale (telle que la conservation du dossier patient) 
+ 
+ 
+ Pour plus d’informations sur leurs droits, les Utilisateurs peuvent consulter le site de la CNIL. 2.
+Modalités d’exercice des droits des Utilisateurs sur leurs Données à caractère personnel : 2.1.
+Pour toutes les demandes concernant des Données à caractère personnel pour lesquelles Doctolib est Responsable de traitement : 
+ Si l’Utilisateur souhaite savoir comment Doctolib utilise ses Données à caractère personnel, ou exercer ses droits, l’Utilisateur peut contacter Doctolib par écrit à l’adresse suivante : 
+ Doctolib – DPO, 54 quai Charles Pasqua, 92300 Levallois-Perret ou par mail à contact.dataprivacy@doctolib.com.
+ 
+ Dans ce cas, l’Utilisateur doit indiquer les Données à caractère personnel qu’il souhaiterait que Doctolib corrige, mette à jour ou supprime, en s’identifiant de manière précise avec une copie d’une pièce d’identité (carte d’identité ou passeport) ou tout autre élément permettant de justifier de son identité. 
+ 2.2.
+Pour toutes les demandes concernant des Données à caractère personnel pour lesquelles Doctolib est Sous-traitant : 
+ Si l’Utilisateur souhaite exercer ses droits, il peut contacter son Acteur de santé, Responsable de traitement. 
+ Doctolib, à la demande de l’Acteur de santé, pourra assister ce dernier dans les suites à donner aux demandes adressées par ses Patients mais ne pourra répondre directement aux demandes desdits Patients.
+ 
+ Les demandes de suppression de Données à caractère personnel seront soumises aux obligations qui sont imposées à Doctolib par la loi, notamment en matière de conservation ou d’archivage des documents. 
+ Les Utilisateurs peuvent déposer une réclamation auprès des autorités de contrôle, et notamment de la CNIL (https://www.cnil.fr/fr/plaintes). « COOKIES » ET BALISES (TAGS) INTERNET Veuillez vous référer à notre Charte d'Information sur les cookies. RÉSEAUX SOCIAUX Chaque Utilisateur a la possibilité de cliquer sur les icônes dédiées aux réseaux sociaux Twitter, Facebook, Linkedin et Instagram figurant sur le Site ou dans la Plateforme Doctolib. 
+ Les réseaux sociaux permettent d'améliorer la convivialité du Site et aident à sa promotion via les partages.
+Les Services de partage de vidéo permettent d'enrichir le Site de contenus vidéo et augmentent sa visibilité. 
+ Lorsque l’Utilisateur clique sur ces boutons, Doctolib pourra avoir accès aux informations personnelles que l’Utilisateur aura indiquées comme publiques et accessibles depuis ses profils Twitter, Facebook, Linkedin et Google plus. 
+ Cependant, Doctolib ne crée ni n’utilise aucune base de données indépendante de Twitter, Facebook, Linkedin et Google Plus à partir des informations personnelles que l’Utilisateur peut y publier et Doctolib ne traitera aucune Donnée à caractère personnel relevant de sa vie privée par ce biais. 
+ Si l’Utilisateur ne souhaite pas que Doctolib ait accès aux informations personnelles publiées sur l’espace public de ses profils ou de ses comptes sociaux, l’Utilisateur devra alors utiliser les moyens mis à sa disposition par Twitter, Facebook, Linkedin et Google Plus afin de limiter l’accès à ses Données à caractère personnel. SÉCURITÉ Chaque Acteur de santé destinataire de Données à caractère personnel dans le cadre de son utilisation des Services s'engage à en garantir la sécurité et la confidentialité.
+Doctolib met en œuvre toutes les mesures techniques et organisationnelles afin d’assurer la sécurité des traitements et la confidentialité des Données à caractère personnel. 
+ A ce titre, Doctolib prend toutes les précautions utiles, au regard de la nature des Données à caractère personnel et des risques présentés par le traitement, afin de préserver la sécurité des Données à caractère personnel et, notamment, d’empêcher qu’elles soient déformées, endommagées, ou que des tiers non autorisés y aient accès (protection physique des locaux, procédés d’authentification avec accès personnel et sécurisé via des identifiants et mots de passe confidentiels, journalisation des connexions, chiffrement de certaines Données à caractère personnel, end-to-end encryption…). 
+ Doctolib conduit régulièrement des tests de pénétration différenciés permettant de contrôler, d’évaluer et de juger régulièrement l’efficacité des mesures de sécurité mises en place.
+ 
+ 
+ Protection de la vie privée dès la conception : Doctolib veille à ce que la protection et la sécurité des données soient pris en compte dans la planification et le développement de ses Services.
+ INFORMATIONS PERSONNELLES ET MINEURS L’Utilisation des Services est réservée aux Utilisateurs personnes physiques de plus de quinze (15) ans capables de souscrire des obligations conformément à la loi applicable. CONDITIONS D’APPLICATION DE LA POLITIQUE Doctolib est susceptible de modifier, compléter ou mettre à jour la présente Politique afin de prendre en compte toute évolution légale, réglementaire, jurisprudentielle et/ou technique.
+ 
+ En cas de modification significative de la présente Politique (relatives aux finalités de traitement, aux Données à caractère personnel collectées, à l’exercice des droits, au transfert des Données à caractère personnel des Utilisateurs), Doctolib s’engage à en informer les Utilisateurs par tout moyen écrit dans un délai minimum de trente (30) jours avant leur date de prise d’effet.
+ 
+ En cas de désaccord de l’Utilisateur avec les termes de la nouvelle Politique, ce dernier pourra supprimer son compte Doctolib.
+ 
+ Passé ce délai, tout accès et utilisation des Services sera soumis à la nouvelle Politique. 
+ Tout Utilisateur est informé que l’unique version des Conditions d’Utilisation (“CU”) et de la Politique qui fait foi est celle qui se trouve en ligne ce qu’il reconnaît et accepte sans restriction.
+ 
+ L'Utilisateur est tenu de se référer à la version des CU et de la Politique en vigueur à la date de son accès aux Services et de chaque utilisation de ces derniers.
+ NOUS CONTACTER - COORDONNÉES DU DPO Tout Utilisateur a la possibilité d’adresser ses questions ou réclamations concernant le respect par Doctolib de la présente Politique, ou de faire part à Doctolib de recommandations ou des commentaires visant à améliorer la qualité de la présente Politique, l’Utilisateur peut contacter Doctolib par écrit à l’adresse suivante : Doctolib – DPO, 54 quai Charles Pasqua, 92300 Levallois-Perret ou contact.dataprivacy@doctolib.com. Une question ? Besoin d'aide ?Consultez notre aide en ligne ou contactez-nous
+Consulter le centre d'aideCopyright © 2021 Doctolib, tous droits réservés.À propos de Doctolib 
+ Vaccination COVID-19 
+ Test COVID - Depistage 
+ Test PCR 
+ Consultation vidéo - Téléconsultation 
+ À propos de nous 
+ Carrières 
+ Presse 
+ Besoin d'aide ? 
+ Notifications frauduleuses (tentatives de phishing) 
+ Doctolib Deutschland 
+ Pour les professionnels de santé 
+ Logiciel de gestion Doctolib Pro 
+ Doctolib Community 
+ Trouvez votre spécialiste 
+ Chirurgien-dentiste 
+ Médecin généraliste 
+ Pédiatre 
+ Gynécologue médical et obstétrique 
+ Ophtalmologue 
+ Dermatologue et vénérologue 
+ Ostéopathe 
+ Masseur-kinésithérapeute 
+ Pédicure-podologue 
+ Sage-femme 
+ 
+ 
+ ORL 
+ Allergologue 
+ Chirurgien urologue 
+ Rhumatologue 
+ Stomatologue 
+ Endocrinologue 
+ Chirurgien orthopédiste 
+ Diététicien 
+ Psychologue 
+ Neurologue 
+ Recherches fréquentes 
+ Chirurgien-dentiste Paris 
+ Médecin généraliste Paris 
+ Pédiatre Paris 
+ Gynécologue médical et obstétrique Paris 
+ Ophtalmologue Paris 
+ Dermatologue et vénérologue Paris 
+ Ostéopathe Paris 
+ Masseur-kinésithérapeute Paris 
+ Pédicure-podologue Paris 
+ Sage-femme Paris 
+ 
+ Recherche de praticiens 
+ Nouveaux praticiens réservables 
+ a 
+ b 
+ c 
+ d 
+ e 
+ f 
+ g 
+ h 
+ i 
+ j 
+ k 
+ l 
+ m 
+ n 
+ o 
+ p 
+ q 
+ r 
+ s 
+ t 
+ u 
+ v 
+ w 
+ x 
+ y 
+ z 
+ Doctolib, 54 quai Charles Pasqua, 92300 Levallois-PerretConditions générales d'utilisation • Politique relative à la protection des données personnelles • Politique en matière de cookies • Gestion des cookies • Règles de référencementAnnuaire des médecins du CNOM • Annuaire des chirurgiens-dentistes de l'ONCD • Ordre National des Médecins • Ordre National des Chirurgiens-Dentistes

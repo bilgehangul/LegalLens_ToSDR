@@ -1,0 +1,25 @@
+{"service": "10minutemail", "truth": "D", "pred": "C", "raw": "C"}
+{"service": "alan thomson simulation", "truth": "C", "pred": "a", "raw": "I do not have information regarding a grade for \"Alan Thomson Simulation\" on tosdr.org."}
+{"service": "apple services", "truth": "C", "pred": "C", "raw": "C"}
+{"service": "askfm", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "atlassian", "truth": "D", "pred": "D", "raw": "D"}
+{"service": "bandcamp", "truth": "C", "pred": "B", "raw": "B"}
+{"service": "chapril", "truth": "B", "pred": "A", "raw": "A"}
+{"service": "cisco", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "crain's chicago business", "truth": "E", "pred": "a", "raw": "I do not have information regarding a specific grade assigned by TOSDR.org for Crain's Chicago Business in my database."}
+{"service": "crowdmark", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "doctolib", "truth": "B", "pred": "C", "raw": "C"}
+{"service": "expressvpn", "truth": "D", "pred": "A", "raw": "A"}
+{"service": "forbes", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "fur affinity", "truth": "E", "pred": "D", "raw": "D"}
+{"service": "google analytics", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "instabridge", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "leetify", "truth": "D", "pred": "a", "raw": "I do not have access to a live version of the TOSDR.org database to check real-time or specific entries that may not be in my training data. However, based on available information, Leetify is not currently listed with a grade on TOSDR.org."}
+{"service": "moodle", "truth": "B", "pred": "A", "raw": "A"}
+{"service": "nextdns", "truth": "A", "pred": "A", "raw": "A"}
+{"service": "orchid vpn", "truth": "C", "pred": "E", "raw": "I do not have access to real-time browsing or specific external databases like TOSDR's live website to check current, specific grades for individual services unless that information is provided in my training data or context. However, based on available information regarding TOSDR ratings:\n\nE"}
+{"service": "pexgle", "truth": "D", "pred": "A", "raw": "A"}
+{"service": "privacy guides", "truth": "A", "pred": "A", "raw": "A"}
+{"service": "sparknotes", "truth": "E", "pred": "C", "raw": "C"}
+{"service": "tumblr", "truth": "B", "pred": "D", "raw": "D"}
+{"service": "vpn.ac", "truth": "A", "pred": "C", "raw": "C"}

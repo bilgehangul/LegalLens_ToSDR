@@ -1,0 +1,34 @@
+# the cluster HPC cluster settings — v2.
+#
+# Differs from infra/the cluster.yaml in one load-bearing way: every experiment output
+# goes to /scratch. Home is at ~47.6 GB against a 57.2 GB soft quota, so it cannot
+# hold run outputs or merged weights. /scratch has 364 TB free and no quota.
+#
+# Change paths.models_dir to move all model references at once.
+# Change slurm.partition to retarget a different queue.
+
+device: cuda
+batch_size: 4
+
+paths:
+  models_dir: SCRATCH/models              # HF checkpoints (read-only to us)
+  scratch_root: DATA_ROOT     # everything this project writes
+
+tracking:
+  # Consumed by scripts/run_experiment.py::initialize_experiment. There is no
+  # fallback default: an unset value raises rather than writing to a relative path.
+  experiments_dir: DATA_ROOT/experiments
+  indices_dir: DATA_ROOT/indices
+
+slurm:
+  partition: gpuq                  # queue name — gpuq is the correct name on the cluster
+  gpu_type: A100.80gb              # 80 GB A100s specifically (avoids MIG/40 GB nodes)
+  gpus_per_node: 1
+  mem_gb: 80
+  time: "24:00:00"
+  conda_env: legallens
+  log_dir: DATA_ROOT/logs/slurm
+  mail_user: user@example.org          # this address only
+  # torch 2.6.0+cu124 is compiled for sm_50..sm_90. contrib-B200 nodes are sm_100
+  # and will not run: request A100 (sm_80) or contrib-H100 (sm_90) only.
+  forbidden_gpu_types: [B200]

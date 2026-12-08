@@ -1,0 +1,60 @@
+{
+  "note": "absolute difference between a causal step's unedited grade-slot log-odds and the capture's log-odds for the same candidate; prompts above 12,000 tokens were fed in pieces of 4,096 in the causal steps and in one pass in the capture",
+  "plan_seen": false,
+  "F": {
+    "one_pass": {
+      "n": 178,
+      "median_abs_diff": 0.07187499129626584,
+      "max_abs_diff": 3.3873084971745584,
+      "same_argmax_grade": 0.9943820224719101
+    },
+    "in_pieces": {
+      "n": 22,
+      "median_abs_diff": 0.14190479796358524,
+      "max_abs_diff": 0.40644080050116926,
+      "same_argmax_grade": 0.9545454545454546
+    }
+  },
+  "G_main": {
+    "one_pass": {
+      "n": 265,
+      "median_abs_diff": 0.07706740014291213,
+      "max_abs_diff": 11.162969966218014,
+      "same_argmax_grade": 0.9924528301886792
+    },
+    "in_pieces": {
+      "n": 35,
+      "median_abs_diff": 0.12124260682728405,
+      "max_abs_diff": 0.40644080050116926,
+      "same_argmax_grade": 0.9714285714285714
+    }
+  },
+  "G_seed0_262k": {
+    "one_pass": {
+      "n": 265,
+      "median_abs_diff": 0.07706740014291213,
+      "max_abs_diff": 11.162969966218014,
+      "same_argmax_grade": 0.9924528301886792
+    },
+    "in_pieces": {
+      "n": 35,
+      "median_abs_diff": 0.12124260682728405,
+      "max_abs_diff": 0.40644080050116926,
+      "same_argmax_grade": 0.9714285714285714
+    }
+  },
+  "G_seed1_262k": {
+    "one_pass": {
+      "n": 265,
+      "median_abs_diff": 0.07706740014291213,
+      "max_abs_diff": 11.162969966218014,
+      "same_argmax_grade": 0.9924528301886792
+    },
+    "in_pieces": {
+      "n": 35,
+      "median_abs_diff": 0.12124260682728405,
+      "max_abs_diff": 0.40644080050116926,
+      "same_argmax_grade": 0.9714285714285714
+    }
+  }
+}

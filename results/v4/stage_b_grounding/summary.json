@@ -1,0 +1,27 @@
+{
+ "arms": 29,
+ "totals": {
+  "stage_a_candidates": 54180,
+  "findings": 21654,
+  "sources_exist": 21654,
+  "one_source": 17801,
+  "quote_identical": 15713,
+  "quote_within": 4895,
+  "quote_other_cand": 237,
+  "quote_new": 809,
+  "quote_in_document": 20830,
+  "grade_kept": 20786
+ },
+ "shares_of_findings": {
+  "sources_exist": 1.0,
+  "one_source": 0.8220652073519904,
+  "quote_identical": 0.7256396046919737,
+  "quote_within": 0.22605523228964625,
+  "quote_other_cand": 0.010944860072042118,
+  "quote_new": 0.03736030294633786,
+  "quote_in_document": 0.9619469843908747,
+  "grade_kept": 0.9599150272466981
+ },
+ "new_quote_in_document": 251,
+ "new_quote_total": 809
+}

@@ -1,0 +1,287 @@
+{
+ "_what": "Registry of the v4 runs scored for RQ1. One first run per arm (29 arms) and the repeat runs of four local zero-shot arms. The first run of an arm is repeat 1. Model names follow the paper. Written once on 2026-11-14; scripts/rq1_matcher_tables.py and scripts/matcher_v2_cross.py read run directories from this file only. Added on 2026-11-16: 'second_runs' lists a second run of one fine-tuned arm with identical settings. It is reported in the text only; the scripts above do not read it, and scripts/second_run_summary.py does.",
+ "n_arms": 29,
+ "arms": [
+  {
+   "arm": "e2b-zs",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-zs_1112_2130"
+  },
+  {
+   "arm": "e4b-zs",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-zs_1112_2130"
+  },
+  {
+   "arm": "moe-zs",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-zs_1112_2130"
+  },
+  {
+   "arm": "g327b-zs",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-zs_1112_2130"
+  },
+  {
+   "arm": "31b-zs",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-zs_1113_0113"
+  },
+  {
+   "arm": "e2b-rag",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-rag_1113_0113"
+  },
+  {
+   "arm": "e4b-rag",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-rag_1112_2130"
+  },
+  {
+   "arm": "moe-rag",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-rag_1112_2130"
+  },
+  {
+   "arm": "g327b-rag",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-rag_1112_2130"
+  },
+  {
+   "arm": "31b-rag",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-rag_1113_0113"
+  },
+  {
+   "arm": "e2b-ft-tosdr",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-ft-tosdr_1113_1504"
+  },
+  {
+   "arm": "e4b-ft-tosdr",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-ft-tosdr_1113_1504"
+  },
+  {
+   "arm": "moe-ft-tosdr",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-ft-tosdr_1113_1719"
+  },
+  {
+   "arm": "g327b-ft-tosdr",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-ft-tosdr_1113_1719"
+  },
+  {
+   "arm": "31b-ft-tosdr",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-ft-tosdr_1113_1719"
+  },
+  {
+   "arm": "e2b-ft-aug",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-ft-aug_1113_1719"
+  },
+  {
+   "arm": "e4b-ft-aug",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-ft-aug_1113_1719"
+  },
+  {
+   "arm": "moe-ft-aug",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-ft-aug_1113_1719"
+  },
+  {
+   "arm": "g327b-ft-aug",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-ft-aug_1113_1719"
+  },
+  {
+   "arm": "31b-ft-aug",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-ft-aug_1113_2227"
+  },
+  {
+   "arm": "e2b-ft-aux",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-ft-aux_1113_1719"
+  },
+  {
+   "arm": "e4b-ft-aux",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-ft-aux_1113_1719"
+  },
+  {
+   "arm": "moe-ft-aux",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-ft-aux_1113_1719"
+  },
+  {
+   "arm": "g327b-ft-aux",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-ft-aux_1113_2227"
+  },
+  {
+   "arm": "31b-ft-aux",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-ft-aux_1114_0448"
+  },
+  {
+   "arm": "gpt54-zs",
+   "model_key": "gpt54",
+   "model": "GPT 5.4",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_gpt54-zs_1112"
+  },
+  {
+   "arm": "sonnet5-zs",
+   "model_key": "sonnet5",
+   "model": "Claude Sonnet 5",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_sonnet5-zs_1112"
+  },
+  {
+   "arm": "gemini38flash-zs",
+   "model_key": "gemini38flash",
+   "model": "Gemini 3.8 Flash",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_gemini38flash-zs_1112"
+  },
+  {
+   "arm": "grok43-zs",
+   "model_key": "grok43",
+   "model": "Grok 4.3",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_grok43-zs_1112"
+  }
+ ],
+ "repeats": [
+  {
+   "arm": "e2b-zs",
+   "rep": 2,
+   "run_dir": "results/runs/v4_e2b-zs-rep2_1113_0115"
+  },
+  {
+   "arm": "e2b-zs",
+   "rep": 3,
+   "run_dir": "results/runs/v4_e2b-zs-rep3_1113_0115"
+  },
+  {
+   "arm": "e4b-zs",
+   "rep": 2,
+   "run_dir": "results/runs/v4_e4b-zs-rep2_1113_0115"
+  },
+  {
+   "arm": "e4b-zs",
+   "rep": 3,
+   "run_dir": "results/runs/v4_e4b-zs-rep3_1113_0115"
+  },
+  {
+   "arm": "moe-zs",
+   "rep": 2,
+   "run_dir": "results/runs/v4_moe-zs-rep2_1113_0115"
+  },
+  {
+   "arm": "moe-zs",
+   "rep": 3,
+   "run_dir": "results/runs/v4_moe-zs-rep3_1113_0115"
+  },
+  {
+   "arm": "g327b-zs",
+   "rep": 2,
+   "run_dir": "results/runs/v4_g327b-zs-rep2_1113_0115"
+  },
+  {
+   "arm": "g327b-zs",
+   "rep": 3,
+   "run_dir": "results/runs/v4_g327b-zs-rep3_1113_0115"
+  }
+ ],
+ "second_runs": [
+  {
+   "arm": "moe-ft-aux",
+   "rep": 2,
+   "run_dir": "results/runs/v4_moe-ft-aux-rerun_1116_2050"
+  }
+ ]
+}

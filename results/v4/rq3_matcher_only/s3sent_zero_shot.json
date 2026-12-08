@@ -1,0 +1,569 @@
+{
+  "protocol": {
+    "n_folds": 5,
+    "n_repeats": 5,
+    "pca": 256,
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "inner_folds": 3,
+    "n_permutations": 200,
+    "n_bootstrap": 2000,
+    "min_per_class": 10
+  },
+  "primary_layer": 31,
+  "layers_available": [
+    1,
+    4,
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    31,
+    34,
+    37,
+    40,
+    43,
+    46,
+    49,
+    52,
+    53,
+    55,
+    58,
+    61
+  ],
+  "items_dir": "DATA_ROOT/experiments_v4/rq3_v4_matcher/zero_shot/items",
+  "acts_dir": "DATA_ROOT/experiments_v4/rq3_v4_matcher/zero_shot/acts",
+  "s3sent": {
+    "sentences_quoted_vs_not": {
+      "name": "S3 sentences quoted_vs_not",
+      "n": 12333,
+      "n_services": 25,
+      "class_counts": {
+        "1": 1523,
+        "0": 10810
+      },
+      "layers": {
+        "16": {
+          "auc": 0.8478576714698022,
+          "folds_used_min": 5
+        },
+        "31": {
+          "auc": 0.8868345099047195,
+          "folds_used_min": 5,
+          "perm_within_service": {
+            "mean": 0.5831228668028704,
+            "p95": 0.5987546188437101,
+            "p": 0.004975124378109453,
+            "n": 200
+          },
+          "perm_global": {
+            "mean": 0.5004345633968026,
+            "min": 0.471999892592854,
+            "max": 0.5254322603208677,
+            "n": 50
+          },
+          "pca_sensitivity": {
+            "32": 0.8287278222549596,
+            "0": 0.8914406899673027
+          },
+          "p_max_over_layers": 0.004975124378109453
+        },
+        "40": {
+          "auc": 0.87165992439754,
+          "folds_used_min": 5
+        },
+        "53": {
+          "auc": 0.8712596011395342,
+          "folds_used_min": 5
+        }
+      },
+      "baselines": {
+        "bag_of_words": {
+          "auc": 0.6765795336301362,
+          "kind": "text"
+        },
+        "sentence_embedding": {
+          "auc": 0.6365640834555419,
+          "kind": "dense",
+          "folds_used_min": 5
+        },
+        "length": {
+          "auc": 0.5991177948576322,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "position": {
+          "auc": 0.6298413005553221,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "length_plus_position": {
+          "auc": 0.6572537899853479,
+          "kind": "small",
+          "folds_used_min": 5
+        }
+      },
+      "fitted": true,
+      "best_layer": {
+        "layer": 31,
+        "auc": 0.8868345099047195,
+        "note": "descriptive; the confirmatory layer is the primary"
+      },
+      "primary_layer": 31,
+      "bootstrap": {
+        "n_boot": 2000,
+        "auc_ci": {
+          "bag_of_words": {
+            "lo": 0.5745036709256816,
+            "hi": 0.7014449579375976,
+            "n_valid": 2000
+          },
+          "sentence_embedding": {
+            "lo": 0.5496529909478997,
+            "hi": 0.6625543173915381,
+            "n_valid": 2000
+          },
+          "length": {
+            "lo": 0.5310585849846208,
+            "hi": 0.631018405459143,
+            "n_valid": 2000
+          },
+          "position": {
+            "lo": 0.543673527354093,
+            "hi": 0.6772845861383561,
+            "n_valid": 2000
+          },
+          "length_plus_position": {
+            "lo": 0.5627284127890236,
+            "hi": 0.7007709581331354,
+            "n_valid": 2000
+          },
+          "L16": {
+            "lo": 0.7103594345050014,
+            "hi": 0.861405009634412,
+            "n_valid": 2000
+          },
+          "L31": {
+            "lo": 0.7984136916870368,
+            "hi": 0.8962988110051664,
+            "n_valid": 2000
+          },
+          "L40": {
+            "lo": 0.7582426732963095,
+            "hi": 0.8830118892946456,
+            "n_valid": 2000
+          },
+          "L53": {
+            "lo": 0.7578338792346176,
+            "hi": 0.8825532294022137,
+            "n_valid": 2000
+          }
+        },
+        "diff_ci": {
+          "L31-bag_of_words": {
+            "lo": 0.17946606280445992,
+            "hi": 0.24783430770946668,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-sentence_embedding": {
+            "lo": 0.21829864643465105,
+            "hi": 0.28595759736861687,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-length": {
+            "lo": 0.2383621044160558,
+            "hi": 0.32278639648501417,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-position": {
+            "lo": 0.1998883037855135,
+            "hi": 0.28563162024787103,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-length_plus_position": {
+            "lo": 0.17498020670982026,
+            "hi": 0.26183650015846677,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          }
+        }
+      },
+      "verdict_primary_layer": {
+        "bag_of_words": "probe beats baseline",
+        "sentence_embedding": "probe beats baseline",
+        "length": "probe beats baseline",
+        "position": "probe beats baseline",
+        "length_plus_position": "probe beats baseline"
+      },
+      "seconds": 559.8
+    },
+    "sentences_matched_vs_not_quoted": {
+      "name": "S3 sentences matched_vs_not_quoted",
+      "n": 11367,
+      "n_services": 25,
+      "class_counts": {
+        "1": 557,
+        "0": 10810
+      },
+      "layers": {
+        "16": {
+          "auc": 0.8675402335463469,
+          "folds_used_min": 5
+        },
+        "31": {
+          "auc": 0.9069001274407705,
+          "folds_used_min": 5,
+          "perm_within_service": {
+            "mean": 0.572934358770507,
+            "p95": 0.6034890873979991,
+            "p": 0.004975124378109453,
+            "n": 200
+          },
+          "perm_global": {
+            "mean": 0.5034273647174226,
+            "min": 0.4644257656544431,
+            "max": 0.5360636746836717,
+            "n": 50
+          },
+          "pca_sensitivity": {
+            "32": 0.8516034482704662,
+            "0": 0.9044226345915917
+          },
+          "p_max_over_layers": 0.004975124378109453
+        },
+        "40": {
+          "auc": 0.8897274088876248,
+          "folds_used_min": 5
+        },
+        "53": {
+          "auc": 0.8922200423147728,
+          "folds_used_min": 5
+        }
+      },
+      "baselines": {
+        "bag_of_words": {
+          "auc": 0.7076523552082903,
+          "kind": "text"
+        },
+        "sentence_embedding": {
+          "auc": 0.6647238756157599,
+          "kind": "dense",
+          "folds_used_min": 5
+        },
+        "length": {
+          "auc": 0.6020621886964148,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "position": {
+          "auc": 0.5979366967753784,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "length_plus_position": {
+          "auc": 0.6371303595501281,
+          "kind": "small",
+          "folds_used_min": 5
+        }
+      },
+      "fitted": true,
+      "best_layer": {
+        "layer": 31,
+        "auc": 0.9069001274407705,
+        "note": "descriptive; the confirmatory layer is the primary"
+      },
+      "primary_layer": 31,
+      "bootstrap": {
+        "n_boot": 2000,
+        "auc_ci": {
+          "bag_of_words": {
+            "lo": 0.6668635279184548,
+            "hi": 0.7468060962505508,
+            "n_valid": 2000
+          },
+          "sentence_embedding": {
+            "lo": 0.6170978695633589,
+            "hi": 0.7121379307354389,
+            "n_valid": 2000
+          },
+          "length": {
+            "lo": 0.5841902834485924,
+            "hi": 0.6551562568894514,
+            "n_valid": 2000
+          },
+          "position": {
+            "lo": 0.5364530714412739,
+            "hi": 0.6381654349197703,
+            "n_valid": 2000
+          },
+          "length_plus_position": {
+            "lo": 0.5827187250802585,
+            "hi": 0.6850128824520534,
+            "n_valid": 2000
+          },
+          "L16": {
+            "lo": 0.8056814801503245,
+            "hi": 0.8841248980505718,
+            "n_valid": 2000
+          },
+          "L31": {
+            "lo": 0.8518199344073171,
+            "hi": 0.920395329937615,
+            "n_valid": 2000
+          },
+          "L40": {
+            "lo": 0.8266749001573921,
+            "hi": 0.9051593048205782,
+            "n_valid": 2000
+          },
+          "L53": {
+            "lo": 0.8303971148474669,
+            "hi": 0.908783947265531,
+            "n_valid": 2000
+          }
+        },
+        "diff_ci": {
+          "L31-bag_of_words": {
+            "lo": 0.14003712631204976,
+            "hi": 0.22289847799256668,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-sentence_embedding": {
+            "lo": 0.17769555921962601,
+            "hi": 0.26781698619752087,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-length": {
+            "lo": 0.2067714516405229,
+            "hi": 0.32287334353624453,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-position": {
+            "lo": 0.2521234694951016,
+            "hi": 0.3480456233268513,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-length_plus_position": {
+            "lo": 0.20471405738984902,
+            "hi": 0.3027614040303534,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          }
+        }
+      },
+      "verdict_primary_layer": {
+        "bag_of_words": "probe beats baseline",
+        "sentence_embedding": "probe beats baseline",
+        "length": "probe beats baseline",
+        "position": "probe beats baseline",
+        "length_plus_position": "probe beats baseline"
+      },
+      "seconds": 460.7
+    },
+    "sentences_matched_vs_quoted_unmatched": {
+      "name": "S3 sentences matched_vs_quoted_unmatched",
+      "n": 1523,
+      "n_services": 25,
+      "class_counts": {
+        "1": 557,
+        "0": 966
+      },
+      "layers": {
+        "16": {
+          "auc": 0.6806277483895518,
+          "folds_used_min": 5
+        },
+        "31": {
+          "auc": 0.7021047078281117,
+          "folds_used_min": 5,
+          "perm_within_service": {
+            "mean": 0.5102512415136752,
+            "p95": 0.5489303869417009,
+            "p": 0.004975124378109453,
+            "n": 200
+          },
+          "perm_global": {
+            "mean": 0.4996493996696602,
+            "min": 0.4523755025548831,
+            "max": 0.5634590007012519,
+            "n": 50
+          },
+          "pca_sensitivity": {
+            "32": 0.6762430415681783,
+            "0": 0.6955576454660559
+          },
+          "p_max_over_layers": 0.004975124378109453
+        },
+        "40": {
+          "auc": 0.6964634757832286,
+          "folds_used_min": 5
+        },
+        "53": {
+          "auc": 0.6860048801273763,
+          "folds_used_min": 5
+        }
+      },
+      "baselines": {
+        "bag_of_words": {
+          "auc": 0.5947726266926662,
+          "kind": "text"
+        },
+        "sentence_embedding": {
+          "auc": 0.5993569135746932,
+          "kind": "dense",
+          "folds_used_min": 5
+        },
+        "length": {
+          "auc": 0.49087498346827063,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "position": {
+          "auc": 0.5506693484468103,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "length_plus_position": {
+          "auc": 0.5281724670386077,
+          "kind": "small",
+          "folds_used_min": 5
+        },
+        "category": {
+          "auc": 0.5450489977984743,
+          "kind": "small",
+          "folds_used_min": 5
+        }
+      },
+      "fitted": true,
+      "best_layer": {
+        "layer": 31,
+        "auc": 0.7021047078281117,
+        "note": "descriptive; the confirmatory layer is the primary"
+      },
+      "primary_layer": 31,
+      "bootstrap": {
+        "n_boot": 2000,
+        "auc_ci": {
+          "bag_of_words": {
+            "lo": 0.5482621959851628,
+            "hi": 0.642209921553915,
+            "n_valid": 2000
+          },
+          "sentence_embedding": {
+            "lo": 0.5476083854951957,
+            "hi": 0.6406154522975436,
+            "n_valid": 2000
+          },
+          "length": {
+            "lo": 0.4447096036065599,
+            "hi": 0.5363710572883723,
+            "n_valid": 2000
+          },
+          "position": {
+            "lo": 0.5089879463131627,
+            "hi": 0.5976457003935285,
+            "n_valid": 2000
+          },
+          "length_plus_position": {
+            "lo": 0.4956457550025447,
+            "hi": 0.5819105019847297,
+            "n_valid": 2000
+          },
+          "category": {
+            "lo": 0.49338081804321254,
+            "hi": 0.5847866929604525,
+            "n_valid": 2000
+          },
+          "L16": {
+            "lo": 0.6168406753796328,
+            "hi": 0.7224746891756366,
+            "n_valid": 2000
+          },
+          "L31": {
+            "lo": 0.6429484531360087,
+            "hi": 0.7482301583874161,
+            "n_valid": 2000
+          },
+          "L40": {
+            "lo": 0.6442584775048592,
+            "hi": 0.7475287722338445,
+            "n_valid": 2000
+          },
+          "L53": {
+            "lo": 0.637876093301687,
+            "hi": 0.7376817257810007,
+            "n_valid": 2000
+          }
+        },
+        "diff_ci": {
+          "L31-bag_of_words": {
+            "lo": 0.05370687448585025,
+            "hi": 0.147004831947116,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-sentence_embedding": {
+            "lo": 0.05309975300973924,
+            "hi": 0.14503176161014295,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-length": {
+            "lo": 0.12249772366811083,
+            "hi": 0.2829075253103692,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-position": {
+            "lo": 0.0791844556808013,
+            "hi": 0.20967894632455947,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-length_plus_position": {
+            "lo": 0.09365052683185918,
+            "hi": 0.22956163759296666,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          },
+          "L31-category": {
+            "lo": 0.09614173859500263,
+            "hi": 0.2275603658059475,
+            "n_valid": 2000,
+            "share_le_0": 0.0
+          }
+        }
+      },
+      "verdict_primary_layer": {
+        "bag_of_words": "probe beats baseline",
+        "sentence_embedding": "probe beats baseline",
+        "length": "probe beats baseline",
+        "position": "probe beats baseline",
+        "length_plus_position": "probe beats baseline",
+        "category": "probe beats baseline"
+      },
+      "seconds": 136.4
+    },
+    "sentence_class_counts": {
+      "matched": 557,
+      "not_quoted": 10810,
+      "quoted_unmatched": 966
+    }
+  }
+}

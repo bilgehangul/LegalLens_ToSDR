@@ -1,0 +1,247 @@
+Terms of Service
+Terms of Service
+1. Your acceptance of the terms
+Instabridge.com (the “Website”) is operated by Instabridge Sweden AB, a company incorporated under Swedish law with company registration number 559246-0538 (“We”, “Us”, “Our”, or the “Company”). The Company provides software applications under the names “Instabridge”, “Eyecon”, “Nova Launcher” (“Instabridge” or the “Application”/“Applications”). When (i) downloading, installing, activating and/or using the Application/s or (ii) using or accessing the Website ((i) and (ii) collectively the “Services”), you (the “User” or “You”) agree that You have read, understood, and accept to be bound by (a) these Terms of Services (including appendix “Instabridge Acceptable Use Policy”) (the “Terms”), and any modifications that may be made to these Terms from time to time.
+2. Ownership
+You have the right to employ the Services for personal or non-commercial use. The Company owns all materials and intellectual property that form part of the Service, including but not limited to software, source code, text, pictures, icons, logotypes, and/or sounds. Using the Services does not give the User any ownership rights over such materials.
+Your usage of the Services does not allow You to exploit in any way any part of or the whole Services or produce derivatives of it. You agree not to tamper with the Services or to collect any data or source code from the Services. Any such attempt is a violation of the Terms and may without any prior notification lead to termination of Your account and prohibition to create new accounts.
+Your right to use the Services limits You to access only through the graphical user interface provided by Us. You are not allowed to attempt to gain unauthorized access to Our servers, computers, passwords, other users’ accounts, user passwords, user data, or any other part or the whole of the Services.
+3. Account
+The User may register an account by providing the information requested in the registration form. An individual who registers a User in the Services warrants and guarantees that he or she is legally authorized to act on behalf of the User.
+The Company will endeavour to confirm a new account as soon as possible from its registration in the Services and may request additional information or documents during the confirmation process. The Company may at its sole discretion refuse to confirm the account. A user account approved by Instabridge is referred to below as a “User Account”.
+The User declares that the information provided in the User Account registration form is true and up to date.
+4. Charges and payment
+Some functions of the Applications are offered against payment. Payment and any other expenses must be paid through a third party payment processing system as indicated on the Services.
+Instabridge offers various payment methods for its services, including but not limited to Credit/Debit Card, PayPal, Google Pay, Apple Pay, and Alipay.
+Payments are made in the currency displayed in the application and/or on the website, and may include various other currencies, with the currency of payment being determined during the transaction.
+Credit card transactions will be processed and secured by Instabridge-approved payment service providers, including but not limited to PayPal (https://paypal.com) and Stripe (https://stripe.com), and additional providers chosen by Instabridge for each transaction.
+5. Availability of the Services
+The Company strives to have the Services available at all times. However, the Company does not guarantee any level of availability.
+The Company may perform planned maintenance work on the Services which may affect the availability of the Services at any time. The Company does not guarantee that the Services will not be interrupted or that the Services will be provided on time, be safe or fault-free.
+6. User data
+The Company can require the User to log in with accounts from third party services. The password to the User’s third-party account is not shared with or accessible by us and such information will, where relevant, be processed within the framework of our Privacy Policy.
+We do not assume any responsibility for collected information or User data shared with us. Neither are We liable for any losses or damages incurred through usage of the Services, potential intrusions, or any similar situations. You agree that any data collected and/or stored by Us is proprietary material to Us and that it may be used for commercial purposes and such data will, where relevant, be processed within the framework of our Privacy Policy.
+To comply with regulations, laws or any requests from public authorities, we can also disclose any User data to such authorities, without prior consent from the User.
+7. Data protection
+We take all possible precautions to ensure secure use of the Services. However, We are not liable for any use, intrusion, hack, destruction, or any unauthorized access to a Wi-Fi network. Neither are We liable for potential intrusions or hacks of a User’s device (such as smartphone, tablet computer, etc.) on which the Application is installed or any unauthorised access to networks that result from such action.
+8. Acceptable use
+The User agrees to comply with “Instabridge Acceptable Use Policy” (appendix) at all times when utilizing the Services.
+When using the Services in any country, You agree to comply with all applicable local laws and regulations, including but not limited to requirements related to the registration of mobile devices and the use of telecommunications services. Instabridge may, where required by local law, undertake necessary actions on Your behalf to ensure compliance with such regulations.
+9. Representations and warranties
+User represents and warrants that: (i) User is of the legally required age in the jurisdiction in which User resides, and are otherwise capable of entering into binding contracts, and (ii) User has the right, authority and capacity to enter into this Agreement and to abide by the terms and conditions of this Agreement, and that User will so abide. Where User enters into this Agreement on behalf of a company or other organization, User represents and warrants that User has authority to act on behalf of that entity and to bind that entity to this Agreement.
+User further represents and warrants that (i) User has read, understands, and agrees to be bound by these Terms of Service and the Privacy Policy in order to access and use the Services, and (ii) when using or accessing the Services, User will act in accordance with any applicable local, state, or federal law or custom and in good faith.
+10. Term and termination
+The Company provides the User access to the Services at its sole discretion. The Company may change the Services, discontinue the User’s access to the Services or terminate the provision of the Services at any time without notice or liability to the User.
+The User can request to terminate its access to the Services at any time, upon written notice to the Company, which will use reasonable efforts to terminate the User ‘s access promptly following receipt of the User’s request.
+11. Users of the Services
+By utilising the Services, the individual using the Services agrees to personally indemnify, and hold the Company and its officers, directors, employees, agents, attorneys, insurers, successors or assignees (the “Indemnified Parties”) harmless against any and all claims, damages, losses, liabilities, costs, and expenses arising out of or relating to any claims from the User or other third parties related to (i) his or hers use of the Services and/or the information available in the Services, (ii) his or her inability to use the Services, (iii) his or hers breach of these Terms, or (iv) any content submitted by User or using User’s account to the Services, including, but not limited to the extent such content may infringe on the intellectual rights of a third party or otherwise be illegal or unlawful .
+12. Limitation of Liability
+The Services are provided on an “as available” and “as is” basis, meaning that (a) the Company shall not be liable to pay any damages in connection with any loss or damage sustained by the User due to a degradation in quality, incorrectness or incompleteness of information in or unavailability of the Service, regardless of the cause or duration thereof. The Company does not guarantee that the Services are secure nor does Instabridge guarantee any specific quality or fitness for a purpose of the Services.
+The Company shall under no circumstances be liable to the User for any indirect damage or consequential loss, such as, for example, but not limited to, loss of profits or anticipated savings, and shall not be liable to the User for any loss or corruption of data or loss of goodwill.
+13. eSIM services
+eSIM activation: upon purchase of an eSIM, Users may be required to activate the eSIM within a specified time frame. This will be indicated in the activation guidelines provided during the purchase process when applicable. It falls within the User’s responsibilities to activate the purchased eSIM within the designated time frame. Failing to activate the eSIM within this period may lead to its expiration, rendering the eSIM unusable.
+Once expired, the eSIM cannot be reactivated, and the User will need to initiate a new purchase if they wish to obtain a functioning eSIM. Users are advised to review and adhere to the provided activation guidelines to ensure a seamless eSIM activation process.
+Delivery: Users will be able to view the purchased eSIM under the “Data” tab in the Instabridge Application. The User will receive a confirmation email after the purchase. All the required information for installing the eSIM will be available only on the User’s Instabridge Application.
+User data: to access and use eSIM and data, including rewards, the User is responsible for ensuring that their device is eSIM compatible and network-unlocked. Device compatibility may depend on the carrier and country of origin.
+Prices and promotions: prices refer to the cost at which Instabridge offers its eSIM packages and associated services to Users. Instabridge may offer promotional prices for its eSIM packages for a limited time. These promotions are subject to specific terms and conditions. The duration of the promotion, eligibility criteria, and any associated conditions will be communicated during the promotional period. After the promotion concludes, regular prices will apply unless otherwise stated. Instabridge reserves the right to modify or terminate any promotional prices, including the associated terms and conditions, at its sole discretion, without prior notice. Users seeking additional information or clarification about promotional prices can contact Instabridge’s support team through the in-app chat or via email.
+14. United States Primary Provider Services, and Travel Mobile Data Services
+14.a. What We Offer
+By using Instabridge Primary Provider Mobile Services, available only in the United States, you receive access to the following:
+- Mobile Data – Access to fast and reliable mobile internet within our supported coverage areas (US only).
+- Voice Calls – Ability to make and receive standard mobile calls (within US only).
+- SMS (Text Messaging) – Send and receive standard text messages (SMS; within US only).
+- eSIM – Instabridge provides the service via an embedded SIM (eSIM). Please ensure your device compatibility prior to purchasing data or phone plans.
+By using Instabridge Travel Mobile Data, you receive access to the following:
+- Mobile Data – Access to fast and reliable mobile internet within the specified country or countries.
+14.b. Mobile Plans and Offers
+Instabridge provides three primary plans for local calls, texts and data within the United States:
+14.b.1. Free Monthly Plan – US mainland only
+- Includes:
+– 1000 voice minutes– 1000 SMS
+– 1 GB of mobile data - Conditions:
+– After the first month, the allowance renews only with 1000 voice minutes– 1000 SMS. Thus, the 1 GB data allowance is for the first month only, after which booster data plans can be purchased.
+14.b.2 Pro Monthly Plan – US mainland only
+- Free trial periods may be offered, either for 7 days or until a 1GB of trial data allowance is consumed. In addition to the 1GB of data, the 7 day trial includes 500 voice minutes and 500 SMS.
+- Upon purchasing a paid plan after a trial period, the plan includes:
+– 3000 voice minutes– 3000 SMS per month
+– 10 GB of mobile data per month - Price: $19.99 USD/month excluding tax. In cases where a free trial is offered, the first monthly payment is reserved when the trial is commenced. In cases where the trial is canceled, the hold on the payment is released within 7 business days.
+- In the case of data being consumed before the end of the month, booster plans are offered.
+14.b.3 Pro Annual Plan – US mainland only
+- Free trial periods may be offered, either for 7 days or until a 1GB of trial data allowance is consumed. In addition to the 1GB of data, the 7 day trial includes 500 voice minutes and 500 SMS.
+- Includes:
+– 3000 voice minutes– 3000 SMS
+– 10 GB of mobile data - Price: $180 USD/annum excluding tax. In cases where a free trial is offered, the first annual payment is reserved when the trial is commenced. In cases where the trial is canceled, the hold on the payment is released within 7 business days.
+- In the case of data being consumed before the end of the month, booster plans are offered.
+14.b.4 Booster data packages – US mainland only
+The booster data packages are valid for use until the expiry date of the base subscription.
+- Small:
+- 1 GB
+- Price: 5 USD
+- Medium
+- 3 GB
+- Price: 10 USD
+- Large
+- 5 GB
+- Price: 15 USD
+14.b.5 Free Trial of United States Primary Provider Services
+Users are eligible for a free trial only once per user. The free trial applies only to the use of the services specified in the app. Use of the services during the trial is subject to the Terms of Service and Privacy Policy. Only new users in the United States mainland are eligible to participate in the Free Trial of the US Primary Provider Services.
+The free trial ends on the earlier of: (i) the date that users usage exceeds the 1GB of data provided under the free trial, or (ii) 7 days from the free trial start date.
+The user will automatically be charged to convert the Free Trial to a paid subscription upon the end of the free trial by either method listed above. Upon successful payment, the user will be upgraded to the subscription of choice. The user will be charged for their chosen subscription if they do not cancel the free trial at least 24h before the trial end date or before the consumption of the 1GB of allotted data.
+14.b.6 Instabridge also offers eSIMs and mobile data for travelling in a range of other countries, eg “Travel Data”
+- Users can also install a travel mobile data eSIM for international use.
+- Travel data can be:
+– Purchased directly through the Instabridge app
+– Earned for free by:
+– Watching ads
+– Playing games
+– Referring friends
+14.c. Network and Coverage Restrictions
+- Service Availability: Services are offered within the coverage areas of Instabridge’s underlying carrier networks. Coverage and service quality may vary based on location, topography, network availability, or technical limitations. Instabridge does not guarantee uninterrupted service.
+- Do-Not-Sell Zones: Instabridge prohibits service activation or usage in carrier-defined “do-not-sell” zones.
+- Technology Requirements: Only VoLTE-compatible and Instabridge-certified devices are permitted. Devices that rely on retired network technologies (e.g., 3G) may be unsupported.
+- Roaming: Roaming is not supported, unless specified in specific travel mobile data plans. Roaming availability may change without notice.
+14.d. Use Limitations, Prohibited Activities, and Additional Costs
+Instabridge provides its Services for lawful, personal, and reasonable use. Misuse or abuse may result in immediate suspension or termination of Services.
+14.d.1 Prohibited Activities
+14.d.1.1. Fraud and Device Manipulation
+- Use of counterfeit, stolen, or uncertified devices.
+- Reprogramming, cloning, or tampering with SIMs or eSIMs.
+- Reusing IMSIs across multiple devices.
+- Bypassing billing or access controls.
+14.d.1.2. Unauthorized or Non-Personal Use
+- Permanent tethering or use of Services in routers or modems.
+- Persistent machine traffic (e.g., SCADA, IoT telemetry).
+- Reselling Services or redistributing bandwidth to third parties.
+- Use as a permanent substitute for home broadband.
+- Use of messaging services for non‑consumer traffic, as defined by CTIA (e.g., automated or business-related messaging outside an actual customer relationship), is not permitted. All messages must comply with CTIA’s Messaging Principles & Best Practices, including opt-in/opt-out rules.
+14.d.1.3. Network Abuse
+- Hosting servers or relays.
+- Peer-to-peer file sharing or DoS attacks.
+- Use of automated message bots, bulk SMS campaigns, or spam.
+14.d.1.4. Roaming Violations
+- Primary or permanent use of Services outside the supported country.
+- High-volume roaming use inconsistent with normal patterns.
+14.d.2 Fair Use and Instabridge’s Discretion
+- Instabridge reserves the right to define “fair use” in its sole and absolute discretion.
+- Indicators of unfair use include excessive usage, prolonged high-volume activity, or abnormal device configurations.
+- Instabridge may take corrective action at any time, including:
+- Throttling or rate-limiting data speeds
+- Blocking specific features (e.g., roaming, tethering)
+- Applying surcharges or suspending Services without notice
+14.d.3 Reward-Based Plans and Actions
+- Instabridge may offer certain mobile service plans free of monetary charge in exchange for the user completing a specified number of “rewarded actions,” which may include but are not limited to: watching advertisements, playing rewarded games, answering paid surveys, referring friends, or other activities as determined by Instabridge.
+- The required number and types of rewarded actions are displayed in each user’s dashboard and are subject to change at Instabridge’s discretion.
+- Failure to complete the required rewarded actions may result in service suspension until such requirements are fulfilled or payment is made for continued use.
+- Any abuse, manipulation, or attempt to fraudulently complete rewarded actions is strictly prohibited and will result in immediate account suspension or termination.
+14.d.4Additional Costs and Charges
+- Roaming Fees: Additional fees may apply for data, SMS, and calls while roaming internationally or domestically.
+- Fraud or Abuse Penalties: Instabridge may impose penalties or seek reimbursement for damages caused by misuse or network harm.
+- SIM/eSIM Administration: Charges may apply for SIM replacement, excessive eSIM downloads, or provisioning support.
+- Reactivation or Administrative Fees: Instabridge may charge fees for reactivation after service suspension due to breach.
+- Overage Fees: If you exceed the usage limits defined in your service plan, additional overage fees may apply. These may include per-MB or per-minute charges depending on the type of service exceeded.
+14.e. Suspension and Termination
+Instabridge may suspend or terminate Services, without notice or refund, under the following circumstances, in addition to those detailed in the “Acceptable use” policy:
+- Violation of these Terms or any applicable laws.
+- Usage inconsistent with fair use policies.
+- Fraudulent activity or device tampering.
+- Network harm or disruption.
+- Request from a regulatory body or law enforcement.
+- Direction from the underlying carrier.
+- Use of services in restricted countries or violation of export control laws.
+14.f. Emergency Services Disclaimer for Instabridge Primary Provider Mobile Services
+- 911 Access: Emergency services (e.g., 911) are supported where technically feasible, but access is not guaranteed in all circumstances, especially while roaming or during service disruptions.
+- Limitations: Calls may fail due to power outages, network failures, incompatible devices, or coverage issues.
+- No Liability: Instabridge disclaims all liability related to failures to connect to emergency services except where caused directly by Instabridge systems.
+14.g. Device, SIM, and Equipment Requirements
+- Only certified and approved devices may be used with Instabridge Services.
+- Unauthorized use of non-approved equipment is prohibited and may result in service suspension.
+- SIM and eSIM provisioning must follow Instabridge guidelines. Improper use may result in deactivation.
+- Use of SIMs in non-voice devices (e.g., hotspots, modems) are restricted unless explicitly authorized.
+14.h. Identification and Eligibility Requirements
+- Identity Verification: You may be required to provide valid, government-issued identification to activate or continue using the Services. Instabridge reserves the right to verify your identity at any time to ensure compliance with applicable laws, prevent fraud, and confirm eligibility.
+- Accurate Information: You must provide true, complete, and up-to-date information at registration and keep your account details current. Failure to do so may result in suspension or termination of your account.
+- Regulatory Compliance: Instabridge may share your account or usage data with regulatory or legal authorities where required by law, including but not limited to anti-money laundering, counter-terrorism, and SIM registration obligations.
+- Refusal of Service: Instabridge reserves the right to refuse service or terminate your account if you fail to meet identification or verification requirements.
+14.i. Customer Responsibilities
+- Billing: You are responsible for all charges associated with your use of the Services, including those arising from lost or stolen devices until reported.
+- Security: You must safeguard your access credentials and prevent unauthorized use.
+- Content Responsibility: You are solely responsible for all content sent, received, or accessed using the Services. Instabridge is not liable for content that is offensive, illegal, or in violation of intellectual property rights.
+- Customer Support: End users must contact Instabridge’s designated support channels for service issues. Instabridge provides second-level technical support.
+- Transfer of Service: You may not assign or transfer your service to another person or entity without Instabridge’s prior written consent.
+14.j. Service Interruptions and Force Majeure
+- Services may be interrupted for maintenance, upgrades, network congestion, or external factors beyond Instabridge’s control.
+- Instabridge is not liable for loss of service or functionality due to force majeure events (e.g., natural disasters, regulatory changes, power failures).
+- Instabridge reserves the right to modify or discontinue services, plans, or features at its discretion with or without notice.
+14.k. Number Portability and Call Filtering for Instabridge Primary Provider Mobile Services
+- Number Porting: You may request to port your number to or from Instabridge, subject to applicable eligibility and validation procedures.
+- Number Retention: Upon account termination, you may lose rights to your assigned number if not ported out within applicable timeframes.
+- Spam Blocking: Instabridge or its network partners may block suspected spam calls, robocalls, or harmful traffic in compliance with applicable regulations.
+14.l. Mobile Data Speeds and Throttling
+14.l.1 Definitions.
+- “High‑Speed Data” means data transmitted at the highest speeds supported by the network under normal conditions.
+- “Throttling” means an enforced maximum speed cap applied after a usage allowance is reached until the allowance resets or additional high‑speed data is purchased.
+14.l.2 Allowances, performance and changes
+- Allowances. Each plan includes a stated High‑Speed Data allowance for on‑device use and, where offered, a separate hotspot/tethering allowance. The specific amounts and any throttled speeds are shown in your plan details/service label.
+- Post‑Allowance Throttling (On‑Device). If you use all of your plan’s High‑Speed Data during a billing cycle, your on‑device data speeds will be throttled to 128 Kbps for the remainder of the billing cycle. Speeds return when your next cycle begins or if you purchase additional high‑speed data (where available).
+- General Performance. Actual speeds vary by device, coverage, location, radio conditions, and network load. 5G/4G/LTE and other technologies are not available in all areas and require compatible devices and software. Unless expressly stated for a plan, Instabridge does not guarantee minimum or uninterrupted speeds or compatibility with any particular application.
+- Changes. We may update allowances or throttled speeds from time to time. Material changes will be reflected in these Terms and/or your plan page before taking effect.
+14.m. Availability, Coverage, and Performance Information
+- Coverage. Service is provided within the coverage areas of Instabridge’s underlying carrier partners and may vary by location (including indoors vs. outdoors), network technology, and time of day. Instabridge does not guarantee service availability or quality at any specific location.
+- Third‑Party and International Networks. Travel data and international connectivity are delivered via third‑party partner networks. Local policies, spectrum, and technical constraints may require speed caps, throttling, or feature restrictions (e.g., tethering, VoIP) that differ by country/partner. Availability may change without notice.
+- Outages and Maintenance. Service may be interrupted for maintenance, upgrades, migrations, partner network changes, spectrum re‑farming, or circumstances beyond our control (e.g., power failures, weather). Instabridge does not warrant uninterrupted service and is not liable for interruptions except as required by law.
+- Device Requirements. Performance depends on using VoLTE‑capable, and software‑up‑to‑date devices. Certain features (e.g., 5G, Wi‑Fi calling, eSIM) require compatible hardware and OS versions.
+- Performance Disclosures. Plan‑specific information (e.g., Premium Data amounts, hotspot allowances, post‑allowance speeds, and typical speed/latency ranges) will be disclosed in the app plan details and/or service labels and may be updated periodically.
+- No Minimum Speeds. Unless expressly stated for a plan, Instabridge does not commit to minimum or uninterrupted speeds and does not guarantee compatibility with any particular application or use case.
+- Do‑Not‑Sell and Restricted Areas. Activation or use may be restricted in carrier‑defined do‑not‑sell zones or locations subject to regulatory prohibitions.
+15. Refunds
+The User has the right to ask for a refund or eSIM-replacement if the User is unable to use the Services due to an error or omission by Instabridge. A refund request must be made within thirty (30) days from the date of purchase. However, Instabridge shall have no obligation to issue such refund if Instabridge is able to resolve the User’s inability to use the Services within 10 days after the User notifies Instabridge of the issue. The User agrees to cooperate with Instabridge’s efforts to resolve such issues and acknowledges that Instabridge shall have no obligation to issue any refund if User fails or refuses to do so. For purposes of clarity, each data package provided by Instabridge has its own validity period and no refund will be offered for the remaining data when such validity period expires.
+Notwithstanding the foregoing, the following terms shall apply:
+- Compensation: No refund or remuneration of any kind will be issued due to charges from alternative phones, alternative SIM cards, alternative providers, hotel phones, or other charges that are not directly linked to the User’s Instabridge eSIM account.
+- Fraudulent purchases: Instabridge reserves the right to refuse any form of refund if there is evidence of abuse or violation of Instabridge’s Terms of Service, or any fraudulent activity connected with using Instabridge’s products and services.
+- Unauthorized purchases: the User shall notify Instabridge immediately of any suspected unauthorized purchases. The case will be subject to investigation and approval by Instabridge before processing any refund. Instabridge reserves the right to suspend any account associated with fraudulent activity.
+- Accidental purchases: Once a User installs an eSIM, it will be considered used. No refunds will be offered after installation other than as expressly set forth above..
+- Incorrect charges: If the User reasonably and in good faith disputes a charge, the User shall notify Instabridge of such dispute within twelve (12) days of having incurred such charge, providing details of why the invoiced amount is incorrect and, if possible, how much the User considers due.
+- No Refunds for Used/Activated Services: Instabridge does not issue refunds for any portion of a plan that has already been used, partially used, or remains unused after activation. All boosters, top-ups, and other paid data add-ons are non-refundable, including where the User fails to use the purchased data before its expiry date.
+- Pro Monthly Plan Refunds: Refunds for the Pro Monthly Plan may be requested within 48 hours of purchase only if no data, calls, or SMS have been used during that period. A charge due to the activation of the eSIM will be applied. To request a refund, contact our support team.
+- Auto-Renewal Cancellation: The Pro Monthly Plan is billed automatically each month. To avoid being charged for the next cycle, users must cancel the subscription at least 24 hours before the renewal date via their app store or account settings.
+- Data Rewards and Travel eSIMs: Mobile data earned through ads, games, or referrals, as well as travel eSIMs purchased separately, are non-refundable once activated or delivered.
+- Technical Issues: If you experience technical issues that prevent the use of the service and are not caused by device incompatibility or network limitations (see Section 3 and 8), you may be eligible for a partial refund at our sole discretion.
+- Other Reasons: If the refund request is not within the above, Instabridge will investigate the request on a case-by-case basis. If the refund is approved, a processing fee may apply. The maximum refund of credit a User can apply for must be equal to or less than the total amount they paid.
+To request a refund, contact Instabridge’s support team via the in-app chat or via support@instabridge.com. Please note that Instabridge will handle refund requests as outlined above.
+Depending on the nature of the issue, Users will be asked for further information to support their refund request, such as screenshots of the device settings for technical issues or details of why the invoiced amount is incorrect and, if possible, how much the User considers due, etc. Users will have the option to credit back via their original payment method. Once a refund is approved and issued, it can take up to thirty (30) business days to appear on a statement depending on the bank.
+Users who have purchased Instabridge’s services through a reseller are not eligible for direct refunds from Instabridge. Any refund requests for purchases made through resellers must be handled according to the resellers’ policies.
+16. Applicable law and disputes
+These Terms shall be governed by Swedish law and all disputes concerning the Terms shall be adjudicated in Swedish Courts.
+17. Notices
+Notices under these Terms shall be made by email to:
+- Notices addressed to the User – to the email address specified in the User Account;
+- Notices addressed to the Company – to support@instabridge.com.
+18. Amendments
+The Company may change these Terms at any time. The current version of the Terms is available on the Website.
+Appendix: Instabridge Acceptable Use Policy
+- You hereby undertake that:
+- you will notify us immediately if you believe that your password has been compromised, or if you believe the security of the Services has been compromised;
+- you are responsible for all actions and activities that are conducted through your account and for all activities taken while using the Services;
+- you will not access, or attempt to access, any information that you have not been authorized to access;
+- you are solely responsible for information that you upload or submit to us;
+- you will not impersonate another person or otherwise misrepresent your affiliation with any person or entity, conduct fraud, or hide or attempt to hide your identity; and
+- by using the Services, you agree to provide true, accurate, current and complete information as prompted by the registration or payment process, and to maintain and promptly update the Account information to keep it accurate, current and complete.
+- You agree not to use the Services:
+- to upload any information that you do not have the right to upload;
+- in any unlawful manner, for any unlawful or criminal purpose, in any manner inconsistent with these Terms, or in any other manner that create damage or inconvenience to any third party;
+- in a way that conflicts with applicable laws or regulations, including but not limited to laws on intellectual property rights;
+- In a way that bypasses security features or measures Instabridge may use to prevent or restrict access to the Services, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Services or the content therein;
+- in a way that could damage, disable, overburden, impair or compromise our systems or security or interfere with other users, or restrict or inhibit any other users from using the Services (including by hacking the Services); or
+- in a way that may result in the Services being damaged, disabled, disrupted or in any other way impaired and that viruses, worms, malware, spyware, Trojan horses or other malicious code or programs that may damage the operation are introduced in the Services.
+- In addition to any other user restrictions as provided hereunder and except as expressly permitted hereunder, you shall not:
+- copy, reproduce, republish, reuse, upload, post, transmit or distribute any content presented in or provided by the Services, including without limitation for public or commercial purposes;
+- rent, lease, sub-license, loan, distribute or sell/re-sell or exploit the Services (including their source code);
+- remove any copyright, trademark or other proprietary rights notices from the Services;
+- make alterations to, or modifications of the whole or any part of the Services;
+- disassemble, decompile, reverse-engineer or create derivative works based on the whole or any part of the Services;
+- transmit spam, chain letters, or other unsolicited email or attempting to phish, pharm, or pretext;
+- use any automated system (other than any functionalities of the Services), including without limitation “robots,” “spiders,” “offline readers,” etc., to access the Services;
+- run or install any computer software or hardware on the Services or use any technology to automatically download, crawl, mine, scrape or index any part of the Service or the Services data;
+- automatically connect (whether through APIs or otherwise) the Services data to other data, software, services or networks;
+- use the Services for any purpose or in any manner that infringes the rights of any third party; or
+- encourage or enable any other individual to do any of the foregoing.

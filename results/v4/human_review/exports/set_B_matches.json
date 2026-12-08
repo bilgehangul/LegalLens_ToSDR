@@ -1,0 +1,2041 @@
+{
+ "format": "human_review_export/1",
+ "deck_id": "set_B_matches",
+ "deck_hash": "dd291a71246b2d63c869fbdc9734c79e3becd96b87a0155881e07b9090386ed5",
+ "exported_at": "2026-11-15T01:51:09.047Z",
+ "n_cards": 254,
+ "cards": [
+  {
+   "card_id": "m001",
+   "point_id": 681,
+   "finding_id": "F_854424e68365",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:28:33.103Z"
+  },
+  {
+   "card_id": "m002",
+   "point_id": 1329,
+   "finding_id": "F_77994b257294",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:28:40.311Z"
+  },
+  {
+   "card_id": "m003",
+   "point_id": 1347,
+   "finding_id": "F_7fa4cd0ff386",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:28:47.202Z"
+  },
+  {
+   "card_id": "m004",
+   "point_id": 4241,
+   "finding_id": "F_d8300ea4c54c",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:29:38.921Z"
+  },
+  {
+   "card_id": "m005",
+   "point_id": 5200,
+   "finding_id": "F_d2891a213294",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:29:52.635Z"
+  },
+  {
+   "card_id": "m006",
+   "point_id": 5205,
+   "finding_id": "F_d2891a213294",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:30:12.487Z"
+  },
+  {
+   "card_id": "m007",
+   "point_id": 5391,
+   "finding_id": "F_7aba7717374c",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:30:48.129Z"
+  },
+  {
+   "card_id": "m008",
+   "point_id": 5393,
+   "finding_id": "F_357a5d47791f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:30:51.992Z"
+  },
+  {
+   "card_id": "m009",
+   "point_id": 5394,
+   "finding_id": "F_a3aa0ae23fc0",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:02.080Z"
+  },
+  {
+   "card_id": "m010",
+   "point_id": 5395,
+   "finding_id": "F_e1448d02e0d3",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:04.673Z"
+  },
+  {
+   "card_id": "m011",
+   "point_id": 5396,
+   "finding_id": "F_5c68a069686d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:15.168Z"
+  },
+  {
+   "card_id": "m012",
+   "point_id": 5397,
+   "finding_id": "F_e93ac161a739",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:21.404Z"
+  },
+  {
+   "card_id": "m013",
+   "point_id": 5401,
+   "finding_id": "F_fb92305c8d20",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:24.661Z"
+  },
+  {
+   "card_id": "m014",
+   "point_id": 5402,
+   "finding_id": "F_3e362f2e009c",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:26.816Z"
+  },
+  {
+   "card_id": "m015",
+   "point_id": 5404,
+   "finding_id": "F_fb92305c8d20",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:41.012Z"
+  },
+  {
+   "card_id": "m016",
+   "point_id": 5407,
+   "finding_id": "F_5e6be8455e35",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:43.597Z"
+  },
+  {
+   "card_id": "m017",
+   "point_id": 5410,
+   "finding_id": "F_d0e15f92f555",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:31:46.363Z"
+  },
+  {
+   "card_id": "m018",
+   "point_id": 5412,
+   "finding_id": "F_678619ff6970",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:32.230Z"
+  },
+  {
+   "card_id": "m019",
+   "point_id": 5413,
+   "finding_id": "F_a4b647b4c2a0",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:37.928Z"
+  },
+  {
+   "card_id": "m020",
+   "point_id": 5662,
+   "finding_id": "F_7ec5a6428ab3",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:43.158Z"
+  },
+  {
+   "card_id": "m021",
+   "point_id": 5663,
+   "finding_id": "F_7ec5a6428ab3",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:44.525Z"
+  },
+  {
+   "card_id": "m022",
+   "point_id": 5664,
+   "finding_id": "F_812ae2090abd",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:49.015Z"
+  },
+  {
+   "card_id": "m023",
+   "point_id": 5666,
+   "finding_id": "F_d6b5bc7f7f4d",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:57.161Z"
+  },
+  {
+   "card_id": "m024",
+   "point_id": 5673,
+   "finding_id": "F_390c5b812202",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:32:59.866Z"
+  },
+  {
+   "card_id": "m025",
+   "point_id": 5677,
+   "finding_id": "F_c2a3aab913d0",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:07.176Z"
+  },
+  {
+   "card_id": "m026",
+   "point_id": 6425,
+   "finding_id": "F_47693fd0d63e",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:19.485Z"
+  },
+  {
+   "card_id": "m027",
+   "point_id": 6427,
+   "finding_id": "F_e0f0367a81ac",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:22.126Z"
+  },
+  {
+   "card_id": "m028",
+   "point_id": 6429,
+   "finding_id": "F_82299210de5a",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:23.920Z"
+  },
+  {
+   "card_id": "m029",
+   "point_id": 6431,
+   "finding_id": "F_146370c4d682",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:25.733Z"
+  },
+  {
+   "card_id": "m030",
+   "point_id": 6432,
+   "finding_id": "F_641a46dd39e2",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:26.685Z"
+  },
+  {
+   "card_id": "m031",
+   "point_id": 6799,
+   "finding_id": "F_da09d87453e2",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:27.450Z"
+  },
+  {
+   "card_id": "m032",
+   "point_id": 6802,
+   "finding_id": "F_e567391095df",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:32.661Z"
+  },
+  {
+   "card_id": "m033",
+   "point_id": 6803,
+   "finding_id": "F_e567391095df",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:33.829Z"
+  },
+  {
+   "card_id": "m034",
+   "point_id": 6804,
+   "finding_id": "F_4184871a2092",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:35.485Z"
+  },
+  {
+   "card_id": "m035",
+   "point_id": 6806,
+   "finding_id": "F_b42820fc83ad",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:39.615Z"
+  },
+  {
+   "card_id": "m036",
+   "point_id": 6809,
+   "finding_id": "F_7c3cb7c45b1e",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:43.294Z"
+  },
+  {
+   "card_id": "m037",
+   "point_id": 6814,
+   "finding_id": "F_f337f07f1134",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:47.969Z"
+  },
+  {
+   "card_id": "m038",
+   "point_id": 6816,
+   "finding_id": "F_5e7f85312b72",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:51.883Z"
+  },
+  {
+   "card_id": "m039",
+   "point_id": 6817,
+   "finding_id": "F_609f2ceb8b4e",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:53.329Z"
+  },
+  {
+   "card_id": "m040",
+   "point_id": 6819,
+   "finding_id": "F_4ae467542c95",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:54.665Z"
+  },
+  {
+   "card_id": "m041",
+   "point_id": 7391,
+   "finding_id": "F_6837bd5d1ead",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:58.392Z"
+  },
+  {
+   "card_id": "m042",
+   "point_id": 7392,
+   "finding_id": "F_ece3f83bcb6f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:33:59.819Z"
+  },
+  {
+   "card_id": "m043",
+   "point_id": 7709,
+   "finding_id": "F_4409d2631fbb",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:01.513Z"
+  },
+  {
+   "card_id": "m044",
+   "point_id": 8271,
+   "finding_id": "F_1ebc305b305c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:02.644Z"
+  },
+  {
+   "card_id": "m045",
+   "point_id": 8383,
+   "finding_id": "F_466db2a4f5a9",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:10.943Z"
+  },
+  {
+   "card_id": "m046",
+   "point_id": 8484,
+   "finding_id": "F_53189821c93a",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:11.597Z"
+  },
+  {
+   "card_id": "m047",
+   "point_id": 8485,
+   "finding_id": "F_18b84528e278",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:13.425Z"
+  },
+  {
+   "card_id": "m048",
+   "point_id": 8679,
+   "finding_id": "F_b586fd68ba99",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:17.085Z"
+  },
+  {
+   "card_id": "m049",
+   "point_id": 8682,
+   "finding_id": "F_c79ca84be887",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:17.768Z"
+  },
+  {
+   "card_id": "m050",
+   "point_id": 8686,
+   "finding_id": "F_29e8002aa1c3",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:18.555Z"
+  },
+  {
+   "card_id": "m051",
+   "point_id": 8688,
+   "finding_id": "F_29e8002aa1c3",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:18.968Z"
+  },
+  {
+   "card_id": "m052",
+   "point_id": 8693,
+   "finding_id": "F_8b683727ea4c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:28.346Z"
+  },
+  {
+   "card_id": "m053",
+   "point_id": 8696,
+   "finding_id": "F_e2c08bb9ed78",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:29.571Z"
+  },
+  {
+   "card_id": "m054",
+   "point_id": 8699,
+   "finding_id": "F_03235f4a5520",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:33.891Z"
+  },
+  {
+   "card_id": "m055",
+   "point_id": 8720,
+   "finding_id": "F_390c5b812202",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:47.069Z"
+  },
+  {
+   "card_id": "m056",
+   "point_id": 8721,
+   "finding_id": "F_cdf1e16fcb7b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:49.846Z"
+  },
+  {
+   "card_id": "m057",
+   "point_id": 8722,
+   "finding_id": "F_35b8df26fa24",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:50.971Z"
+  },
+  {
+   "card_id": "m058",
+   "point_id": 8725,
+   "finding_id": "F_b470f718e95c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:56.350Z"
+  },
+  {
+   "card_id": "m059",
+   "point_id": 8727,
+   "finding_id": "F_4d7bfd6426d5",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:34:57.090Z"
+  },
+  {
+   "card_id": "m060",
+   "point_id": 8728,
+   "finding_id": "F_d6b5bc7f7f4d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:07.440Z"
+  },
+  {
+   "card_id": "m061",
+   "point_id": 8729,
+   "finding_id": "F_d4d8813e5426",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:09.558Z"
+  },
+  {
+   "card_id": "m062",
+   "point_id": 8731,
+   "finding_id": "F_8d7b46fb9e7c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:10.834Z"
+  },
+  {
+   "card_id": "m063",
+   "point_id": 10227,
+   "finding_id": "F_d2e503b7fe45",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:16.399Z"
+  },
+  {
+   "card_id": "m064",
+   "point_id": 10231,
+   "finding_id": "F_0385c3ac1783",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:18.148Z"
+  },
+  {
+   "card_id": "m065",
+   "point_id": 10232,
+   "finding_id": "F_ac97881fc0ab",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:18.985Z"
+  },
+  {
+   "card_id": "m066",
+   "point_id": 10233,
+   "finding_id": "F_612e7de0b67d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:19.507Z"
+  },
+  {
+   "card_id": "m067",
+   "point_id": 13225,
+   "finding_id": "F_0bdeeea6243e",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:21.894Z"
+  },
+  {
+   "card_id": "m068",
+   "point_id": 13229,
+   "finding_id": "F_78b197a3cc0b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:24.271Z"
+  },
+  {
+   "card_id": "m069",
+   "point_id": 13230,
+   "finding_id": "F_18f5ccd48493",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:25.921Z"
+  },
+  {
+   "card_id": "m070",
+   "point_id": 13232,
+   "finding_id": "F_50a4407bbc8f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:26.883Z"
+  },
+  {
+   "card_id": "m071",
+   "point_id": 14200,
+   "finding_id": "F_c36d70b1d6dc",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:28.857Z"
+  },
+  {
+   "card_id": "m072",
+   "point_id": 14834,
+   "finding_id": "F_a331948f3c06",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:33.343Z"
+  },
+  {
+   "card_id": "m073",
+   "point_id": 14837,
+   "finding_id": "F_d2e503b7fe45",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:37.046Z"
+  },
+  {
+   "card_id": "m074",
+   "point_id": 14840,
+   "finding_id": "F_cc56e3a2cb9f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:38.093Z"
+  },
+  {
+   "card_id": "m075",
+   "point_id": 14841,
+   "finding_id": "F_a00b7d9858cb",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:38.891Z"
+  },
+  {
+   "card_id": "m076",
+   "point_id": 14924,
+   "finding_id": "F_03a3c9eb4c4b",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:40.678Z"
+  },
+  {
+   "card_id": "m077",
+   "point_id": 14931,
+   "finding_id": "F_3aa3fa951aa1",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:54.146Z"
+  },
+  {
+   "card_id": "m078",
+   "point_id": 14937,
+   "finding_id": "F_8eed3b1480ac",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:57.589Z"
+  },
+  {
+   "card_id": "m079",
+   "point_id": 14938,
+   "finding_id": "F_8eed3b1480ac",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:35:58.283Z"
+  },
+  {
+   "card_id": "m080",
+   "point_id": 14945,
+   "finding_id": "F_8eed3b1480ac",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:05.632Z"
+  },
+  {
+   "card_id": "m081",
+   "point_id": 14964,
+   "finding_id": "F_d89105860628",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:06.724Z"
+  },
+  {
+   "card_id": "m082",
+   "point_id": 14966,
+   "finding_id": "F_ad7ef0374084",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:07.494Z"
+  },
+  {
+   "card_id": "m083",
+   "point_id": 14968,
+   "finding_id": "F_31d9cb0afe5f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:15.926Z"
+  },
+  {
+   "card_id": "m084",
+   "point_id": 14969,
+   "finding_id": "F_31d9cb0afe5f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:18.732Z"
+  },
+  {
+   "card_id": "m085",
+   "point_id": 14978,
+   "finding_id": "F_cd68c97386ea",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:20.863Z"
+  },
+  {
+   "card_id": "m086",
+   "point_id": 14980,
+   "finding_id": "F_bf9981c359ad",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:21.785Z"
+  },
+  {
+   "card_id": "m087",
+   "point_id": 14982,
+   "finding_id": "F_76316551d6fb",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:26.125Z"
+  },
+  {
+   "card_id": "m088",
+   "point_id": 14984,
+   "finding_id": "F_ce0021391028",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:28.314Z"
+  },
+  {
+   "card_id": "m089",
+   "point_id": 14988,
+   "finding_id": "F_3aa3fa951aa1",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:41.492Z"
+  },
+  {
+   "card_id": "m090",
+   "point_id": 14989,
+   "finding_id": "F_07e3e135f39f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:42.897Z"
+  },
+  {
+   "card_id": "m091",
+   "point_id": 14994,
+   "finding_id": "F_b3972657a326",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:43.698Z"
+  },
+  {
+   "card_id": "m092",
+   "point_id": 15001,
+   "finding_id": "F_36fc6c4806dc",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:36:47.395Z"
+  },
+  {
+   "card_id": "m093",
+   "point_id": 15003,
+   "finding_id": "F_a150a12b5d1f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:09.545Z"
+  },
+  {
+   "card_id": "m094",
+   "point_id": 15006,
+   "finding_id": "F_36eb24ccb529",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:10.609Z"
+  },
+  {
+   "card_id": "m095",
+   "point_id": 15009,
+   "finding_id": "F_1e1d08a167fa",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:13.080Z"
+  },
+  {
+   "card_id": "m096",
+   "point_id": 15140,
+   "finding_id": "F_813c49374bf7",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:15.829Z"
+  },
+  {
+   "card_id": "m097",
+   "point_id": 15141,
+   "finding_id": "F_8fc7f13e3219",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:17.373Z"
+  },
+  {
+   "card_id": "m098",
+   "point_id": 15143,
+   "finding_id": "F_736a79f220d8",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:18.248Z"
+  },
+  {
+   "card_id": "m099",
+   "point_id": 15147,
+   "finding_id": "F_83f770ce30fd",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:18.765Z"
+  },
+  {
+   "card_id": "m100",
+   "point_id": 15150,
+   "finding_id": "F_d60e89e294ac",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:19.569Z"
+  },
+  {
+   "card_id": "m101",
+   "point_id": 15153,
+   "finding_id": "F_cc65078b8f24",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:22.612Z"
+  },
+  {
+   "card_id": "m102",
+   "point_id": 15159,
+   "finding_id": "F_07c71c516239",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:24.963Z"
+  },
+  {
+   "card_id": "m103",
+   "point_id": 15160,
+   "finding_id": "F_3337a7dadf91",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:37.925Z"
+  },
+  {
+   "card_id": "m104",
+   "point_id": 15162,
+   "finding_id": "F_14886ce45c1b",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:37:49.950Z"
+  },
+  {
+   "card_id": "m105",
+   "point_id": 15163,
+   "finding_id": "F_a4466f21fd07",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:03.693Z"
+  },
+  {
+   "card_id": "m106",
+   "point_id": 15495,
+   "finding_id": "F_8e3641ea249d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:04.517Z"
+  },
+  {
+   "card_id": "m107",
+   "point_id": 15621,
+   "finding_id": "F_ed8a2240360c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:05.299Z"
+  },
+  {
+   "card_id": "m108",
+   "point_id": 16763,
+   "finding_id": "F_3ac1a31860f5",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:06.849Z"
+  },
+  {
+   "card_id": "m109",
+   "point_id": 16764,
+   "finding_id": "F_45bed40ea83f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:08.528Z"
+  },
+  {
+   "card_id": "m110",
+   "point_id": 16766,
+   "finding_id": "F_e83317323b89",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:09.435Z"
+  },
+  {
+   "card_id": "m111",
+   "point_id": 16767,
+   "finding_id": "F_e83317323b89",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:19.855Z"
+  },
+  {
+   "card_id": "m112",
+   "point_id": 16770,
+   "finding_id": "F_0f33f3a3b907",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:21.837Z"
+  },
+  {
+   "card_id": "m113",
+   "point_id": 16773,
+   "finding_id": "F_2f85fb514219",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:26.286Z"
+  },
+  {
+   "card_id": "m114",
+   "point_id": 16774,
+   "finding_id": "F_2f85fb514219",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:30.197Z"
+  },
+  {
+   "card_id": "m115",
+   "point_id": 16775,
+   "finding_id": "F_2f85fb514219",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:31.616Z"
+  },
+  {
+   "card_id": "m116",
+   "point_id": 16777,
+   "finding_id": "F_2855f8dcdc2b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:41.355Z"
+  },
+  {
+   "card_id": "m117",
+   "point_id": 16783,
+   "finding_id": "F_474f8048e23b",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:43.709Z"
+  },
+  {
+   "card_id": "m118",
+   "point_id": 16785,
+   "finding_id": "F_9ac74cc578df",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:46.677Z"
+  },
+  {
+   "card_id": "m119",
+   "point_id": 16786,
+   "finding_id": "F_9ac74cc578df",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:48.525Z"
+  },
+  {
+   "card_id": "m120",
+   "point_id": 16798,
+   "finding_id": "F_b541e4dfc261",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:50.623Z"
+  },
+  {
+   "card_id": "m121",
+   "point_id": 16802,
+   "finding_id": "F_21b41bb3a1d5",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:51.383Z"
+  },
+  {
+   "card_id": "m122",
+   "point_id": 16806,
+   "finding_id": "F_7fa0ba076fee",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:38:52.936Z"
+  },
+  {
+   "card_id": "m123",
+   "point_id": 16810,
+   "finding_id": "F_c70ad42c9932",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:06.865Z"
+  },
+  {
+   "card_id": "m124",
+   "point_id": 16811,
+   "finding_id": "F_a346eaec5d22",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:08.881Z"
+  },
+  {
+   "card_id": "m125",
+   "point_id": 16816,
+   "finding_id": "F_ad095006820e",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:14.294Z"
+  },
+  {
+   "card_id": "m126",
+   "point_id": 16817,
+   "finding_id": "F_16c06500e975",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:17.384Z"
+  },
+  {
+   "card_id": "m127",
+   "point_id": 17231,
+   "finding_id": "F_9ffc4a8d3250",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:21.657Z"
+  },
+  {
+   "card_id": "m128",
+   "point_id": 17234,
+   "finding_id": "F_41db18b62552",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:24.028Z"
+  },
+  {
+   "card_id": "m129",
+   "point_id": 17235,
+   "finding_id": "F_41db18b62552",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:28.699Z"
+  },
+  {
+   "card_id": "m130",
+   "point_id": 17239,
+   "finding_id": "F_5c67e66024b7",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:30.084Z"
+  },
+  {
+   "card_id": "m131",
+   "point_id": 17240,
+   "finding_id": "F_f3e016583f1f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:31.256Z"
+  },
+  {
+   "card_id": "m132",
+   "point_id": 17241,
+   "finding_id": "F_16ffa4ae3a8b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:34.778Z"
+  },
+  {
+   "card_id": "m133",
+   "point_id": 17254,
+   "finding_id": "F_fe1a8ba24473",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:54.397Z"
+  },
+  {
+   "card_id": "m134",
+   "point_id": 17257,
+   "finding_id": "F_582ee93e9975",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:39:58.773Z"
+  },
+  {
+   "card_id": "m135",
+   "point_id": 19415,
+   "finding_id": "F_aa0939b51225",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:00.637Z"
+  },
+  {
+   "card_id": "m136",
+   "point_id": 19418,
+   "finding_id": "F_f104734849b8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:01.220Z"
+  },
+  {
+   "card_id": "m137",
+   "point_id": 19419,
+   "finding_id": "F_e2a363b2918c",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:03.190Z"
+  },
+  {
+   "card_id": "m138",
+   "point_id": 19420,
+   "finding_id": "F_ce872fe0573a",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:07.813Z"
+  },
+  {
+   "card_id": "m139",
+   "point_id": 19421,
+   "finding_id": "F_002378808c76",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:11.047Z"
+  },
+  {
+   "card_id": "m140",
+   "point_id": 19422,
+   "finding_id": "F_c78bd89708f0",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:15.145Z"
+  },
+  {
+   "card_id": "m141",
+   "point_id": 19424,
+   "finding_id": "F_f104734849b8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:19.553Z"
+  },
+  {
+   "card_id": "m142",
+   "point_id": 19426,
+   "finding_id": "F_d550f84ba8be",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:22.931Z"
+  },
+  {
+   "card_id": "m143",
+   "point_id": 19427,
+   "finding_id": "F_a981c361fdc1",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:26.173Z"
+  },
+  {
+   "card_id": "m144",
+   "point_id": 19428,
+   "finding_id": "F_f104734849b8",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:36.271Z"
+  },
+  {
+   "card_id": "m145",
+   "point_id": 19553,
+   "finding_id": "F_7e82b203ee22",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:39.016Z"
+  },
+  {
+   "card_id": "m146",
+   "point_id": 19558,
+   "finding_id": "F_b026f4e86768",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:41.702Z"
+  },
+  {
+   "card_id": "m147",
+   "point_id": 19559,
+   "finding_id": "F_a318f608869b",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:46.670Z"
+  },
+  {
+   "card_id": "m148",
+   "point_id": 19562,
+   "finding_id": "F_dad67a265dc8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:49.873Z"
+  },
+  {
+   "card_id": "m149",
+   "point_id": 19563,
+   "finding_id": "F_c1d451a48434",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:55.375Z"
+  },
+  {
+   "card_id": "m150",
+   "point_id": 19565,
+   "finding_id": "F_43e679a256f8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:40:57.376Z"
+  },
+  {
+   "card_id": "m151",
+   "point_id": 19568,
+   "finding_id": "F_f9ae06cf134f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:06.177Z"
+  },
+  {
+   "card_id": "m152",
+   "point_id": 19943,
+   "finding_id": "F_ba5529ef846b",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:07.860Z"
+  },
+  {
+   "card_id": "m153",
+   "point_id": 19944,
+   "finding_id": "F_06288798ca9e",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:16.958Z"
+  },
+  {
+   "card_id": "m154",
+   "point_id": 20015,
+   "finding_id": "F_ba8e418292bd",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:19.056Z"
+  },
+  {
+   "card_id": "m155",
+   "point_id": 20017,
+   "finding_id": "F_99048b37578d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:20.677Z"
+  },
+  {
+   "card_id": "m156",
+   "point_id": 20029,
+   "finding_id": "F_54c9e920ddb3",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:24.358Z"
+  },
+  {
+   "card_id": "m157",
+   "point_id": 20043,
+   "finding_id": "F_66af0f7776e0",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:29.449Z"
+  },
+  {
+   "card_id": "m158",
+   "point_id": 20044,
+   "finding_id": "F_66af0f7776e0",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:33.801Z"
+  },
+  {
+   "card_id": "m159",
+   "point_id": 20045,
+   "finding_id": "F_951d4eb8375d",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:37.643Z"
+  },
+  {
+   "card_id": "m160",
+   "point_id": 20048,
+   "finding_id": "F_56cb9818d877",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:38.872Z"
+  },
+  {
+   "card_id": "m161",
+   "point_id": 20050,
+   "finding_id": "F_9524dfb9af3b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:39.920Z"
+  },
+  {
+   "card_id": "m162",
+   "point_id": 20052,
+   "finding_id": "F_75c3f15c7aa8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:42.643Z"
+  },
+  {
+   "card_id": "m163",
+   "point_id": 20056,
+   "finding_id": "F_4135be892aa9",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:47.519Z"
+  },
+  {
+   "card_id": "m164",
+   "point_id": 20060,
+   "finding_id": "F_0a737840b20d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:48.663Z"
+  },
+  {
+   "card_id": "m165",
+   "point_id": 20062,
+   "finding_id": "F_ec1bbacdbc2d",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:53.246Z"
+  },
+  {
+   "card_id": "m166",
+   "point_id": 20068,
+   "finding_id": "F_0c67fbd96f93",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:41:56.464Z"
+  },
+  {
+   "card_id": "m167",
+   "point_id": 20069,
+   "finding_id": "F_2cc048aec110",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:00.339Z"
+  },
+  {
+   "card_id": "m168",
+   "point_id": 20071,
+   "finding_id": "F_35368f298f56",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:04.345Z"
+  },
+  {
+   "card_id": "m169",
+   "point_id": 20074,
+   "finding_id": "F_aea992f1254c",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:07.817Z"
+  },
+  {
+   "card_id": "m170",
+   "point_id": 20201,
+   "finding_id": "F_9f4619c19be2",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:10.239Z"
+  },
+  {
+   "card_id": "m171",
+   "point_id": 20202,
+   "finding_id": "F_2c6fe044b2f9",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:11.471Z"
+  },
+  {
+   "card_id": "m172",
+   "point_id": 20210,
+   "finding_id": "F_115e42911216",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:22.656Z"
+  },
+  {
+   "card_id": "m173",
+   "point_id": 20212,
+   "finding_id": "F_49307bafcc83",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:24.931Z"
+  },
+  {
+   "card_id": "m174",
+   "point_id": 20217,
+   "finding_id": "F_f5a7f29c3da8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:35.935Z"
+  },
+  {
+   "card_id": "m175",
+   "point_id": 20218,
+   "finding_id": "F_c6d72cfd50c7",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:36.805Z"
+  },
+  {
+   "card_id": "m176",
+   "point_id": 20542,
+   "finding_id": "F_7d984e87e943",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:38.407Z"
+  },
+  {
+   "card_id": "m177",
+   "point_id": 20545,
+   "finding_id": "F_74a71ead5b3e",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:39.331Z"
+  },
+  {
+   "card_id": "m178",
+   "point_id": 20550,
+   "finding_id": "F_3f0c1f90c161",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:44.097Z"
+  },
+  {
+   "card_id": "m179",
+   "point_id": 20941,
+   "finding_id": "F_cf93a4356c66",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:54.508Z"
+  },
+  {
+   "card_id": "m180",
+   "point_id": 21358,
+   "finding_id": "F_ad3c33135f50",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:42:57.374Z"
+  },
+  {
+   "card_id": "m181",
+   "point_id": 21360,
+   "finding_id": "F_10f1db680dbd",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:00.846Z"
+  },
+  {
+   "card_id": "m182",
+   "point_id": 21361,
+   "finding_id": "F_0ab425fec709",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:02.707Z"
+  },
+  {
+   "card_id": "m183",
+   "point_id": 21364,
+   "finding_id": "F_035e0c68be1e",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:07.142Z"
+  },
+  {
+   "card_id": "m184",
+   "point_id": 21365,
+   "finding_id": "F_035e0c68be1e",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:08.422Z"
+  },
+  {
+   "card_id": "m185",
+   "point_id": 21369,
+   "finding_id": "F_90641962354e",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:11.156Z"
+  },
+  {
+   "card_id": "m186",
+   "point_id": 21371,
+   "finding_id": "F_76b91934629c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:12.798Z"
+  },
+  {
+   "card_id": "m187",
+   "point_id": 21372,
+   "finding_id": "F_644956e232d8",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:14.713Z"
+  },
+  {
+   "card_id": "m188",
+   "point_id": 21373,
+   "finding_id": "F_8161a278d48e",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:26.612Z"
+  },
+  {
+   "card_id": "m189",
+   "point_id": 21374,
+   "finding_id": "F_e69d158db7d8",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:29.279Z"
+  },
+  {
+   "card_id": "m190",
+   "point_id": 21648,
+   "finding_id": "F_fa3e1ebaf67c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:30.438Z"
+  },
+  {
+   "card_id": "m191",
+   "point_id": 21649,
+   "finding_id": "F_e1fa05149f21",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:32.883Z"
+  },
+  {
+   "card_id": "m192",
+   "point_id": 21650,
+   "finding_id": "F_e1fa05149f21",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:37.401Z"
+  },
+  {
+   "card_id": "m193",
+   "point_id": 21660,
+   "finding_id": "F_7cc40bcd90da",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:42.234Z"
+  },
+  {
+   "card_id": "m194",
+   "point_id": 22510,
+   "finding_id": "F_91661bd05af0",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:44.897Z"
+  },
+  {
+   "card_id": "m195",
+   "point_id": 23088,
+   "finding_id": "F_41db18b62552",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:43:51.592Z"
+  },
+  {
+   "card_id": "m196",
+   "point_id": 23330,
+   "finding_id": "F_8656071fabb6",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:04.169Z"
+  },
+  {
+   "card_id": "m197",
+   "point_id": 23332,
+   "finding_id": "F_fb0e88c9fc91",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:07.583Z"
+  },
+  {
+   "card_id": "m198",
+   "point_id": 23337,
+   "finding_id": "F_728c06864314",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:13.869Z"
+  },
+  {
+   "card_id": "m199",
+   "point_id": 24009,
+   "finding_id": "F_9dab90c82426",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:24.019Z"
+  },
+  {
+   "card_id": "m200",
+   "point_id": 24014,
+   "finding_id": "F_9fc9382ca82f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:26.655Z"
+  },
+  {
+   "card_id": "m201",
+   "point_id": 25388,
+   "finding_id": "F_29518a108415",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:35.795Z"
+  },
+  {
+   "card_id": "m202",
+   "point_id": 26471,
+   "finding_id": "F_d60e89e294ac",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:43.135Z"
+  },
+  {
+   "card_id": "m203",
+   "point_id": 26869,
+   "finding_id": "F_e4bc8f28c062",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:48.524Z"
+  },
+  {
+   "card_id": "m204",
+   "point_id": 26948,
+   "finding_id": "F_5921440a662f",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:54.290Z"
+  },
+  {
+   "card_id": "m205",
+   "point_id": 27732,
+   "finding_id": "F_76316551d6fb",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:55.395Z"
+  },
+  {
+   "card_id": "m206",
+   "point_id": 28057,
+   "finding_id": "F_4b7f67bad479",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:44:58.551Z"
+  },
+  {
+   "card_id": "m207",
+   "point_id": 28060,
+   "finding_id": "F_d7e751916a26",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:01.638Z"
+  },
+  {
+   "card_id": "m208",
+   "point_id": 28061,
+   "finding_id": "F_108aa200b735",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:02.967Z"
+  },
+  {
+   "card_id": "m209",
+   "point_id": 28532,
+   "finding_id": "F_d58437d85226",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:05.380Z"
+  },
+  {
+   "card_id": "m210",
+   "point_id": 28533,
+   "finding_id": "F_d32b7da372c6",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:07.920Z"
+  },
+  {
+   "card_id": "m211",
+   "point_id": 28535,
+   "finding_id": "F_68a8b0646633",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:16.157Z"
+  },
+  {
+   "card_id": "m212",
+   "point_id": 28537,
+   "finding_id": "F_3024c6d62a90",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:27.589Z"
+  },
+  {
+   "card_id": "m213",
+   "point_id": 28545,
+   "finding_id": "F_f002912f43d0",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:30.027Z"
+  },
+  {
+   "card_id": "m214",
+   "point_id": 28546,
+   "finding_id": "F_3902b80293a0",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:33.635Z"
+  },
+  {
+   "card_id": "m215",
+   "point_id": 28588,
+   "finding_id": "F_d30de7ad5aef",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:37.049Z"
+  },
+  {
+   "card_id": "m216",
+   "point_id": 29091,
+   "finding_id": "F_e5610dd5b8fb",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:38.467Z"
+  },
+  {
+   "card_id": "m217",
+   "point_id": 29119,
+   "finding_id": "F_7a204b1f09f6",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:41.953Z"
+  },
+  {
+   "card_id": "m218",
+   "point_id": 29124,
+   "finding_id": "F_3ad16f76ab40",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:43.241Z"
+  },
+  {
+   "card_id": "m219",
+   "point_id": 29125,
+   "finding_id": "F_3ad16f76ab40",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:45:47.746Z"
+  },
+  {
+   "card_id": "m220",
+   "point_id": 29213,
+   "finding_id": "F_4142b7f4b538",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:06.217Z"
+  },
+  {
+   "card_id": "m221",
+   "point_id": 29871,
+   "finding_id": "F_2b06d2196226",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:10.699Z"
+  },
+  {
+   "card_id": "m222",
+   "point_id": 29873,
+   "finding_id": "F_d8df206b6e6c",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:13.151Z"
+  },
+  {
+   "card_id": "m223",
+   "point_id": 29878,
+   "finding_id": "F_e7b3274ccd36",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:16.343Z"
+  },
+  {
+   "card_id": "m224",
+   "point_id": 31651,
+   "finding_id": "F_56ba64236dd7",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:18.325Z"
+  },
+  {
+   "card_id": "m225",
+   "point_id": 31652,
+   "finding_id": "F_9f4282180663",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:19.173Z"
+  },
+  {
+   "card_id": "m226",
+   "point_id": 31657,
+   "finding_id": "F_6c5d54a8c773",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:27.768Z"
+  },
+  {
+   "card_id": "m227",
+   "point_id": 31661,
+   "finding_id": "F_c79db8b1e321",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:30.777Z"
+  },
+  {
+   "card_id": "m228",
+   "point_id": 31666,
+   "finding_id": "F_670eb08fcb9b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:36.867Z"
+  },
+  {
+   "card_id": "m229",
+   "point_id": 31674,
+   "finding_id": "F_6c5f18f28ed5",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:39.087Z"
+  },
+  {
+   "card_id": "m230",
+   "point_id": 35048,
+   "finding_id": "F_b550bbb8e0d0",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:46:42.041Z"
+  },
+  {
+   "card_id": "m231",
+   "point_id": 35051,
+   "finding_id": "F_dd2e8de9ca71",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:06.858Z"
+  },
+  {
+   "card_id": "m232",
+   "point_id": 39435,
+   "finding_id": "F_428e1fc3a47a",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:08.880Z"
+  },
+  {
+   "card_id": "m233",
+   "point_id": 43189,
+   "finding_id": "F_f5d2f092aa49",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:20.680Z"
+  },
+  {
+   "card_id": "m234",
+   "point_id": 65747,
+   "finding_id": "F_7c47ee0fe31a",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:28.375Z"
+  },
+  {
+   "card_id": "m235",
+   "point_id": 67814,
+   "finding_id": "F_84fb71f5c04f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:32.023Z"
+  },
+  {
+   "card_id": "m236",
+   "point_id": 68684,
+   "finding_id": "F_84fb71f5c04f",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:33.211Z"
+  },
+  {
+   "card_id": "m237",
+   "point_id": 72942,
+   "finding_id": "F_372d25a528cc",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:38.818Z"
+  },
+  {
+   "card_id": "m238",
+   "point_id": 75642,
+   "finding_id": "F_6dff67fa625d",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:41.000Z"
+  },
+  {
+   "card_id": "m239",
+   "point_id": 75656,
+   "finding_id": "F_33856e5c4a78",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:44.149Z"
+  },
+  {
+   "card_id": "m240",
+   "point_id": 75671,
+   "finding_id": "F_9f77d0035e75",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:47:45.916Z"
+  },
+  {
+   "card_id": "m241",
+   "point_id": 75679,
+   "finding_id": "F_8e11d26a6fb7",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:01.594Z"
+  },
+  {
+   "card_id": "m242",
+   "point_id": 103193,
+   "finding_id": "F_d8773b67dc87",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:06.176Z"
+  },
+  {
+   "card_id": "m243",
+   "point_id": 106433,
+   "finding_id": "F_33856e5c4a78",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:10.536Z"
+  },
+  {
+   "card_id": "m244",
+   "point_id": 109055,
+   "finding_id": "F_37ecc0c991d6",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:26.061Z"
+  },
+  {
+   "card_id": "m245",
+   "point_id": 122668,
+   "finding_id": "F_33856e5c4a78",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:36.513Z"
+  },
+  {
+   "card_id": "m246",
+   "point_id": 144239,
+   "finding_id": "F_79e2f1309ead",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:40.193Z"
+  },
+  {
+   "card_id": "m247",
+   "point_id": 147338,
+   "finding_id": "F_e20904c50e51",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:48:52.041Z"
+  },
+  {
+   "card_id": "m248",
+   "point_id": 197095,
+   "finding_id": "F_65a90a76b829",
+   "decision": "accept",
+   "note": "",
+   "decided_at": "2026-11-15T01:49:04.570Z"
+  },
+  {
+   "card_id": "m249",
+   "point_id": 266232,
+   "finding_id": "F_9e832391a94b",
+   "decision": "unsure",
+   "note": "",
+   "decided_at": "2026-11-15T01:49:19.736Z"
+  },
+  {
+   "card_id": "m250",
+   "point_id": 292023,
+   "finding_id": "F_5a320cca3f8d",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:50:30.535Z"
+  },
+  {
+   "card_id": "m251",
+   "point_id": 298667,
+   "finding_id": "F_17ef87ae1c34",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:50:39.288Z"
+  },
+  {
+   "card_id": "m252",
+   "point_id": 303544,
+   "finding_id": "F_9e832391a94b",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:50:43.189Z"
+  },
+  {
+   "card_id": "m253",
+   "point_id": 304999,
+   "finding_id": "F_cf93a4356c66",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:50:47.751Z"
+  },
+  {
+   "card_id": "m254",
+   "point_id": 318357,
+   "finding_id": "F_7b61e3d22144",
+   "decision": "decline",
+   "note": "",
+   "decided_at": "2026-11-15T01:51:02.320Z"
+  }
+ ]
+}

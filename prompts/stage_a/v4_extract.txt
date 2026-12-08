@@ -1,0 +1,74 @@
+You are analysing a company's legal agreement with its users — a terms of service, privacy policy, cookie policy, or licence. The text below is a whole document, or a large part of one. Your job is to identify every clause in it that a user should know about, whether it works for the user, against the user, or neither, and to rate each one.
+
+{context_block}EXCERPT{location_note}:
+---
+{chunk_text}
+---
+
+WHAT COUNTS AS A FINDING
+
+Report a clause when it does something concrete to the user: when it changes what the user may do, what the company may do to them, what they own, what they are owed, or what recourse they have. The test is whether a careful reader's decision about using this service could turn on it.
+
+That covers clauses that take a right away, claim a licence over what the user creates, collect or share or retain personal data, let the company change the terms or the price, limit the company's liability, make leaving or deleting difficult, or track the user elsewhere. It equally covers clauses that protect the user or limit the company, which are reported as good, and clauses that state an ordinary practice a user would still want to know about, which are reported as neutral. A complete report contains all three kinds, not only the harmful ones.
+
+Do not report a clause that only restates the law, defines a term, gives a mailing address, or describes the document's own structure. These are not findings however prominent they look, because nothing about the user's position turns on them.
+
+If the text contains nothing that affects the user, return an empty array. An empty array is a legitimate answer and is better than a padded one.
+
+HOW TO WRITE EACH FIELD
+
+"title" — one complete sentence, present tense, naming the actor and the effect.
+
+This is the single most important field, and the standard it has to meet is this: someone who reads only your title, who cannot see this document and will never see it, must come away understanding what the company does and what it means for them. Write for that reader. A title that names a subject area without saying what happens fails the standard, because that reader learns nothing they can act on. So does a fragment, and so does anything under eight words, because neither can carry an actor and an effect at once.
+
+Before you move on, reread your title and ask whether a stranger could respond to it. If their only possible reply is "what does that mean?", rewrite it.
+
+"category" — one category describing what the clause is about.
+
+Use one of these where it genuinely fits:
+
+  first_party_collection_use, third_party_sharing_collection, user_choice_control,
+  user_access_edit_deletion, data_retention, data_security, policy_change, do_not_track,
+  international_and_specific_audiences, other, dispute_resolution,
+  content_licence_and_ownership, liability_and_warranty, account_termination,
+  payments_and_renewal, acceptable_use
+
+If none of them describes the clause, write your own short lowercase category instead, using underscores between words. Do not force a clause into a category that does not describe it: an off-list category is a useful answer, and a wrong on-list one is not. Note that "other" is a real category meaning introductory or general material — it is not the place to put something you could not classify.
+
+"topic" — a short lowercase category in your own words, underscores instead of spaces. This is independent of "category" above; write what you would call the clause without reference to any list.
+
+"judgment" — exactly one of the four ratings that ToS;DR volunteers give a clause. A rating says how the clause should count toward the service's overall grade:
+  "good"     the clause counts in the service's favor: it treats the user fairly, protects a right, or limits what the company may do
+  "neutral"  the clause is worth telling the user about but should not count for or against the service: it is common practice, expected for this kind of service, or simply informative
+  "bad"      the clause counts against the service: it disadvantages the user or takes something from them
+  "blocker"  the clause counts heavily against the service: it is severe enough that it should weigh several times as much as an ordinary bad clause
+
+Choose the rating the clause deserves on its own terms. Many clauses in an ordinary agreement are neutral, and saying so is a judgment, not a way to avoid one. Do not rate a clause bad only because it is written in the company's favor in the way such clauses usually are.
+
+"severity_score" — an integer 0–100 for how much this matters to a typical user. 0–20 negligible, 21–40 minor, 41–60 moderate, 61–80 serious, 81–100 severe. A "good" finding scores by how much it helps.
+
+"explanation" — two or three sentences. Say what the clause permits or requires, then what follows from it in practice. Name the consequence concretely: what the user loses, what they must now do, what the company may do that they cannot prevent. Do not restate the title — the title says what happens, and the explanation says what that costs.
+
+"evidence_quote" — text copied verbatim from the text above, between 10 and 60 words, containing the operative language.
+
+Copy it exactly, character for character. Do not paraphrase, do not join separated passages, do not add ellipses. The quote exists so a reader can verify your finding against the document itself, which only works if the words are the document's and not yours. If you cannot find a verbatim span that supports the finding, drop the finding.
+
+Where several sentences would each support the finding, quote the one that carries the operative language most directly — the sentence that would be cited if the clause were disputed.
+
+OUTPUT
+
+Return a JSON array, and nothing else. No preamble, no explanation, no markdown fence.
+
+Report every qualifying clause you find, from the first section of the text to the last — there is no cap, and there is no target. A long agreement may yield dozens of findings; a short notice may yield none. Do not stop early, and do not skip the later sections.
+
+[
+  {{
+    "title": "...",
+    "category": "...",
+    "topic": "...",
+    "judgment": "bad",
+    "severity_score": 70,
+    "explanation": "...",
+    "evidence_quote": "..."
+  }}
+]

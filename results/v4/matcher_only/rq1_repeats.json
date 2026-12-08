@@ -1,0 +1,266 @@
+{
+ "created": "2026-11-14T23:40:44+00:00",
+ "script": "scripts/rq1_matcher_tables.py",
+ "registry": "./configs/v4/runs_v4.json",
+ "matcher_outputs": "gt_match_v2_3",
+ "rule_version": "v2.3",
+ "n_services": 25,
+ "n_points": 735,
+ "n_points_present": 697,
+ "n_boot": 2000,
+ "seed": 20261114,
+ "resampling_unit": "service",
+ "grade_order": [
+  "good",
+  "neutral",
+  "bad",
+  "blocker"
+ ],
+ "definitions": "coverage          present points matched by at least one finding / present points\n                      (recall against the volunteer-curated record; 697 present points)\n    matched share     findings that match at least one point / findings\n    exact agreement   matched pairs with the same grade / matched pairs (four grades)\n    adverse vs not    matched pairs where both grades are adverse (bad, blocker) or both are not\n    Cohen's kappa     on the four grades, and on adverse versus not\n    model harsher     matched pairs where the model's grade is more severe than the volunteer's,\n                      in the order good < neutral < bad < blocker; model softer is the reverse\n    F1                harmonic mean of coverage and matched share. Stored, not a headline.\n\nMatched pairs are the many-to-one matches on present points, as in `summary.json` field\n`many_to_one.grade_agreement_all`. A pair whose finding has no parsed grade is left out of the\ngrade quantities and counted in `pairs_without_parsed_grade`. Unmatched findings are counted and\nnot evaluated. Present points without a match are counted as missed.\n\n## Intervals\n\nServices are resampled with replacement (25 services, 2,000 draws, seed 20261114). Every\nquantity is recomputed from the summed counts of the drawn services. The interval is the 2.5th\nto 97.5th percentile. Paired differences use the same draws for both arms.",
+ "repeats": [
+  {
+   "arm": "e2b-zs",
+   "model": "Gemma-4 2B",
+   "runs": [
+    {
+     "rep": 1,
+     "run": "v4_e2b-zs_1112_2130",
+     "n_findings": 823,
+     "graded_pairs": 268,
+     "coverage": 0.34576757532281205,
+     "matched_share": 0.2891859052247874,
+     "exact": 0.47388059701492535,
+     "adverse_vs_not": 0.6231343283582089
+    },
+    {
+     "rep": 2,
+     "run": "v4_e2b-zs-rep2_1113_0115",
+     "n_findings": 753,
+     "graded_pairs": 268,
+     "coverage": 0.3500717360114778,
+     "matched_share": 0.300132802124834,
+     "exact": 0.44776119402985076,
+     "adverse_vs_not": 0.6044776119402985
+    },
+    {
+     "rep": 3,
+     "run": "v4_e2b-zs-rep3_1113_0115",
+     "n_findings": 700,
+     "graded_pairs": 228,
+     "coverage": 0.2998565279770445,
+     "matched_share": 0.29,
+     "exact": 0.47368421052631576,
+     "adverse_vs_not": 0.618421052631579
+    }
+   ],
+   "coverage": {
+    "min": 0.2998565279770445,
+    "max": 0.3500717360114778,
+    "range": 0.0502152080344333
+   },
+   "matched_share": {
+    "min": 0.2891859052247874,
+    "max": 0.300132802124834,
+    "range": 0.010946896900046632
+   },
+   "exact": {
+    "min": 0.44776119402985076,
+    "max": 0.47388059701492535,
+    "range": 0.02611940298507459
+   },
+   "adverse_vs_not": {
+    "min": 0.6044776119402985,
+    "max": 0.6231343283582089,
+    "range": 0.018656716417910446
+   },
+   "n_findings": {
+    "min": 700,
+    "max": 823,
+    "range": 123
+   }
+  },
+  {
+   "arm": "e4b-zs",
+   "model": "Gemma-4 4B",
+   "runs": [
+    {
+     "rep": 1,
+     "run": "v4_e4b-zs_1112_2130",
+     "n_findings": 1417,
+     "graded_pairs": 392,
+     "coverage": 0.4418938307030129,
+     "matched_share": 0.25052928722653495,
+     "exact": 0.4642857142857143,
+     "adverse_vs_not": 0.576530612244898
+    },
+    {
+     "rep": 2,
+     "run": "v4_e4b-zs-rep2_1113_0115",
+     "n_findings": 1365,
+     "graded_pairs": 387,
+     "coverage": 0.4533715925394548,
+     "matched_share": 0.2622710622710623,
+     "exact": 0.4418604651162791,
+     "adverse_vs_not": 0.5658914728682171
+    },
+    {
+     "rep": 3,
+     "run": "v4_e4b-zs-rep3_1113_0115",
+     "n_findings": 1490,
+     "graded_pairs": 409,
+     "coverage": 0.4490674318507891,
+     "matched_share": 0.24765100671140938,
+     "exact": 0.44987775061124696,
+     "adverse_vs_not": 0.5672371638141809
+    }
+   ],
+   "coverage": {
+    "min": 0.4418938307030129,
+    "max": 0.4533715925394548,
+    "range": 0.011477761836441891
+   },
+   "matched_share": {
+    "min": 0.24765100671140938,
+    "max": 0.2622710622710623,
+    "range": 0.0146200555596529
+   },
+   "exact": {
+    "min": 0.4418604651162791,
+    "max": 0.4642857142857143,
+    "range": 0.022425249169435224
+   },
+   "adverse_vs_not": {
+    "min": 0.5658914728682171,
+    "max": 0.576530612244898,
+    "range": 0.010639139376680928
+   },
+   "n_findings": {
+    "min": 1365,
+    "max": 1490,
+    "range": 125
+   }
+  },
+  {
+   "arm": "moe-zs",
+   "model": "Gemma-4 26B-MoE",
+   "runs": [
+    {
+     "rep": 1,
+     "run": "v4_moe-zs_1112_2130",
+     "n_findings": 487,
+     "graded_pairs": 231,
+     "coverage": 0.32281205164992827,
+     "matched_share": 0.39630390143737165,
+     "exact": 0.3939393939393939,
+     "adverse_vs_not": 0.5281385281385281
+    },
+    {
+     "rep": 2,
+     "run": "v4_moe-zs-rep2_1113_0115",
+     "n_findings": 484,
+     "graded_pairs": 219,
+     "coverage": 0.30703012912482064,
+     "matched_share": 0.38016528925619836,
+     "exact": 0.4155251141552511,
+     "adverse_vs_not": 0.5525114155251142
+    },
+    {
+     "rep": 3,
+     "run": "v4_moe-zs-rep3_1113_0115",
+     "n_findings": 482,
+     "graded_pairs": 211,
+     "coverage": 0.29555236728837875,
+     "matched_share": 0.37136929460580914,
+     "exact": 0.4312796208530806,
+     "adverse_vs_not": 0.5402843601895735
+    }
+   ],
+   "coverage": {
+    "min": 0.29555236728837875,
+    "max": 0.32281205164992827,
+    "range": 0.02725968436154952
+   },
+   "matched_share": {
+    "min": 0.37136929460580914,
+    "max": 0.39630390143737165,
+    "range": 0.02493460683156251
+   },
+   "exact": {
+    "min": 0.3939393939393939,
+    "max": 0.4312796208530806,
+    "range": 0.03734022691368666
+   },
+   "adverse_vs_not": {
+    "min": 0.5281385281385281,
+    "max": 0.5525114155251142,
+    "range": 0.02437288738658605
+   },
+   "n_findings": {
+    "min": 482,
+    "max": 487,
+    "range": 5
+   }
+  },
+  {
+   "arm": "g327b-zs",
+   "model": "Gemma-3 27B",
+   "runs": [
+    {
+     "rep": 1,
+     "run": "v4_g327b-zs_1112_2130",
+     "n_findings": 960,
+     "graded_pairs": 307,
+     "coverage": 0.38737446197991393,
+     "matched_share": 0.27291666666666664,
+     "exact": 0.42996742671009774,
+     "adverse_vs_not": 0.5895765472312704
+    },
+    {
+     "rep": 2,
+     "run": "v4_g327b-zs-rep2_1113_0115",
+     "n_findings": 947,
+     "graded_pairs": 309,
+     "coverage": 0.38593974175035867,
+     "matched_share": 0.2840549102428722,
+     "exact": 0.44336569579288027,
+     "adverse_vs_not": 0.598705501618123
+    },
+    {
+     "rep": 3,
+     "run": "v4_g327b-zs-rep3_1113_0115",
+     "n_findings": 944,
+     "graded_pairs": 298,
+     "coverage": 0.3802008608321377,
+     "matched_share": 0.2775423728813559,
+     "exact": 0.44966442953020136,
+     "adverse_vs_not": 0.610738255033557
+    }
+   ],
+   "coverage": {
+    "min": 0.3802008608321377,
+    "max": 0.38737446197991393,
+    "range": 0.00717360114777621
+   },
+   "matched_share": {
+    "min": 0.27291666666666664,
+    "max": 0.2840549102428722,
+    "range": 0.011138243576205575
+   },
+   "exact": {
+    "min": 0.42996742671009774,
+    "max": 0.44966442953020136,
+    "range": 0.019697002820103615
+   },
+   "adverse_vs_not": {
+    "min": 0.5895765472312704,
+    "max": 0.610738255033557,
+    "range": 0.021161707802286656
+   },
+   "n_findings": {
+    "min": 944,
+    "max": 960,
+    "range": 16
+   }
+  }
+ ]
+}

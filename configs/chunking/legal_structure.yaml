@@ -1,0 +1,17 @@
+# The one chunker every v2 arm uses. Do not add a second chunking config.
+#
+# In v1 the API arms ran `paragraph` and the local arms ran `fixed_token`, so the arms
+# were never compared on the same input -- that divergence is the single largest cause
+# of v1's 54-vs-3 findings-per-service spread. Keeping one config here is deliberate.
+#
+# Budget verified over the corpus by `scripts/verify_chunking.py`:
+#   1,278 usable files (3 rejected by src/utils/corpus_health.py: two are raw PDFs
+#   saved under a .txt extension, one is space-stripped PDF extraction) -> 9,347 chunks
+#   core tokens median 706 / p90 891 / p99 991 / max 1,023 -- nothing over budget
+#   0 oversized single-chunk documents, 0 offset or coverage failures, 87% carry a
+#   heading path. For contrast, on the same files v1's `paragraph` chunker returns one
+#   chunk for 1,278/1,278 documents and `structure_aware` for 1,274/1,278.
+strategy: legal_structure
+max_tokens: 1024
+overlap: 128     # repeated at the head of the next chunk; excluded from the core span
+min_tokens: 64   # below this a chunk is merged forward, so a heading never stands alone

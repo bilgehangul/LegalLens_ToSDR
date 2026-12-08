@@ -1,0 +1,17 @@
+{
+ "e2b:tosdr_only": "04:00:00",
+ "e2b:augmented": "05:00:00",
+ "e2b:aux_only": "07:00:00",
+ "e4b:tosdr_only": "04:00:00",
+ "e4b:augmented": "07:00:00",
+ "e4b:aux_only": "10:00:00",
+ "moe:tosdr_only": "05:00:00",
+ "moe:augmented": "09:00:00",
+ "moe:aux_only": "13:00:00",
+ "g327b:tosdr_only": "08:00:00",
+ "g327b:augmented": "14:00:00",
+ "g327b:aux_only": "21:00:00",
+ "31b:tosdr_only": "13:00:00",
+ "31b:augmented": "22:00:00",
+ "31b:aux_only": "32:00:00"
+}

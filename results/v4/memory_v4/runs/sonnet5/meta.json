@@ -1,0 +1,17 @@
+{
+ "model_config": "v4/models/api_claude_sonnet5.yaml",
+ "max_tokens": 4096,
+ "seed": 20261117,
+ "n_services": 25,
+ "n_points": 697,
+ "n_items": 197,
+ "usage": {
+  "model": "claude-sonnet-5",
+  "n_calls": 1839,
+  "prompt_tokens": 260886,
+  "completion_tokens": 15332,
+  "reasoning_tokens": 0,
+  "transport_errors": 0,
+  "is_reasoning": false
+ }
+}

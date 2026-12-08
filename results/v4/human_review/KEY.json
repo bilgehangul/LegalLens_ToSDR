@@ -1,0 +1,51 @@
+{
+ "what": "which run is behind each set letter; keep this file away from the person reviewing",
+ "seed": 20261114,
+ "matcher": "rule v2.3 (gt_match_v2_3)",
+ "sets": {
+  "A": {
+   "run": "v4_31b-ft-tosdr_1113_1719",
+   "run_dir": "results/runs/v4_31b-ft-tosdr_1113_1719",
+   "files": {
+    "matches": {
+     "file": "set_A_matches.html",
+     "deck_hash": "7817e4602d1927a275ae212b706f4d1cdf54699dd4fd690d555d054f5a7726a5",
+     "n_cards": 383,
+     "bytes": 962452
+    },
+    "missed": {
+     "file": "set_A_missed.html",
+     "deck_hash": "ac39f7171851b8a4d7036f6c70432687718b004296c3e2c53b28f35cd55727ee",
+     "n_cards": 60,
+     "bytes": 167278
+    }
+   },
+   "n_points_present": 697,
+   "matcher_points_covered_present": 383,
+   "matcher_pairs_on_present_points": 410,
+   "n_unmatched_present": 314
+  },
+  "B": {
+   "run": "v4_31b-zs_1113_0113",
+   "run_dir": "results/runs/v4_31b-zs_1113_0113",
+   "files": {
+    "matches": {
+     "file": "set_B_matches.html",
+     "deck_hash": "dd291a71246b2d63c869fbdc9734c79e3becd96b87a0155881e07b9090386ed5",
+     "n_cards": 254,
+     "bytes": 452896
+    },
+    "missed": {
+     "file": "set_B_missed.html",
+     "deck_hash": "7f252e827b2531e68c8df80f85a14105293d39cc644dbf0358aa0cd13aa75d7c",
+     "n_cards": 60,
+     "bytes": 126341
+    }
+   },
+   "n_points_present": 697,
+   "matcher_points_covered_present": 254,
+   "matcher_pairs_on_present_points": 265,
+   "n_unmatched_present": 443
+  }
+ }
+}

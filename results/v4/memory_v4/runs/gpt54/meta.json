@@ -1,0 +1,17 @@
+{
+ "model_config": "v4/models/api_gpt54.yaml",
+ "max_tokens": 4096,
+ "seed": 20261117,
+ "n_services": 25,
+ "n_points": 697,
+ "n_items": 197,
+ "usage": {
+  "model": "gpt-5.4",
+  "n_calls": 1839,
+  "prompt_tokens": 179992,
+  "completion_tokens": 12386,
+  "reasoning_tokens": 0,
+  "transport_errors": 0,
+  "is_reasoning": true
+ }
+}

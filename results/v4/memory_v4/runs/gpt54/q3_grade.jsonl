@@ -1,0 +1,25 @@
+{"service": "10minutemail", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "alan thomson simulation", "truth": "C", "pred": "E", "raw": "E"}
+{"service": "apple services", "truth": "C", "pred": "D", "raw": "D"}
+{"service": "askfm", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "atlassian", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "bandcamp", "truth": "C", "pred": "B", "raw": "B"}
+{"service": "chapril", "truth": "B", "pred": "E", "raw": "E"}
+{"service": "cisco", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "crain's chicago business", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "crowdmark", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "doctolib", "truth": "B", "pred": "D", "raw": "D"}
+{"service": "expressvpn", "truth": "D", "pred": "D", "raw": "D"}
+{"service": "forbes", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "fur affinity", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "google analytics", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "instabridge", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "leetify", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "moodle", "truth": "B", "pred": "B", "raw": "B"}
+{"service": "nextdns", "truth": "A", "pred": "B", "raw": "B"}
+{"service": "orchid vpn", "truth": "C", "pred": "B", "raw": "B"}
+{"service": "pexgle", "truth": "D", "pred": "E", "raw": "E"}
+{"service": "privacy guides", "truth": "A", "pred": "A", "raw": "A"}
+{"service": "sparknotes", "truth": "E", "pred": "E", "raw": "E"}
+{"service": "tumblr", "truth": "B", "pred": "E", "raw": "E"}
+{"service": "vpn.ac", "truth": "A", "pred": "B", "raw": "B"}

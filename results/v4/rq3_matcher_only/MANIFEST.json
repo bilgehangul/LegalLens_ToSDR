@@ -1,0 +1,82 @@
+{
+ "config": "configs/v4/rq3_v4_matcher.yaml",
+ "pairing": "matcher rule v2.3, <run>/gt_match_v2_3/matches.csv, many-to-one view",
+ "recomputed_with_this_config": [
+  "s1_zero_shot.json",
+  "s2_zero_shot.json",
+  "s3cand_zero_shot.json",
+  "s3sent_zero_shot.json",
+  "sae_zero_shot.json",
+  "J_seen_not_reported.json",
+  "supplement_J.json",
+  "F_probes.json",
+  "G_sae_features.json",
+  "I_finetune.json"
+ ],
+ "copied_unchanged_pairing_independent": {
+  "G_selection_main.json": {
+   "sha256": "cb52295d4ad24689ab767cc92b66e330af5c498c01c92191732b5fac0e8a15cc",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "G_selection_seed0_262k.json": {
+   "sha256": "ea2da8e25c9c9fd428a8444e02ff5cd49642c8b58d9de34be1ce216191465da0",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "G_selection_seed1_262k.json": {
+   "sha256": "e6cab650e67afae7bd297f644429fe7b2ba2f70b1bb6c8aa275dfb12e766c45f",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "H_trace.json": {
+   "sha256": "22f921102325026984bb78a6f74e9054bea8d7e9c917ab0b74e2b4ecffa4f35e",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "gate0_fidelity.json": {
+   "sha256": "d35dc515a80397c184e2b6a9ec4bd7245d9c8b6e291b726b13a28139aeb43561",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "s5_ft_aug.json": {
+   "sha256": "b5de1974fdb9a90402f4eb7c91109f1882d6d0a88192e62cf27058e4b1574d89",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "s5_ft_tosdr.json": {
+   "sha256": "5a4dae4e4a5909567998826347cbba76d91a36480bb4035ba284ccfaf81e74dc",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "s5_zero_shot.json": {
+   "sha256": "6335cedfbe8c207e35483e2a18a3333faf4fab73af39a239cc11ae71c6fc68d1",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "sae_fidelity_base.json": {
+   "sha256": "73e2ca104c5108a9a725026130cbb8596ec593b25e6e3dd828b9f2bfc488842d",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "sae_fidelity_ft_aug.json": {
+   "sha256": "f81c461e86d976e8c95a01a0efe65c8dc055c2a567a4142f0f3c83d1c85f851a",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "sae_fidelity_ft_tosdr.json": {
+   "sha256": "083e1d77709acc64ae10b0a0e7d506681a5fa7de84438492adfdf0ac76d8863d",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "supplement_F.json": {
+   "sha256": "2f268ac1901130add1f4da04151e0ef9bbcb2e1d86ba14ee6ff1f2a2527e2115",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "supplement_G.json": {
+   "sha256": "f344892885d7f8e7b8a178be50d2de21da0207a6f8a55a1951af9bb9d5f95fc9",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "supplement_H.json": {
+   "sha256": "867e74bdc26a003f02004b8c34dff1fe47ca166fd8b714332619afbeeb0a2d07",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "supplement_I.json": {
+   "sha256": "36ac9312907739f7fab19308ad73a71857bb5fd6326c0bb7716fa9777149742f",
+   "identical_to_first_rq3_v4_file": true
+  },
+  "supplement_check.json": {
+   "sha256": "7c971e86da0441326db7b947abb467e07e13e9b975c7f8492d4c8e4f2f01ec83",
+   "identical_to_first_rq3_v4_file": true
+  }
+ }
+}

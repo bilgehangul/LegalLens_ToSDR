@@ -1,0 +1,39 @@
+Privacy Guides is an impartial, non-profit organization that is focused on building a strong privacy advocacy community and delivering the best digital privacy and consumer technology rights advice on the internet.
+-
+Firefox Quietly Adds Brave’s Rust-Based Adblocker
+— Firefox has bundled adblock-rust, Brave’s memory-safe content blocker, into Firefox in version 149, although disabled by default.
+-
+Data Breach Roundup (Apr 17 - 23, 2026)
+— A popular app-infrastructure provider, an important French government agency, a watchmaker, and a cosmetics giant make up this week's confirmed data breaches.
+-
+Fingerprint.com Discovers Vulnerability That Can Link Your Tor Browsing Together
+The fingerprinting company fingerprint.com discovered a vulnerability affecting “all Firefox-based browsers” that would allow a “stable process-lifetime identifier” during a browsing session, including after pressing the “New Identity“ button in Tor browser.
+-
+Apple Releases Patch for the Signal Notification Issue That Allowed Recovery of Deleted Messages
+Apple has released iOS 26.4.2, which fixes the notification bug that allowed the FBI to extract Signal messages from a defendant’s iPhone.
+-
+Mozilla Used Mythos to Fix 271 Firefox Bugs
+Regardless of your feelings on AI (and Mozilla), it seems Mozilla has at least found one good use for it.
+-
+Madison Square Garden Facial Recognition Surveillance Used to Ban and Track People Around
+According to WIRED, Madison Square Garden’s incredibly invasive facial recognition system has been used to ban critics of the stadium and even track a trans woman around who did nothing wrong.
+-
+Trustworthy Reviews
+As a non-profit project, Privacy Guides has strict journalistic standards and policies to ensure our recommendations are free of conflicts of interest, and we do not partner with providers or affiliate programs that could sway our reviews and recommendations.
+-
+Community-Built
+Privacy Guides has a dedicated community independently reviewing various privacy tools and services. Each of our recommendations comply with a strict set of criteria to ensure they provide the most value to most people, and provide the best balance of privacy, security, and convenience.
+-
+Privacy: It's a human right
+Much like the right to interracial marriage, woman's suffrage, freedom of speech, and many others, our right to privacy hasn't always been upheld. In several dictatorships, it still isn't. Generations before ours fought for our right to privacy. Privacy is a human right, inherent to all of us, that we are entitled to (without discrimination).
+-
+Activism & Awareness
+In the modern age of digital data exploitation, your privacy has never been more critical, yet many believe it is already a lost cause. It is not. Your privacy is up for grabs, and you need to care about it. Privacy is about power, and it is so important that this power ends up in the right hands.
+Support our mission to defend digital rights and spread the word about mass surveillance programs and other daily privacy invasions. You can help Privacy Guides researchers, activists, and maintainers create informative content, host private digital services, and protect privacy rights at a time when the world needs it most.
+Our website is free of advertisements and not affiliated with any of the listed providers.
+-
+Privacy Guides launches a new Activism section
+— Privacy Guides launched a new Activism section on Tuesday, March 3, to support the digital rights community in its privacy advocacy and activism effort, both for individuals and organizations.
+-
+A Message Regarding ICE in Minnesota and the USA from Privacy Guides' Program Director Jonah Aragon
+— Privacy Guides stands alongside everyone protesting in support of the protection of our neighbors and for American rights, which is something that all Americans should support.

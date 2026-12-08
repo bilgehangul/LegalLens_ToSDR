@@ -1,0 +1,153 @@
+{
+ "findings_total": 21654,
+ "quotes_not_found_by_pipeline": 824,
+ "by_category": {
+  "placeholder": 5,
+  "same_document": 368,
+  "other_document": 31,
+  "stitched": 228,
+  "near_verbatim": 71,
+  "partly_document": 10,
+  "not_in_documents": 111
+ },
+ "per_arm": {
+  "e2b-zs": {
+   "near_verbatim": 1
+  },
+  "e4b-zs": {
+   "same_document": 1
+  },
+  "moe-zs": {
+   "stitched": 15,
+   "near_verbatim": 1
+  },
+  "g327b-zs": {
+   "same_document": 2,
+   "stitched": 2,
+   "not_in_documents": 1,
+   "near_verbatim": 1,
+   "other_document": 3
+  },
+  "31b-zs": {
+   "stitched": 12
+  },
+  "e4b-rag": {
+   "other_document": 1,
+   "near_verbatim": 1,
+   "same_document": 1
+  },
+  "moe-rag": {
+   "stitched": 8
+  },
+  "g327b-rag": {
+   "other_document": 4,
+   "same_document": 1,
+   "partly_document": 1,
+   "stitched": 1
+  },
+  "31b-rag": {
+   "stitched": 8
+  },
+  "e2b-ft-tosdr": {
+   "same_document": 4,
+   "not_in_documents": 10,
+   "near_verbatim": 1
+  },
+  "e4b-ft-tosdr": {
+   "not_in_documents": 16,
+   "stitched": 8,
+   "same_document": 4,
+   "near_verbatim": 2
+  },
+  "moe-ft-tosdr": {
+   "same_document": 7,
+   "not_in_documents": 13,
+   "stitched": 12,
+   "other_document": 1,
+   "partly_document": 1
+  },
+  "g327b-ft-tosdr": {
+   "same_document": 25,
+   "not_in_documents": 8,
+   "other_document": 5,
+   "stitched": 4,
+   "partly_document": 1,
+   "near_verbatim": 5
+  },
+  "31b-ft-tosdr": {
+   "stitched": 27,
+   "not_in_documents": 13,
+   "near_verbatim": 4,
+   "same_document": 8,
+   "partly_document": 2
+  },
+  "e2b-ft-aug": {
+   "not_in_documents": 4,
+   "other_document": 3,
+   "same_document": 9,
+   "near_verbatim": 1,
+   "partly_document": 1
+  },
+  "e4b-ft-aug": {
+   "not_in_documents": 10,
+   "same_document": 1,
+   "near_verbatim": 3,
+   "stitched": 3,
+   "other_document": 1
+  },
+  "moe-ft-aug": {
+   "not_in_documents": 6,
+   "near_verbatim": 1,
+   "stitched": 4,
+   "other_document": 1,
+   "same_document": 3,
+   "placeholder": 1
+  },
+  "g327b-ft-aug": {
+   "same_document": 16,
+   "other_document": 2,
+   "near_verbatim": 3,
+   "stitched": 15,
+   "partly_document": 3,
+   "not_in_documents": 5,
+   "placeholder": 3
+  },
+  "31b-ft-aug": {
+   "not_in_documents": 15,
+   "other_document": 1,
+   "same_document": 3,
+   "stitched": 10,
+   "near_verbatim": 4
+  },
+  "e2b-ft-aux": {
+   "same_document": 22,
+   "near_verbatim": 12
+  },
+  "e4b-ft-aux": {
+   "stitched": 40,
+   "same_document": 83,
+   "near_verbatim": 18,
+   "other_document": 1,
+   "not_in_documents": 10
+  },
+  "moe-ft-aux": {
+   "stitched": 11,
+   "same_document": 31,
+   "placeholder": 1,
+   "near_verbatim": 1
+  },
+  "g327b-ft-aux": {
+   "same_document": 74,
+   "stitched": 26,
+   "partly_document": 1,
+   "near_verbatim": 8,
+   "other_document": 5
+  },
+  "31b-ft-aux": {
+   "same_document": 73,
+   "other_document": 3,
+   "stitched": 22,
+   "near_verbatim": 4
+  }
+ }
+}

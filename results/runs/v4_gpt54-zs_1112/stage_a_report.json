@@ -1,0 +1,52 @@
+{
+  "run_id": "v4_gpt54-zs_1112",
+  "arm": "zero_shot",
+  "model": "gpt-5.4",
+  "provider": "gateway",
+  "prompt": "prompts/stage_a/v4_extract.txt",
+  "chunking": "legal_structure",
+  "split": "data/evaluation_set/test.parquet",
+  "documents": 73,
+  "services": 25,
+  "v4_manifest_parity": {
+    "pass": true,
+    "message": "V4 PASS: 73 chunks all accounted for (71 candidates, 1 empty, 1 failure)"
+  },
+  "v16_yield": {
+    "pass": true,
+    "message": "V16 PASS: 2796 candidates from 73 chunks, 1 failures (1.4%)"
+  },
+  "chunks": 73,
+  "candidates": 2796,
+  "parse_failures": 1,
+  "empty_but_valid": 1,
+  "short_titles": 3,
+  "candidates_per_chunk": 38.3,
+  "quote_verified": 2746,
+  "unparsed_judgments": 0,
+  "wall_clock_s": 2854.4,
+  "output_cap": 16384,
+  "truncated_responses": 0,
+  "partial_chunks": 0,
+  "first_object_only_chunks": 0,
+  "blocked_responses": 1,
+  "context_overflow": 0,
+  "output_cap_clipped_by_window": 0,
+  "objects_dropped_missing_keys": 0,
+  "malformed_json_objects_skipped": 0,
+  "finish_reasons": {
+    "content_filter": 1,
+    "stop": 72
+  },
+  "raw_responses_file": "raw_responses.jsonl",
+  "replayed_from_raw_responses": 0,
+  "api_usage": {
+    "model": "gpt-5.4",
+    "n_calls": 73,
+    "prompt_tokens": 453716,
+    "completion_tokens": 433184,
+    "reasoning_tokens": 0,
+    "transport_errors": 0,
+    "is_reasoning": true
+  }
+}

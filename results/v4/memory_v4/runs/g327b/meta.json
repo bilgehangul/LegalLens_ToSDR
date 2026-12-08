@@ -1,0 +1,8 @@
+{
+ "model_config": "models/vllm_gemma3_27b_hf.yaml",
+ "max_tokens": 4096,
+ "seed": 20261117,
+ "n_services": 25,
+ "n_points": 697,
+ "n_items": 197
+}

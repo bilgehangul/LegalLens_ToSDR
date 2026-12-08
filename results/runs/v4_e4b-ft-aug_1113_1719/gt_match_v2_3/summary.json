@@ -1,0 +1,175 @@
+{
+ "run": "v4_e4b-ft-aug_1113_1719",
+ "rule_version": "v2.3",
+ "calibration_file": "./configs/v4/matcher_v2_calibration.json",
+ "calibration_sha256": "05ac452c1cd9fe767c2ab1129f73394345b4e4c73d3fb2fa00aab085195618bd",
+ "encoder": "bge-large",
+ "similarity_cutoff": 0.6864515542984009,
+ "nli_model": "cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+ "min_span_overlap": 0.5,
+ "min_overlap_chars": 20,
+ "services_json": "data/evaluation_set/services.json",
+ "n_services": 25,
+ "services_without_findings": [],
+ "split": "data/evaluation_set/test.parquet",
+ "staleness": "data/evaluation_set/gt_staleness.csv",
+ "n_findings": 580,
+ "n_points": 735,
+ "n_points_present": 697,
+ "n_pairs_considered": 18742,
+ "findings_located": 573,
+ "points_located": 657,
+ "points_with_quote": 721,
+ "many_to_one": {
+  "n_pairs": 315,
+  "points_covered": 282,
+  "coverage_all_points": 0.3836734693877551,
+  "points_covered_present": 277,
+  "coverage_present_points": 0.39741750358680056,
+  "findings_matched": 241,
+  "share_findings_matched": 0.41551724137931034,
+  "pairs_by_tier": {
+   "1": 252,
+   "2": 40,
+   "3": 23
+  },
+  "pairs_by_reason": {
+   "T1_CONTAINED_PASSAGE": 43,
+   "T1_CONTAINED_PASSAGE_CONFIRMED": 58,
+   "T1_SAME_PASSAGE": 151,
+   "T2_SAME_DOCUMENT_SAME_CLAIM": 40,
+   "T3_OTHER_DOCUMENT_SAME_CLAIM": 15,
+   "T3_UNLOCATED_SAME_CLAIM": 8
+  },
+  "points_by_best_tier": {
+   "1": 234,
+   "2": 28,
+   "3": 20
+  },
+  "same_passage_pairs_present": 252,
+  "grade_agreement_same_passage": {
+   "n": 252,
+   "exact": 0.6190476190476191,
+   "coarse": 0.6547619047619048,
+   "majority_baseline": 0.44047619047619047,
+   "kappa_coarse": 0.4699738903394256
+  },
+  "grade_agreement_all": {
+   "n": 310,
+   "exact": 0.6483870967741936,
+   "coarse": 0.6806451612903226,
+   "majority_baseline": 0.4161290322580645,
+   "kappa_coarse": 0.5135289362309192
+  }
+ },
+ "one_to_one": {
+  "n_pairs": 224,
+  "points_covered": 224,
+  "coverage_all_points": 0.3047619047619048,
+  "points_covered_present": 220,
+  "coverage_present_points": 0.31563845050215206,
+  "findings_matched": 224,
+  "share_findings_matched": 0.38620689655172413,
+  "pairs_by_tier": {
+   "1": 188,
+   "2": 18,
+   "3": 18
+  },
+  "pairs_by_reason": {
+   "T1_CONTAINED_PASSAGE": 24,
+   "T1_CONTAINED_PASSAGE_CONFIRMED": 40,
+   "T1_SAME_PASSAGE": 124,
+   "T2_SAME_DOCUMENT_SAME_CLAIM": 18,
+   "T3_OTHER_DOCUMENT_SAME_CLAIM": 11,
+   "T3_UNLOCATED_SAME_CLAIM": 7
+  },
+  "points_by_best_tier": {
+   "1": 188,
+   "2": 18,
+   "3": 18
+  },
+  "same_passage_pairs_present": 188,
+  "grade_agreement_same_passage": {
+   "n": 188,
+   "exact": 0.648936170212766,
+   "coarse": 0.6861702127659575,
+   "majority_baseline": 0.425531914893617,
+   "kappa_coarse": 0.5222260509993109
+  },
+  "grade_agreement_all": {
+   "n": 220,
+   "exact": 0.6681818181818182,
+   "coarse": 0.7045454545454546,
+   "majority_baseline": 0.40454545454545454,
+   "kappa_coarse": 0.5516538642420442
+  }
+ },
+ "criteria_pass_counts_all_pairs": {
+  "same_document": 7204,
+  "pass_contained_passage": 252,
+  "pass_same_passage": 151,
+  "pass_similarity": 972,
+  "pass_entailment": 784,
+  "pass_closest": 257
+ },
+ "all_pairs_by_reason": {
+  "N_ENTAILED_ONLY": 481,
+  "N_NO_EVIDENCE": 17177,
+  "N_SAME_CLAIM_NOT_CLOSEST": 130,
+  "N_SIMILAR_ONLY": 639,
+  "T1_CONTAINED_PASSAGE": 43,
+  "T1_CONTAINED_PASSAGE_CONFIRMED": 58,
+  "T1_SAME_PASSAGE": 151,
+  "T2_SAME_DOCUMENT_SAME_CLAIM": 40,
+  "T3_OTHER_DOCUMENT_SAME_CLAIM": 15,
+  "T3_UNLOCATED_SAME_CLAIM": 8
+ },
+ "max_points_matched_by_one_finding": 4,
+ "findings_matching_more_than_3_points": 2,
+ "sensitivity": {
+  "what": "present points covered under other rules, for reading only",
+  "tier1_only": 234,
+  "same_passage_only": 145,
+  "contained_passage_alone_counts": 277,
+  "similarity_and_entailment_without_closest": 319,
+  "one_meaning_check_alone_counts": 513,
+  "all_three_required": 74
+ },
+ "null_check": {
+  "what": "pairs unrelated by construction (another service; the point's case does not occur in the finding's service). The quotes cannot overlap.",
+  "n_pairs": 2900,
+  "per_finding": 5,
+  "seed": 20261113,
+  "pass_similarity": 0.03517241379310345,
+  "pass_entailment": 0.030344827586206897,
+  "pass_similarity_and_entailment": 0.006551724137931035,
+  "contradiction_label_rate_title": 0.17172413793103447,
+  "pass_similarity_all_unrelated_pairs": 0.03547639875891579,
+  "n_all_unrelated_pairs": 305217,
+  "own_p99_all_unrelated_pairs": 0.7300400447845464,
+  "service_swap": {
+   "what": "findings of each service scored against the points of the next service (alphabetical, cyclic) with the full rule. No passage can be shared, so every match is claim-level only: it shows how often another service's findings state the same practice",
+   "n_points": 735,
+   "n_pairs": 16407,
+   "points_matched": 65,
+   "share_points_matched": 0.08843537414965986
+  }
+ },
+ "variant": "B",
+ "rule_text": "contained passage (no confirmation needed); or similarity with entailment between closest partners.",
+ "claim_route": "closest AND similarity AND entailment",
+ "rule_file": "./configs/v4/matcher_v2_3_rule.json",
+ "derived_from": "results/runs/v4_e4b-ft-aug_1113_1719/gt_match_v2/pairs_all.csv.gz",
+ "unmatched_points_by_nearest_reason": {
+  "N_ENTAILED_ONLY": 70,
+  "N_NO_EVIDENCE": 199,
+  "N_SAME_CLAIM_NOT_CLOSEST": 47,
+  "N_SIMILAR_ONLY": 137
+ },
+ "unmatched_findings_by_nearest_reason": {
+  "N_ENTAILED_ONLY": 70,
+  "N_NO_EVIDENCE": 104,
+  "N_SAME_CLAIM_NOT_CLOSEST": 47,
+  "N_SIMILAR_ONLY": 118
+ }
+}

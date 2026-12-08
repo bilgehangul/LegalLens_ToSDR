@@ -1,0 +1,16 @@
+# v3 addition (2026-08-20): gemma-4-26b-a4b, the MoE arm (26B total / 4B active).
+#
+# tensor_parallel_size=1, NOT 4. 31b uses TP=4 and is the documented exception; greedy
+# decoding is not byte-reproducible across TP sizes (9.5% byte-identical, aggregates stable
+# within 0.7pp), so a new model joins at the value the majority of v3 arms used.
+# 49 GB bf16 fits one 80 GB card.
+name: gemma4-26bmoe-vllm
+provider: vllm
+tensor_parallel_size: 1
+max_model_len: 49152
+batch_size: 128
+model_path: SCRATCH/models/gemma-4-26b-a4b-it
+max_context_tokens: 131072
+prompt_overhead_tokens: 300
+max_input_tokens: 4096
+max_tokens: 2048

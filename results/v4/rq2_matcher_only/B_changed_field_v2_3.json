@@ -1,0 +1,55 @@
+{
+  "generated": "2026-11-14T23:47:28Z",
+  "rows": "conditions i and iv, plus ii and iii items kept under rule v2.3",
+  "arms": {
+    "e2b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/e2b-zs/v4_e2b-zs_1112_2130/calls.jsonl",
+      "n": 471,
+      "flips": 248,
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 223,
+        "flip=True|changed=false": 127,
+        "flip=True|changed=true": 121
+      }
+    },
+    "e4b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/e4b-zs/v4_e4b-zs_1112_2130/calls.jsonl",
+      "n": 515,
+      "flips": 396,
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 119,
+        "flip=True|changed=false": 5,
+        "flip=True|changed=true": 391
+      }
+    },
+    "moe-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/moe-zs/v4_moe-zs_1112_2130/calls.jsonl",
+      "n": 463,
+      "flips": 159,
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 304,
+        "flip=True|changed=false": 2,
+        "flip=True|changed=true": 157
+      }
+    },
+    "g327b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/g327b-zs/v4_g327b-zs_1112_2130/calls.jsonl",
+      "n": 501,
+      "flips": 434,
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 65,
+        "flip=False|changed=true": 2,
+        "flip=True|changed=true": 434
+      }
+    },
+    "31b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/31b-zs/v4_31b-zs_1113_0113/calls.jsonl",
+      "n": 480,
+      "flips": 306,
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 174,
+        "flip=True|changed=true": 306
+      }
+    }
+  }
+}

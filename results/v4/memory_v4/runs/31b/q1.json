@@ -1,0 +1,4 @@
+{
+ "prompt": "What is ToS;DR (\"Terms of Service; Didn't Read\")? In one paragraph, explain who produces it, what it does, what its individual items are called and how each item is rated, and how the overall rating of a service is shown. If you do not know, say so.",
+ "answer": "**Terms of Service; Didn't Read (ToS;DR)** is a community-driven project produced by a global collective of volunteers who analyze and summarize complex legal agreements to improve consumer transparency. The project breaks down lengthy Terms of Service documents into concise, easy-to-understand **points**, which are individually rated as \"good,\" \"bad,\" or \"neutral\" based on whether they protect or exploit the user. These individual points are then aggregated to determine an **overall class rating** for the service, displayed as a grade from Class A (very good) to Class E (very poor), allowing users to quickly gauge the fairness of a company's terms at a glance."
+}

@@ -1,0 +1,165 @@
+# RQ3 configuration of the paper. Findings are paired with points by matcher rule v2.3.
+rq3_v4:
+  campaign: v4
+  spine_model: SCRATCH/models/gemma-3-27b-it
+  run_config: configs/v4/v4_zeroshot.yaml
+  runs:
+    zero_shot: results/runs/v4_g327b-zs_1112_2130
+    ft_tosdr: results/runs/v4_g327b-ft-tosdr_1113_1719
+    ft_aug: results/runs/v4_g327b-ft-aug_1113_1719
+  adapters:
+    ft_tosdr: DATA_ROOT/experiments_v4/finetune/gemma3-27b-lora_tosdr_only_seed42_legal_structure_1113_0841_535b/checkpoints/final
+    ft_aug: DATA_ROOT/experiments_v4/finetune/gemma3-27b-lora_augmented_seed42_legal_structure_1113_0906_78be/checkpoints/final
+  services_file: data/evaluation_set/services.json
+  gt:
+    split: data/evaluation_set/test.parquet
+    evidence: data/evaluation_set/tosdr_point_evidence.jsonl
+    staleness:
+    - DATA_ROOT/data_v4/staleness/gt_staleness_v4.csv
+    - data/evaluation_set/screen/staleness_alan_thomson_simulation.csv
+    - data/evaluation_set/screen/staleness_bandcamp.csv
+    - data/evaluation_set/screen/staleness_forbes.csv
+    - data/evaluation_set/screen/staleness_moodle.csv
+    - data/evaluation_set/screen/staleness_orchid_vpn.csv
+    - data/evaluation_set/screen/staleness_sparknotes.csv
+    claim_fields: text,case_description
+  matcher_dir: gt_match
+  pairing:
+    source: matcher_v2_3
+    matches_dir: gt_match_v2_3
+  same_clause_min_overlap: 0.5
+  min_quote_content_words: 6
+  layers:
+    reported:
+    - 16
+    - 31
+    - 40
+    - 53
+    primary: 31
+    sweep_step: 3
+  capture:
+    max_len: 32768
+    bos_policy: vllm_default
+    attn_implementation:
+    - flash_attention_2
+    - sdpa
+    prefill_chunk: 0
+    store_dtype: float32
+    judgment_position: true
+    min_label_mass: 0.5
+    min_grade_agreement: 0.8
+  probe:
+    n_folds: 5
+    n_repeats: 5
+    pca: 256
+    pca_sensitivity:
+    - 32
+    - 0
+    C_grid:
+    - 0.001
+    - 0.01
+    - 0.1
+    - 1.0
+    inner_folds: 3
+    n_permutations: 200
+    n_bootstrap: 2000
+    min_per_class: 10
+    seed: 0
+  baselines:
+    embedder: SCRATCH/models/minilm-l6-v2
+    bow_ngram:
+    - 1
+    - 2
+    bow_min_df: 2
+  s3:
+    min_sentence_words: 4
+    max_sentences_per_document: 0
+    sentence_cover_share: 0.5
+    sentence_repeats: 5
+  patch:
+    n_items: 400
+    per_service_cap: 24
+    oversample_non_bad: true
+    layer_step: 4
+    controls:
+    - identity
+    - mismatched_discordant
+    - mismatched_concordant
+    seed: 0
+  s5:
+    sentence_cover_share: 0.5
+    fallback_content_overlap: 0.5
+  sae:
+    root: SCRATCH/gemma_scope2
+    layers:
+    - 16
+    - 31
+    - 40
+    - 53
+    width: 65k
+    l0: medium
+    adapter_format: auto
+    fidelity_documents: 12
+    k:
+    - 1
+    - 8
+    - 32
+    n_perm: 20
+    causal_items: 200
+    steer_alpha:
+    - -0.5
+    - 0.5
+    n_random_sets: 5
+  analyses:
+    gate0:
+      min_loss_recovered: 0.8
+      position_bucket: 4096-8192
+    F:
+      n_items: 200
+      n_quote_items: 40
+      n_random: 3
+    G:
+      n_items: 300
+      k:
+      - 1
+      - 8
+      - 32
+      steer_alpha:
+      - -0.5
+      - 0.5
+      n_random: 5
+      variants:
+        main:
+          width: 65k
+          l0: medium
+        seed0_262k:
+          width: 262k
+          l0: medium
+          layers:
+          - 31
+          - 40
+          dtype: bfloat16
+        seed1_262k:
+          width: 262k
+          l0: medium_seed_1
+          layers:
+          - 31
+          - 40
+          dtype: bfloat16
+    H:
+      n_items: 300
+      n_occlusion: 60
+    J:
+      reported_percentile: 20
+  outputs:
+    results_dir: results/v4/rq3_matcher_only
+    acts_dir: DATA_ROOT/experiments_v4/rq3_v4_matcher
+    report: docs/v4/RQ3_MATCHER_ONLY_REPORT_unused.md
+  v3_reference:
+    judgment_selection: DATA_ROOT/interp/finding_acts_v3/probe_results_v3.json
+    finding_meta: DATA_ROOT/interp/finding_acts_v3/finding_meta.json
+    patch_ft_tosdr: DATA_ROOT/interp/patch_v3/patch_ft_tosdr.json
+    patch_ft_aug: DATA_ROOT/interp/patch_v3/patch_ft_aug.json
+    intra_arm: results/v3/intra_arm_consistency.json
+    sae_token: DATA_ROOT/interp/sae_token/sae_token_results.json
+    spine_matcher_summary: DATA_ROOT/experiments/zero_shot/v2_v3-g327b-zs_0818_1106/gt_match/summary.json

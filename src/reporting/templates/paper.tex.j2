@@ -1,0 +1,69 @@
+%% Auto-generated report — \VAR{report_id}
+%% Date: \VAR{date}
+%% Runs: \VAR{run_ids | join(', ')}
+
+%% ---------------------------------------------------------------
+%% Results Tables
+%% ---------------------------------------------------------------
+\BLOCK{for tbl in tables}
+
+\begin{table}[htbp]
+\centering
+\caption{\VAR{tbl.caption}}
+\label{\VAR{tbl.label}}
+\input{tables/\VAR{tbl.filename}}
+\end{table}
+\BLOCK{endfor}
+
+%% ---------------------------------------------------------------
+%% Figures
+%% ---------------------------------------------------------------
+\BLOCK{for fig in figures}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/\VAR{fig.filename}}
+\caption{\VAR{fig.caption}}
+\label{\VAR{fig.label}}
+\end{figure}
+\BLOCK{endfor}
+
+%% ---------------------------------------------------------------
+%% Dataset Statistics
+%% ---------------------------------------------------------------
+\BLOCK{if dataset_stats}
+\begin{table}[htbp]
+\centering
+\caption{Dataset Statistics}
+\label{tab:dataset-stats}
+\begin{tabular}{lr}
+\toprule
+Statistic & Value \\
+\midrule
+\BLOCK{for key, val in dataset_stats.items()}
+\VAR{key | latex_escape} & \VAR{val} \\
+\BLOCK{endfor}
+\bottomrule
+\end{tabular}
+\end{table}
+\BLOCK{endif}
+
+%% ---------------------------------------------------------------
+%% Per-Run Summary (Appendix)
+%% ---------------------------------------------------------------
+\BLOCK{if run_summaries}
+\begin{table}[htbp]
+\centering
+\caption{Per-Run Configuration and Key Metrics}
+\label{tab:run-summary}
+\begin{tabular}{l\BLOCK{for h in run_summary_headers[1:]}r\BLOCK{endfor}}
+\toprule
+\VAR{run_summary_headers | join(' & ')} \\
+\midrule
+\BLOCK{for row in run_summaries}
+\VAR{row | join(' & ')} \\
+\BLOCK{endfor}
+\bottomrule
+\end{tabular}
+\end{table}
+\BLOCK{endif}

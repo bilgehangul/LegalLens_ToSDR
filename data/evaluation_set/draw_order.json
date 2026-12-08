@@ -1,0 +1,417 @@
+{
+  "seed": 42,
+  "pool_size": 61,
+  "n_candidates": 41,
+  "order": [
+    {
+      "rank": 1,
+      "service": "orchid vpn",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 5
+    },
+    {
+      "rank": 2,
+      "service": "moodle",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 10
+    },
+    {
+      "rank": 3,
+      "service": "bandcamp",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 23
+    },
+    {
+      "rank": 4,
+      "service": "forbes",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 66
+    },
+    {
+      "rank": 5,
+      "service": "alan thomson simulation",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 4
+    },
+    {
+      "rank": 6,
+      "service": "sparknotes",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 11
+    },
+    {
+      "rank": 7,
+      "service": "translate",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 15
+    },
+    {
+      "rank": 8,
+      "service": "disney+",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 31
+    },
+    {
+      "rank": 9,
+      "service": "metager",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 3
+    },
+    {
+      "rank": 10,
+      "service": "yello",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 9
+    },
+    {
+      "rank": 11,
+      "service": "enpass",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 13
+    },
+    {
+      "rank": 12,
+      "service": "unity",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 312
+    },
+    {
+      "rank": 13,
+      "service": "alzforum",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 6
+    },
+    {
+      "rank": 14,
+      "service": "roadtrip nation",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 10
+    },
+    {
+      "rank": 15,
+      "service": "signal",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 15
+    },
+    {
+      "rank": 16,
+      "service": "le monde",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 60
+    },
+    {
+      "rank": 17,
+      "service": "mozilla thunderbird",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 4
+    },
+    {
+      "rank": 18,
+      "service": "wemod",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 9
+    },
+    {
+      "rank": 19,
+      "service": "spideroak",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 15
+    },
+    {
+      "rank": 20,
+      "service": "remind",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 28
+    },
+    {
+      "rank": 21,
+      "service": "openhab",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 4
+    },
+    {
+      "rank": 22,
+      "service": "bbc",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 13
+    },
+    {
+      "rank": 23,
+      "service": "collegeboard",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 26
+    },
+    {
+      "rank": 24,
+      "service": "vox media",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 50
+    },
+    {
+      "rank": 25,
+      "service": "ivpn",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 6
+    },
+    {
+      "rank": 26,
+      "service": "ecosia",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 12
+    },
+    {
+      "rank": 27,
+      "service": "cyberghost",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 15
+    },
+    {
+      "rank": 28,
+      "service": "cloudflare",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 30
+    },
+    {
+      "rank": 29,
+      "service": "linguee",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 4
+    },
+    {
+      "rank": 30,
+      "service": "layers of london",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 7
+    },
+    {
+      "rank": 31,
+      "service": "ynab. (you need a budget)",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 16
+    },
+    {
+      "rank": 32,
+      "service": "betterhelp",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 31
+    },
+    {
+      "rank": 33,
+      "service": "weatheralex1 hub",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 1
+    },
+    {
+      "rank": 34,
+      "service": "codejunkies",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 12
+    },
+    {
+      "rank": 35,
+      "service": "signal stickers",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 15
+    },
+    {
+      "rank": 36,
+      "service": "national geographic",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 32
+    },
+    {
+      "rank": 37,
+      "service": "keepassxc",
+      "stratum": 1,
+      "stratum_chunk_range": [
+        1,
+        6
+      ],
+      "v2_chunks": 2
+    },
+    {
+      "rank": 38,
+      "service": "bitwarden",
+      "stratum": 2,
+      "stratum_chunk_range": [
+        7,
+        13
+      ],
+      "v2_chunks": 13
+    },
+    {
+      "rank": 39,
+      "service": "familytreedna",
+      "stratum": 3,
+      "stratum_chunk_range": [
+        13,
+        26
+      ],
+      "v2_chunks": 25
+    },
+    {
+      "rank": 40,
+      "service": "reddit",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 35
+    },
+    {
+      "rank": 41,
+      "service": "kaspersky",
+      "stratum": 4,
+      "stratum_chunk_range": [
+        26,
+        312
+      ],
+      "v2_chunks": 36
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# v4 hosted arm. Copy of configs/models/api_grok43.yaml (v3), unchanged.
+# max_tokens is a fallback; generation.stage_a_max_tokens in the run config overrides it.
+name: grok-4.3
+provider: xai
+max_context_tokens: 256000
+prompt_overhead_tokens: 500
+max_input_tokens: 8192
+max_tokens: 4096
+batch_size: 32
+max_concurrent: 8
+reasoning: false

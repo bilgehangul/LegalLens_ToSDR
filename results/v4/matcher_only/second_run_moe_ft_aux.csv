@@ -1,0 +1,3 @@
+run,run_folder,documents,responses_cut_at_output_cap,stage_a_candidates,findings,coverage,matched_share,graded_pairs,same_grade,same_grade_if_always_most_common_grade
+"moe-ft-aux, first run (reported in the tables)",v4_moe-ft-aux_1113_1719,73,25,6414,386,0.24103299856527977,0.3238341968911917,178,0.5674157303370787,0.4887640449438202
+"moe-ft-aux, second run",v4_moe-ft-aux-rerun_1116_2050,73,27,7739,358,0.25538020086083213,0.33519553072625696,185,0.43783783783783786,0.4594594594594595

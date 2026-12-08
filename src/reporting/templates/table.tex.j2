@@ -1,0 +1,20 @@
+\BLOCK{- macro render_table(rows, headers, caption, label, col_spec=None) -}
+\begin{table}[htbp]
+\centering
+\caption{\VAR{caption}}
+\label{\VAR{label}}
+\BLOCK{- if col_spec }
+\begin{tabular}{\VAR{col_spec}}
+\BLOCK{- else }
+\begin{tabular}{l\BLOCK{for h in headers[1:]}r\BLOCK{endfor}}
+\BLOCK{- endif }
+\toprule
+\VAR{headers | join(' & ')} \\
+\midrule
+\BLOCK{for row in rows}
+\VAR{row | join(' & ')} \\
+\BLOCK{endfor}
+\bottomrule
+\end{tabular}
+\end{table}
+\BLOCK{- endmacro -}

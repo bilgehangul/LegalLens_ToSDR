@@ -1,0 +1,5648 @@
+{
+ "created": "2026-11-14T23:40:44+00:00",
+ "script": "scripts/rq1_matcher_tables.py",
+ "registry": "./configs/v4/runs_v4.json",
+ "matcher_outputs": "gt_match_v2_3",
+ "rule_version": "v2.3",
+ "n_services": 25,
+ "n_points": 735,
+ "n_points_present": 697,
+ "n_boot": 2000,
+ "seed": 20261114,
+ "resampling_unit": "service",
+ "grade_order": [
+  "good",
+  "neutral",
+  "bad",
+  "blocker"
+ ],
+ "definitions": "coverage          present points matched by at least one finding / present points\n                      (recall against the volunteer-curated record; 697 present points)\n    matched share     findings that match at least one point / findings\n    exact agreement   matched pairs with the same grade / matched pairs (four grades)\n    adverse vs not    matched pairs where both grades are adverse (bad, blocker) or both are not\n    Cohen's kappa     on the four grades, and on adverse versus not\n    model harsher     matched pairs where the model's grade is more severe than the volunteer's,\n                      in the order good < neutral < bad < blocker; model softer is the reverse\n    F1                harmonic mean of coverage and matched share. Stored, not a headline.\n\nMatched pairs are the many-to-one matches on present points, as in `summary.json` field\n`many_to_one.grade_agreement_all`. A pair whose finding has no parsed grade is left out of the\ngrade quantities and counted in `pairs_without_parsed_grade`. Unmatched findings are counted and\nnot evaluated. Present points without a match are counted as missed.\n\n## Intervals\n\nServices are resampled with replacement (25 services, 2,000 draws, seed 20261114). Every\nquantity is recomputed from the summed counts of the drawn services. The interval is the 2.5th\nto 97.5th percentile. Paired differences use the same draws for both arms.",
+ "arms": [
+  {
+   "arm": "e2b-zs",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-zs_1112_2130",
+   "run": "v4_e2b-zs_1112_2130",
+   "n_findings": 823,
+   "n_points_present": 697,
+   "points_matched": 241,
+   "points_missed": 456,
+   "points_matched_tier1": 212,
+   "findings_matched": 238,
+   "findings_unmatched_not_evaluated": 585,
+   "matched_pairs_present": 270,
+   "pairs_without_parsed_grade": 2,
+   "graded_pairs": 268,
+   "graded_pairs_tier1": 233,
+   "pairs_by_tier": {
+    "1": 235,
+    "2": 22,
+    "3": 13
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8703703703703703,
+    "2": 0.08148148148148149,
+    "3": 0.04814814814814815
+   },
+   "findings_by_grade": {
+    "good": 156,
+    "neutral": 302,
+    "bad": 329,
+    "blocker": 35,
+    "no parsed grade": 1
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      52,
+      22,
+      11,
+      0
+     ],
+     [
+      8,
+      34,
+      55,
+      4
+     ],
+     [
+      2,
+      29,
+      41,
+      2
+     ],
+     [
+      0,
+      0,
+      8,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 101,
+   "volunteer_good_pairs": 85,
+   "coverage": 0.34576757532281205,
+   "coverage_tier1": 0.30416068866571017,
+   "matched_share": 0.2891859052247874,
+   "f1": 0.3149557009463827,
+   "exact": 0.47388059701492535,
+   "adverse_vs_not": 0.6231343283582089,
+   "kappa_four_grades": 0.23523102143247454,
+   "kappa_adverse_vs_not": 0.2167824074074073,
+   "model_harsher": 0.35074626865671643,
+   "model_softer": 0.17537313432835822,
+   "neutral_graded_adverse": 0.5841584158415841,
+   "good_graded_adverse": 0.12941176470588237,
+   "tier1_exact": 0.4892703862660944,
+   "tier1_adverse_vs_not": 0.6266094420600858,
+   "share_findings_adverse": 0.4422843256379101,
+   "share_findings_neutral": 0.3669501822600243,
+   "share_findings_good": 0.18955042527339003,
+   "ci95": {
+    "coverage": [
+     0.29503136933987995,
+     0.40234616326612216
+    ],
+    "coverage_tier1": [
+     0.2530928390315043,
+     0.36422488151511184
+    ],
+    "matched_share": [
+     0.23944337409402483,
+     0.350065907710171
+    ],
+    "f1": [
+     0.27061747047573287,
+     0.365774639813033
+    ],
+    "exact": [
+     0.4039980392156863,
+     0.5532860070257611
+    ],
+    "adverse_vs_not": [
+     0.5571861372022812,
+     0.6963055555555555
+    ],
+    "kappa_four_grades": [
+     0.1281722118174986,
+     0.3456938246162721
+    ],
+    "kappa_adverse_vs_not": [
+     0.10542911258863406,
+     0.3302396206655052
+    ],
+    "model_harsher": [
+     0.2777777777777778,
+     0.4224168285575522
+    ],
+    "model_softer": [
+     0.13099848841115216,
+     0.2239481333587797
+    ],
+    "neutral_graded_adverse": [
+     0.46985128012048194,
+     0.6936936936936937
+    ],
+    "good_graded_adverse": [
+     0.05606178608515057,
+     0.21622747747747742
+    ],
+    "tier1_exact": [
+     0.41261753772140825,
+     0.5735368140544808
+    ],
+    "tier1_adverse_vs_not": [
+     0.5527605130917747,
+     0.7025795053003532
+    ],
+    "share_findings_adverse": [
+     0.3868855590696597,
+     0.49119014935355637
+    ],
+    "share_findings_neutral": [
+     0.33778720824694863,
+     0.39947789145018675
+    ],
+    "share_findings_good": [
+     0.15244403123675346,
+     0.23259471699127407
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 1,
+    "blocked_responses": 0,
+    "stage_b_calls": 29,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 1,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 52,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.0707482993197279,
+    "swap_n_pairs": 23681,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0021958532156581227,
+    "unrelated_n_pairs": 4115,
+    "unrelated_pass_similarity": 0.010692588092345079,
+    "unrelated_pass_entailment": 0.030619684082624544,
+    "unrelated_pass_similarity_and_entailment": 0.003888213851761847,
+    "own_service_claim_route_points": 86,
+    "own_service_claim_route_share_points": 0.11700680272108843,
+    "own_service_points_matched_by_claim_route_only": 35,
+    "own_service_points_matched_tier1": 212,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e4b-zs",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-zs_1112_2130",
+   "run": "v4_e4b-zs_1112_2130",
+   "n_findings": 1417,
+   "n_points_present": 697,
+   "points_matched": 308,
+   "points_missed": 389,
+   "points_matched_tier1": 263,
+   "findings_matched": 355,
+   "findings_unmatched_not_evaluated": 1062,
+   "matched_pairs_present": 392,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 392,
+   "graded_pairs_tier1": 333,
+   "pairs_by_tier": {
+    "1": 333,
+    "2": 33,
+    "3": 26
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8494897959183674,
+    "2": 0.08418367346938775,
+    "3": 0.0663265306122449
+   },
+   "findings_by_grade": {
+    "good": 268,
+    "neutral": 388,
+    "bad": 660,
+    "blocker": 101,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      66,
+      18,
+      15,
+      1
+     ],
+     [
+      10,
+      49,
+      87,
+      23
+     ],
+     [
+      5,
+      33,
+      67,
+      6
+     ],
+     [
+      0,
+      2,
+      10,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 169,
+   "volunteer_good_pairs": 100,
+   "coverage": 0.4418938307030129,
+   "coverage_tier1": 0.37733142037302725,
+   "matched_share": 0.25052928722653495,
+   "f1": 0.3197679094449099,
+   "exact": 0.4642857142857143,
+   "adverse_vs_not": 0.576530612244898,
+   "kappa_four_grades": 0.23846175194501237,
+   "kappa_adverse_vs_not": 0.17347897878826368,
+   "model_harsher": 0.3826530612244898,
+   "model_softer": 0.15306122448979592,
+   "neutral_graded_adverse": 0.650887573964497,
+   "good_graded_adverse": 0.16,
+   "tier1_exact": 0.46546546546546547,
+   "tier1_adverse_vs_not": 0.5795795795795796,
+   "share_findings_adverse": 0.5370501058574453,
+   "share_findings_neutral": 0.273817925194072,
+   "share_findings_good": 0.18913196894848272,
+   "ci95": {
+    "coverage": [
+     0.3956725526382015,
+     0.49603865879681047
+    ],
+    "coverage_tier1": [
+     0.33072069459185943,
+     0.43097940536103074
+    ],
+    "matched_share": [
+     0.1939759433810252,
+     0.32855494811632985
+    ],
+    "f1": [
+     0.2644408704419818,
+     0.38872272636326655
+    ],
+    "exact": [
+     0.4086191850358111,
+     0.5288407510712264
+    ],
+    "adverse_vs_not": [
+     0.5212927897138423,
+     0.6344109601961894
+    ],
+    "kappa_four_grades": [
+     0.15980229162544116,
+     0.3255718109168897
+    ],
+    "kappa_adverse_vs_not": [
+     0.08664785224698696,
+     0.2683006174232361
+    ],
+    "model_harsher": [
+     0.31070496083550914,
+     0.4506442625206384
+    ],
+    "model_softer": [
+     0.11048028293852864,
+     0.19747140460576482
+    ],
+    "neutral_graded_adverse": [
+     0.5357142857142857,
+     0.7746525510679974
+    ],
+    "good_graded_adverse": [
+     0.0825664428260664,
+     0.2527504105090312
+    ],
+    "tier1_exact": [
+     0.40822330132402157,
+     0.5337914619164619
+    ],
+    "tier1_adverse_vs_not": [
+     0.5223880597014925,
+     0.642648005148005
+    ],
+    "share_findings_adverse": [
+     0.44130064748681663,
+     0.61902120542399
+    ],
+    "share_findings_neutral": [
+     0.22472413606537894,
+     0.3336086191403325
+    ],
+    "share_findings_good": [
+     0.14237339070353888,
+     0.24716191128216514
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 33,
+    "stage_b_calls_cut_at_output_cap": 1,
+    "stage_b_passes_not_parsed": 1,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 74,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.10068027210884353,
+    "swap_n_pairs": 41453,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0017851542711022122,
+    "unrelated_n_pairs": 7085,
+    "unrelated_pass_similarity": 0.011856033874382499,
+    "unrelated_pass_entailment": 0.028793225123500354,
+    "unrelated_pass_similarity_and_entailment": 0.0029640084685956247,
+    "own_service_claim_route_points": 126,
+    "own_service_claim_route_share_points": 0.17142857142857143,
+    "own_service_points_matched_by_claim_route_only": 53,
+    "own_service_points_matched_tier1": 263,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "moe-zs",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-zs_1112_2130",
+   "run": "v4_moe-zs_1112_2130",
+   "n_findings": 487,
+   "n_points_present": 697,
+   "points_matched": 225,
+   "points_missed": 472,
+   "points_matched_tier1": 200,
+   "findings_matched": 193,
+   "findings_unmatched_not_evaluated": 294,
+   "matched_pairs_present": 231,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 231,
+   "graded_pairs_tier1": 204,
+   "pairs_by_tier": {
+    "1": 204,
+    "2": 19,
+    "3": 8
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8831168831168831,
+    "2": 0.08225108225108226,
+    "3": 0.03463203463203463
+   },
+   "findings_by_grade": {
+    "good": 44,
+    "neutral": 231,
+    "bad": 203,
+    "blocker": 9,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      17,
+      17,
+      16,
+      0
+     ],
+     [
+      4,
+      32,
+      46,
+      4
+     ],
+     [
+      1,
+      40,
+      42,
+      1
+     ],
+     [
+      0,
+      2,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 86,
+   "volunteer_good_pairs": 50,
+   "coverage": 0.32281205164992827,
+   "coverage_tier1": 0.28694404591104733,
+   "matched_share": 0.39630390143737165,
+   "f1": 0.3558026350288411,
+   "exact": 0.3939393939393939,
+   "adverse_vs_not": 0.5281385281385281,
+   "kappa_four_grades": 0.07303370786516848,
+   "kappa_adverse_vs_not": 0.059888735391853,
+   "model_harsher": 0.36363636363636365,
+   "model_softer": 0.24242424242424243,
+   "neutral_graded_adverse": 0.5813953488372093,
+   "good_graded_adverse": 0.32,
+   "tier1_exact": 0.3872549019607843,
+   "tier1_adverse_vs_not": 0.5294117647058824,
+   "share_findings_adverse": 0.4353182751540041,
+   "share_findings_neutral": 0.47433264887063653,
+   "share_findings_good": 0.09034907597535935,
+   "ci95": {
+    "coverage": [
+     0.28398380575795273,
+     0.36842791762013727
+    ],
+    "coverage_tier1": [
+     0.24705804646825708,
+     0.3321384032388274
+    ],
+    "matched_share": [
+     0.3340373060232301,
+     0.46711184210526313
+    ],
+    "f1": [
+     0.31245013900828944,
+     0.40223336204397503
+    ],
+    "exact": [
+     0.34389095559172284,
+     0.45026649686335546
+    ],
+    "adverse_vs_not": [
+     0.4587146485707787,
+     0.6047619047619047
+    ],
+    "kappa_four_grades": [
+     -0.03952054861039298,
+     0.18193371984579595
+    ],
+    "kappa_adverse_vs_not": [
+     -0.06650538745704994,
+     0.19168629195106002
+    ],
+    "model_harsher": [
+     0.2954399766899767,
+     0.4296700262804741
+    ],
+    "model_softer": [
+     0.18053385416666667,
+     0.3070192706174886
+    ],
+    "neutral_graded_adverse": [
+     0.4626865671641791,
+     0.6835497132965487
+    ],
+    "good_graded_adverse": [
+     0.14814814814814814,
+     0.5151515151515151
+    ],
+    "tier1_exact": [
+     0.33481823979591835,
+     0.4497486079946812
+    ],
+    "tier1_adverse_vs_not": [
+     0.4607830304896828,
+     0.6080402010050251
+    ],
+    "share_findings_adverse": [
+     0.3824697700426365,
+     0.48875483766597394
+    ],
+    "share_findings_neutral": [
+     0.4314832992501704,
+     0.5117624148003895
+    ],
+    "share_findings_good": [
+     0.056175280898876405,
+     0.13333333333333333
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 25,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 45,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.061224489795918366,
+    "swap_n_pairs": 14442,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0031159119235562942,
+    "unrelated_n_pairs": 2435,
+    "unrelated_pass_similarity": 0.010677618069815195,
+    "unrelated_pass_entailment": 0.026694045174537988,
+    "unrelated_pass_similarity_and_entailment": 0.0024640657084188913,
+    "own_service_claim_route_points": 73,
+    "own_service_claim_route_share_points": 0.09931972789115646,
+    "own_service_points_matched_by_claim_route_only": 28,
+    "own_service_points_matched_tier1": 200,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "g327b-zs",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-zs_1112_2130",
+   "run": "v4_g327b-zs_1112_2130",
+   "n_findings": 960,
+   "n_points_present": 697,
+   "points_matched": 270,
+   "points_missed": 427,
+   "points_matched_tier1": 242,
+   "findings_matched": 262,
+   "findings_unmatched_not_evaluated": 698,
+   "matched_pairs_present": 307,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 307,
+   "graded_pairs_tier1": 273,
+   "pairs_by_tier": {
+    "1": 273,
+    "2": 20,
+    "3": 14
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8892508143322475,
+    "2": 0.06514657980456026,
+    "3": 0.04560260586319218
+   },
+   "findings_by_grade": {
+    "good": 163,
+    "neutral": 357,
+    "bad": 427,
+    "blocker": 13,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      35,
+      18,
+      16,
+      0
+     ],
+     [
+      21,
+      48,
+      74,
+      4
+     ],
+     [
+      3,
+      28,
+      49,
+      1
+     ],
+     [
+      0,
+      1,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 147,
+   "volunteer_good_pairs": 69,
+   "coverage": 0.38737446197991393,
+   "coverage_tier1": 0.3472022955523673,
+   "matched_share": 0.27291666666666664,
+   "f1": 0.3202252531608324,
+   "exact": 0.42996742671009774,
+   "adverse_vs_not": 0.5895765472312704,
+   "kappa_four_grades": 0.16283599532528245,
+   "kappa_adverse_vs_not": 0.17806298074879956,
+   "model_harsher": 0.36807817589576547,
+   "model_softer": 0.20195439739413681,
+   "neutral_graded_adverse": 0.5306122448979592,
+   "good_graded_adverse": 0.2318840579710145,
+   "tier1_exact": 0.43956043956043955,
+   "tier1_adverse_vs_not": 0.5934065934065934,
+   "share_findings_adverse": 0.4583333333333333,
+   "share_findings_neutral": 0.371875,
+   "share_findings_good": 0.16979166666666667,
+   "ci95": {
+    "coverage": [
+     0.319991513437058,
+     0.4564958111011854
+    ],
+    "coverage_tier1": [
+     0.2821741220884678,
+     0.4138584697939601
+    ],
+    "matched_share": [
+     0.22045913957508503,
+     0.3401948536802504
+    ],
+    "f1": [
+     0.26659924722807893,
+     0.3791864633269144
+    ],
+    "exact": [
+     0.38461538461538464,
+     0.4798427419354839
+    ],
+    "adverse_vs_not": [
+     0.5203979591836735,
+     0.660168477508118
+    ],
+    "kappa_four_grades": [
+     0.0898818187020949,
+     0.2401717717231511
+    ],
+    "kappa_adverse_vs_not": [
+     0.07930351028964412,
+     0.2754043044874733
+    ],
+    "model_harsher": [
+     0.30449450880096285,
+     0.43493484255470555
+    ],
+    "model_softer": [
+     0.13933809934672747,
+     0.265823556653288
+    ],
+    "neutral_graded_adverse": [
+     0.3979043517423858,
+     0.6646849593495933
+    ],
+    "good_graded_adverse": [
+     0.1397385984427141,
+     0.3409306674338318
+    ],
+    "tier1_exact": [
+     0.3915597171293871,
+     0.49159769258874114
+    ],
+    "tier1_adverse_vs_not": [
+     0.5217058562555457,
+     0.6696892915642915
+    ],
+    "share_findings_adverse": [
+     0.40641132366723637,
+     0.5065433011838724
+    ],
+    "share_findings_neutral": [
+     0.3359298658143366,
+     0.41117835553963294
+    ],
+    "share_findings_good": [
+     0.13871181073025335,
+     0.2020865298840321
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 26,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 1,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 43,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.058503401360544216,
+    "swap_n_pairs": 28551,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0015060768449441351,
+    "unrelated_n_pairs": 4800,
+    "unrelated_pass_similarity": 0.004583333333333333,
+    "unrelated_pass_entailment": 0.022708333333333334,
+    "unrelated_pass_similarity_and_entailment": 0.0014583333333333334,
+    "own_service_claim_route_points": 82,
+    "own_service_claim_route_share_points": 0.11156462585034013,
+    "own_service_points_matched_by_claim_route_only": 31,
+    "own_service_points_matched_tier1": 242,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "31b-zs",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "zero-shot",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-zs_1113_0113",
+   "run": "v4_31b-zs_1113_0113",
+   "n_findings": 690,
+   "n_points_present": 697,
+   "points_matched": 254,
+   "points_missed": 443,
+   "points_matched_tier1": 213,
+   "findings_matched": 236,
+   "findings_unmatched_not_evaluated": 454,
+   "matched_pairs_present": 265,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 265,
+   "graded_pairs_tier1": 219,
+   "pairs_by_tier": {
+    "1": 219,
+    "2": 29,
+    "3": 17
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8264150943396227,
+    "2": 0.10943396226415095,
+    "3": 0.06415094339622641
+   },
+   "findings_by_grade": {
+    "good": 111,
+    "neutral": 297,
+    "bad": 275,
+    "blocker": 7,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      34,
+      13,
+      13,
+      0
+     ],
+     [
+      6,
+      45,
+      47,
+      0
+     ],
+     [
+      7,
+      30,
+      54,
+      2
+     ],
+     [
+      0,
+      2,
+      12,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 98,
+   "volunteer_good_pairs": 60,
+   "coverage": 0.36441893830703015,
+   "coverage_tier1": 0.30559540889526543,
+   "matched_share": 0.34202898550724636,
+   "f1": 0.3528691516164732,
+   "exact": 0.5018867924528302,
+   "adverse_vs_not": 0.6264150943396226,
+   "kappa_four_grades": 0.253186447191443,
+   "kappa_adverse_vs_not": 0.24791445689877584,
+   "model_harsher": 0.2830188679245283,
+   "model_softer": 0.21509433962264152,
+   "neutral_graded_adverse": 0.47959183673469385,
+   "good_graded_adverse": 0.21666666666666667,
+   "tier1_exact": 0.502283105022831,
+   "tier1_adverse_vs_not": 0.6210045662100456,
+   "share_findings_adverse": 0.40869565217391307,
+   "share_findings_neutral": 0.43043478260869567,
+   "share_findings_good": 0.1608695652173913,
+   "ci95": {
+    "coverage": [
+     0.32561428403991693,
+     0.41068447412353926
+    ],
+    "coverage_tier1": [
+     0.26447065385426183,
+     0.35222063896805156
+    ],
+    "matched_share": [
+     0.28337672666307684,
+     0.40968622133409455
+    ],
+    "f1": [
+     0.3086102012689896,
+     0.39902843531732995
+    ],
+    "exact": [
+     0.4399929078014184,
+     0.5762761714855433
+    ],
+    "adverse_vs_not": [
+     0.564814045773348,
+     0.7016216002530045
+    ],
+    "kappa_four_grades": [
+     0.15144580083398043,
+     0.3668499696665679
+    ],
+    "kappa_adverse_vs_not": [
+     0.13678159600907439,
+     0.3798496365117292
+    ],
+    "model_harsher": [
+     0.22540983606557377,
+     0.34532518563462483
+    ],
+    "model_softer": [
+     0.1651678810892173,
+     0.26523480359885887
+    ],
+    "neutral_graded_adverse": [
+     0.3695652173913043,
+     0.5900119047619047
+    ],
+    "good_graded_adverse": [
+     0.10446983830845771,
+     0.3404675251959684
+    ],
+    "tier1_exact": [
+     0.4380036157024793,
+     0.5885810692375109
+    ],
+    "tier1_adverse_vs_not": [
+     0.5505477528089888,
+     0.7075769371679793
+    ],
+    "share_findings_adverse": [
+     0.3695249110365416,
+     0.45034912738428456
+    ],
+    "share_findings_neutral": [
+     0.3877230670816956,
+     0.46833032024793386
+    ],
+    "share_findings_good": [
+     0.13132694938440492,
+     0.19382523178757904
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 29,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 52,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.0707482993197279,
+    "swap_n_pairs": 19875,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0026163522012578617,
+    "unrelated_n_pairs": 3450,
+    "unrelated_pass_similarity": 0.008695652173913044,
+    "unrelated_pass_entailment": 0.029855072463768118,
+    "unrelated_pass_similarity_and_entailment": 0.002028985507246377,
+    "own_service_claim_route_points": 99,
+    "own_service_claim_route_share_points": 0.1346938775510204,
+    "own_service_points_matched_by_claim_route_only": 46,
+    "own_service_points_matched_tier1": 213,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e2b-rag",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-rag_1113_0113",
+   "run": "v4_e2b-rag_1113_0113",
+   "n_findings": 783,
+   "n_points_present": 697,
+   "points_matched": 225,
+   "points_missed": 472,
+   "points_matched_tier1": 192,
+   "findings_matched": 213,
+   "findings_unmatched_not_evaluated": 570,
+   "matched_pairs_present": 251,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 251,
+   "graded_pairs_tier1": 209,
+   "pairs_by_tier": {
+    "1": 209,
+    "2": 20,
+    "3": 22
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8326693227091634,
+    "2": 0.0796812749003984,
+    "3": 0.08764940239043825
+   },
+   "findings_by_grade": {
+    "good": 162,
+    "neutral": 259,
+    "bad": 346,
+    "blocker": 16,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      41,
+      15,
+      13,
+      0
+     ],
+     [
+      6,
+      27,
+      67,
+      1
+     ],
+     [
+      2,
+      14,
+      53,
+      1
+     ],
+     [
+      0,
+      1,
+      10,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 101,
+   "volunteer_good_pairs": 69,
+   "coverage": 0.32281205164992827,
+   "coverage_tier1": 0.27546628407460544,
+   "matched_share": 0.2720306513409962,
+   "f1": 0.2952537611355488,
+   "exact": 0.4820717131474104,
+   "adverse_vs_not": 0.6095617529880478,
+   "kappa_four_grades": 0.2555497250804226,
+   "kappa_adverse_vs_not": 0.2598989048020219,
+   "model_harsher": 0.38645418326693226,
+   "model_softer": 0.13147410358565736,
+   "neutral_graded_adverse": 0.6732673267326733,
+   "good_graded_adverse": 0.18840579710144928,
+   "tier1_exact": 0.4880382775119617,
+   "tier1_adverse_vs_not": 0.6124401913875598,
+   "share_findings_adverse": 0.4623243933588761,
+   "share_findings_neutral": 0.33077905491698595,
+   "share_findings_good": 0.20689655172413793,
+   "ci95": {
+    "coverage": [
+     0.28588844252163165,
+     0.3653926403641881
+    ],
+    "coverage_tier1": [
+     0.23782191278216508,
+     0.3181872727272727
+    ],
+    "matched_share": [
+     0.22676589803638983,
+     0.3279543647062289
+    ],
+    "f1": [
+     0.25942250696324176,
+     0.3354679873202911
+    ],
+    "exact": [
+     0.42978474069148936,
+     0.5439347280334728
+    ],
+    "adverse_vs_not": [
+     0.5481236897274633,
+     0.6758893280632411
+    ],
+    "kappa_four_grades": [
+     0.17368696070660336,
+     0.34278742336164053
+    ],
+    "kappa_adverse_vs_not": [
+     0.16185658389181817,
+     0.3686694487890489
+    ],
+    "model_harsher": [
+     0.3245554765291607,
+     0.4487746383613074
+    ],
+    "model_softer": [
+     0.0858182302771855,
+     0.1786836548923289
+    ],
+    "neutral_graded_adverse": [
+     0.5568181818181818,
+     0.785761694058154
+    ],
+    "good_graded_adverse": [
+     0.09587410306588388,
+     0.28001754385964905
+    ],
+    "tier1_exact": [
+     0.4245796879940972,
+     0.5614973262032086
+    ],
+    "tier1_adverse_vs_not": [
+     0.5513513513513514,
+     0.6815705942102589
+    ],
+    "share_findings_adverse": [
+     0.39971253258296197,
+     0.5201603448216928
+    ],
+    "share_findings_neutral": [
+     0.29582850817438694,
+     0.3677883349830855
+    ],
+    "share_findings_good": [
+     0.15939971624999172,
+     0.26371807660972146
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 28,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 60,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.08163265306122448,
+    "swap_n_pairs": 22456,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0026718916993231207,
+    "unrelated_n_pairs": 3915,
+    "unrelated_pass_similarity": 0.01583652618135377,
+    "unrelated_pass_entailment": 0.024776500638569603,
+    "unrelated_pass_similarity_and_entailment": 0.0030651340996168583,
+    "own_service_claim_route_points": 91,
+    "own_service_claim_route_share_points": 0.12380952380952381,
+    "own_service_points_matched_by_claim_route_only": 37,
+    "own_service_points_matched_tier1": 192,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e4b-rag",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-rag_1112_2130",
+   "run": "v4_e4b-rag_1112_2130",
+   "n_findings": 1265,
+   "n_points_present": 697,
+   "points_matched": 287,
+   "points_missed": 410,
+   "points_matched_tier1": 246,
+   "findings_matched": 343,
+   "findings_unmatched_not_evaluated": 922,
+   "matched_pairs_present": 372,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 372,
+   "graded_pairs_tier1": 313,
+   "pairs_by_tier": {
+    "1": 313,
+    "2": 38,
+    "3": 21
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8413978494623656,
+    "2": 0.10215053763440861,
+    "3": 0.056451612903225805
+   },
+   "findings_by_grade": {
+    "good": 297,
+    "neutral": 320,
+    "bad": 570,
+    "blocker": 78,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      76,
+      15,
+      22,
+      1
+     ],
+     [
+      13,
+      41,
+      88,
+      25
+     ],
+     [
+      5,
+      20,
+      52,
+      3
+     ],
+     [
+      0,
+      2,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 167,
+   "volunteer_good_pairs": 114,
+   "coverage": 0.4117647058823529,
+   "coverage_tier1": 0.35294117647058826,
+   "matched_share": 0.2711462450592885,
+   "f1": 0.32697807435653,
+   "exact": 0.4543010752688172,
+   "adverse_vs_not": 0.5618279569892473,
+   "kappa_four_grades": 0.24966465626024661,
+   "kappa_adverse_vs_not": 0.15609864721928396,
+   "model_harsher": 0.41397849462365593,
+   "model_softer": 0.13172043010752688,
+   "neutral_graded_adverse": 0.6766467065868264,
+   "good_graded_adverse": 0.20175438596491227,
+   "tier1_exact": 0.4440894568690096,
+   "tier1_adverse_vs_not": 0.5527156549520766,
+   "share_findings_adverse": 0.5122529644268775,
+   "share_findings_neutral": 0.25296442687747034,
+   "share_findings_good": 0.23478260869565218,
+   "ci95": {
+    "coverage": [
+     0.36221887584465223,
+     0.4662578986580329
+    ],
+    "coverage_tier1": [
+     0.2992330922308709,
+     0.413268019973947
+    ],
+    "matched_share": [
+     0.21579329653098625,
+     0.34462610035576546
+    ],
+    "f1": [
+     0.2741325218285553,
+     0.38851537509381784
+    ],
+    "exact": [
+     0.37463182276683976,
+     0.5407862691904557
+    ],
+    "adverse_vs_not": [
+     0.48712129282967565,
+     0.6367834781796093
+    ],
+    "kappa_four_grades": [
+     0.15475078310623744,
+     0.3535857636364122
+    ],
+    "kappa_adverse_vs_not": [
+     0.04958557232656618,
+     0.27383251146635323
+    ],
+    "model_harsher": [
+     0.33769424774468915,
+     0.49091214838972685
+    ],
+    "model_softer": [
+     0.08967087118754055,
+     0.1758625021660024
+    ],
+    "neutral_graded_adverse": [
+     0.5621603956898075,
+     0.8025579680587368
+    ],
+    "good_graded_adverse": [
+     0.10679611650485436,
+     0.3125
+    ],
+    "tier1_exact": [
+     0.3630735846970367,
+     0.5400814577643845
+    ],
+    "tier1_adverse_vs_not": [
+     0.4688584436119748,
+     0.6392174369747898
+    ],
+    "share_findings_adverse": [
+     0.4274832439836732,
+     0.6007614334448756
+    ],
+    "share_findings_neutral": [
+     0.20458901435571333,
+     0.3057379540963672
+    ],
+    "share_findings_good": [
+     0.1755272550140918,
+     0.30091144724840374
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 29,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 70,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.09523809523809523,
+    "swap_n_pairs": 36932,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0018953752843062926,
+    "unrelated_n_pairs": 6325,
+    "unrelated_pass_similarity": 0.015810276679841896,
+    "unrelated_pass_entailment": 0.028142292490118577,
+    "unrelated_pass_similarity_and_entailment": 0.004426877470355731,
+    "own_service_claim_route_points": 119,
+    "own_service_claim_route_share_points": 0.1619047619047619,
+    "own_service_points_matched_by_claim_route_only": 48,
+    "own_service_points_matched_tier1": 246,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "moe-rag",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-rag_1112_2130",
+   "run": "v4_moe-rag_1112_2130",
+   "n_findings": 450,
+   "n_points_present": 697,
+   "points_matched": 210,
+   "points_missed": 487,
+   "points_matched_tier1": 194,
+   "findings_matched": 183,
+   "findings_unmatched_not_evaluated": 267,
+   "matched_pairs_present": 221,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 221,
+   "graded_pairs_tier1": 199,
+   "pairs_by_tier": {
+    "1": 199,
+    "2": 12,
+    "3": 10
+   },
+   "share_pairs_by_tier": {
+    "1": 0.9004524886877828,
+    "2": 0.05429864253393665,
+    "3": 0.04524886877828054
+   },
+   "findings_by_grade": {
+    "good": 50,
+    "neutral": 223,
+    "bad": 173,
+    "blocker": 4,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      22,
+      19,
+      13,
+      0
+     ],
+     [
+      5,
+      30,
+      42,
+      1
+     ],
+     [
+      6,
+      41,
+      32,
+      0
+     ],
+     [
+      0,
+      2,
+      8,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 78,
+   "volunteer_good_pairs": 54,
+   "coverage": 0.3012912482065997,
+   "coverage_tier1": 0.2783357245337159,
+   "matched_share": 0.4066666666666667,
+   "f1": 0.3461366983260602,
+   "exact": 0.38009049773755654,
+   "adverse_vs_not": 0.5248868778280543,
+   "kappa_four_grades": 0.06460084033613442,
+   "kappa_adverse_vs_not": 0.024877085346892567,
+   "model_harsher": 0.3393665158371041,
+   "model_softer": 0.28054298642533937,
+   "neutral_graded_adverse": 0.5512820512820513,
+   "good_graded_adverse": 0.24074074074074073,
+   "tier1_exact": 0.36683417085427134,
+   "tier1_adverse_vs_not": 0.5175879396984925,
+   "share_findings_adverse": 0.3933333333333333,
+   "share_findings_neutral": 0.4955555555555556,
+   "share_findings_good": 0.1111111111111111,
+   "ci95": {
+    "coverage": [
+     0.26028987997067987,
+     0.34783122218418344
+    ],
+    "coverage_tier1": [
+     0.23470964187327822,
+     0.3267798112312868
+    ],
+    "matched_share": [
+     0.3436792267754327,
+     0.47511340357038334
+    ],
+    "f1": [
+     0.2985545054181412,
+     0.3926163529955519
+    ],
+    "exact": [
+     0.32194964932481945,
+     0.4421240601503758
+    ],
+    "adverse_vs_not": [
+     0.4583333333333333,
+     0.6009150898683874
+    ],
+    "kappa_four_grades": [
+     -0.038935657652426695,
+     0.17158296074997548
+    ],
+    "kappa_adverse_vs_not": [
+     -0.10529316484532635,
+     0.16736981056794636
+    ],
+    "model_harsher": [
+     0.26521486349848333,
+     0.4105705785318723
+    ],
+    "model_softer": [
+     0.2046485200845666,
+     0.3484864202187854
+    ],
+    "neutral_graded_adverse": [
+     0.4675108225108225,
+     0.6263736263736264
+    ],
+    "good_graded_adverse": [
+     0.13333333333333333,
+     0.3777927927927927
+    ],
+    "tier1_exact": [
+     0.30927586035161114,
+     0.4360522115823073
+    ],
+    "tier1_adverse_vs_not": [
+     0.454925868123293,
+     0.5914088215931533
+    ],
+    "share_findings_adverse": [
+     0.3373929024751428,
+     0.4559859015484535
+    ],
+    "share_findings_neutral": [
+     0.44164393491647347,
+     0.5405984145398298
+    ],
+    "share_findings_good": [
+     0.07974137931034483,
+     0.15014041725754404
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 25,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 33,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.044897959183673466,
+    "swap_n_pairs": 13026,
+    "swap_matched_pairs_per_scored_pair_upper": 0.002533394748963611,
+    "unrelated_n_pairs": 2250,
+    "unrelated_pass_similarity": 0.006222222222222222,
+    "unrelated_pass_entailment": 0.03333333333333333,
+    "unrelated_pass_similarity_and_entailment": 0.0026666666666666666,
+    "own_service_claim_route_points": 69,
+    "own_service_claim_route_share_points": 0.09387755102040816,
+    "own_service_points_matched_by_claim_route_only": 19,
+    "own_service_points_matched_tier1": 194,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "g327b-rag",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-rag_1112_2130",
+   "run": "v4_g327b-rag_1112_2130",
+   "n_findings": 869,
+   "n_points_present": 697,
+   "points_matched": 248,
+   "points_missed": 449,
+   "points_matched_tier1": 217,
+   "findings_matched": 234,
+   "findings_unmatched_not_evaluated": 635,
+   "matched_pairs_present": 265,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 265,
+   "graded_pairs_tier1": 224,
+   "pairs_by_tier": {
+    "1": 224,
+    "2": 20,
+    "3": 21
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8452830188679246,
+    "2": 0.07547169811320754,
+    "3": 0.07924528301886792
+   },
+   "findings_by_grade": {
+    "good": 131,
+    "neutral": 341,
+    "bad": 391,
+    "blocker": 6,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      29,
+      20,
+      15,
+      0
+     ],
+     [
+      5,
+      42,
+      57,
+      2
+     ],
+     [
+      1,
+      27,
+      56,
+      1
+     ],
+     [
+      0,
+      1,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 106,
+   "volunteer_good_pairs": 64,
+   "coverage": 0.35581061692969873,
+   "coverage_tier1": 0.3113342898134864,
+   "matched_share": 0.26927502876869963,
+   "f1": 0.30655291724994055,
+   "exact": 0.47924528301886793,
+   "adverse_vs_not": 0.6113207547169811,
+   "kappa_four_grades": 0.2180885182809493,
+   "kappa_adverse_vs_not": 0.23489838822704967,
+   "model_harsher": 0.3584905660377358,
+   "model_softer": 0.16226415094339622,
+   "neutral_graded_adverse": 0.5566037735849056,
+   "good_graded_adverse": 0.234375,
+   "tier1_exact": 0.4955357142857143,
+   "tier1_adverse_vs_not": 0.6294642857142857,
+   "share_findings_adverse": 0.4568469505178366,
+   "share_findings_neutral": 0.3924050632911392,
+   "share_findings_good": 0.15074798619102417,
+   "ci95": {
+    "coverage": [
+     0.30510339640611744,
+     0.41757930990051695
+    ],
+    "coverage_tier1": [
+     0.2577769827754355,
+     0.3734059343434343
+    ],
+    "matched_share": [
+     0.2210591060802124,
+     0.33208512593458916
+    ],
+    "f1": [
+     0.26317817941483,
+     0.35769724194187463
+    ],
+    "exact": [
+     0.41634941524434915,
+     0.5416708167330677
+    ],
+    "adverse_vs_not": [
+     0.5416666666666666,
+     0.6791796874999999
+    ],
+    "kappa_four_grades": [
+     0.11296339851400153,
+     0.31868478480474594
+    ],
+    "kappa_adverse_vs_not": [
+     0.10016881954821816,
+     0.3588032691311022
+    ],
+    "model_harsher": [
+     0.29803009575923395,
+     0.4206688369972503
+    ],
+    "model_softer": [
+     0.11693417469627146,
+     0.20938811103522295
+    ],
+    "neutral_graded_adverse": [
+     0.49294440887750746,
+     0.6300157657657657
+    ],
+    "good_graded_adverse": [
+     0.1267605633802817,
+     0.36
+    ],
+    "tier1_exact": [
+     0.4325581395348837,
+     0.5560180517314927
+    ],
+    "tier1_adverse_vs_not": [
+     0.5550011392116655,
+     0.7018445463812436
+    ],
+    "share_findings_adverse": [
+     0.4063959934663159,
+     0.5075688230655833
+    ],
+    "share_findings_neutral": [
+     0.3595686722533651,
+     0.4295883413461538
+    ],
+    "share_findings_good": [
+     0.11763581865867366,
+     0.18505558399919422
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 32,
+    "stage_b_calls_cut_at_output_cap": 1,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 45,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.061224489795918366,
+    "swap_n_pairs": 25586,
+    "swap_matched_pairs_per_scored_pair_upper": 0.001758774329711561,
+    "unrelated_n_pairs": 4345,
+    "unrelated_pass_similarity": 0.00805523590333717,
+    "unrelated_pass_entailment": 0.02278481012658228,
+    "unrelated_pass_similarity_and_entailment": 0.001380897583429229,
+    "own_service_claim_route_points": 85,
+    "own_service_claim_route_share_points": 0.11564625850340136,
+    "own_service_points_matched_by_claim_route_only": 36,
+    "own_service_points_matched_tier1": 217,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "31b-rag",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "RAG",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-rag_1113_0113",
+   "run": "v4_31b-rag_1113_0113",
+   "n_findings": 745,
+   "n_points_present": 697,
+   "points_matched": 271,
+   "points_missed": 426,
+   "points_matched_tier1": 234,
+   "findings_matched": 250,
+   "findings_unmatched_not_evaluated": 495,
+   "matched_pairs_present": 284,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 284,
+   "graded_pairs_tier1": 241,
+   "pairs_by_tier": {
+    "1": 241,
+    "2": 30,
+    "3": 13
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8485915492957746,
+    "2": 0.1056338028169014,
+    "3": 0.045774647887323945
+   },
+   "findings_by_grade": {
+    "good": 118,
+    "neutral": 329,
+    "bad": 294,
+    "blocker": 4,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      38,
+      14,
+      14,
+      0
+     ],
+     [
+      7,
+      44,
+      48,
+      0
+     ],
+     [
+      5,
+      44,
+      56,
+      0
+     ],
+     [
+      0,
+      4,
+      10,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 99,
+   "volunteer_good_pairs": 66,
+   "coverage": 0.38880918220946914,
+   "coverage_tier1": 0.3357245337159254,
+   "matched_share": 0.33557046979865773,
+   "f1": 0.3602334206223663,
+   "exact": 0.4859154929577465,
+   "adverse_vs_not": 0.5950704225352113,
+   "kappa_four_grades": 0.223840365392535,
+   "kappa_adverse_vs_not": 0.1769982864630581,
+   "model_harsher": 0.2676056338028169,
+   "model_softer": 0.24647887323943662,
+   "neutral_graded_adverse": 0.48484848484848486,
+   "good_graded_adverse": 0.21212121212121213,
+   "tier1_exact": 0.48132780082987553,
+   "tier1_adverse_vs_not": 0.5933609958506224,
+   "share_findings_adverse": 0.4,
+   "share_findings_neutral": 0.44161073825503355,
+   "share_findings_good": 0.15838926174496645,
+   "ci95": {
+    "coverage": [
+     0.339877684208622,
+     0.4363975460647257
+    ],
+    "coverage_tier1": [
+     0.287887993137508,
+     0.38291761977877353
+    ],
+    "matched_share": [
+     0.2793392119096344,
+     0.40085080124712946
+    ],
+    "f1": [
+     0.3123258189375794,
+     0.4085876901826492
+    ],
+    "exact": [
+     0.4367031913577702,
+     0.5463457175269427
+    ],
+    "adverse_vs_not": [
+     0.5309613101661991,
+     0.6682260086619558
+    ],
+    "kappa_four_grades": [
+     0.13274894667273296,
+     0.3237125829227833
+    ],
+    "kappa_adverse_vs_not": [
+     0.055578906690969786,
+     0.3091309659902002
+    ],
+    "model_harsher": [
+     0.21052146047776266,
+     0.32777689622342104
+    ],
+    "model_softer": [
+     0.1908614898241454,
+     0.2965647092771605
+    ],
+    "neutral_graded_adverse": [
+     0.37930127041742284,
+     0.5959765724471605
+    ],
+    "good_graded_adverse": [
+     0.10443920105355575,
+     0.3243683901292595
+    ],
+    "tier1_exact": [
+     0.42741763165150265,
+     0.5458721136373709
+    ],
+    "tier1_adverse_vs_not": [
+     0.5265428504890546,
+     0.6713068181818181
+    ],
+    "share_findings_adverse": [
+     0.3669157490042386,
+     0.43036516960121257
+    ],
+    "share_findings_neutral": [
+     0.41137452107279693,
+     0.46835628915035593
+    ],
+    "share_findings_good": [
+     0.13086704510708444,
+     0.1906277673705722
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 29,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 58,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.07891156462585033,
+    "swap_n_pairs": 21561,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0026900422058346086,
+    "unrelated_n_pairs": 3725,
+    "unrelated_pass_similarity": 0.011006711409395973,
+    "unrelated_pass_entailment": 0.03167785234899329,
+    "unrelated_pass_similarity_and_entailment": 0.003221476510067114,
+    "own_service_claim_route_points": 111,
+    "own_service_claim_route_share_points": 0.1510204081632653,
+    "own_service_points_matched_by_claim_route_only": 42,
+    "own_service_points_matched_tier1": 234,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e2b-ft-tosdr",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-ft-tosdr_1113_1504",
+   "run": "v4_e2b-ft-tosdr_1113_1504",
+   "n_findings": 484,
+   "n_points_present": 697,
+   "points_matched": 193,
+   "points_missed": 504,
+   "points_matched_tier1": 155,
+   "findings_matched": 162,
+   "findings_unmatched_not_evaluated": 322,
+   "matched_pairs_present": 219,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 219,
+   "graded_pairs_tier1": 175,
+   "pairs_by_tier": {
+    "1": 175,
+    "2": 28,
+    "3": 16
+   },
+   "share_pairs_by_tier": {
+    "1": 0.7990867579908676,
+    "2": 0.1278538812785388,
+    "3": 0.0730593607305936
+   },
+   "findings_by_grade": {
+    "good": 168,
+    "neutral": 152,
+    "bad": 164,
+    "blocker": 0,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      46,
+      4,
+      16,
+      0
+     ],
+     [
+      4,
+      45,
+      34,
+      0
+     ],
+     [
+      8,
+      6,
+      45,
+      0
+     ],
+     [
+      1,
+      1,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 83,
+   "volunteer_good_pairs": 66,
+   "coverage": 0.2769010043041607,
+   "coverage_tier1": 0.2223816355810617,
+   "matched_share": 0.3347107438016529,
+   "f1": 0.3030737764508593,
+   "exact": 0.6210045662100456,
+   "adverse_vs_not": 0.6986301369863014,
+   "kappa_four_grades": 0.4538653366583541,
+   "kappa_adverse_vs_not": 0.38613777287012657,
+   "model_harsher": 0.2465753424657534,
+   "model_softer": 0.1324200913242009,
+   "neutral_graded_adverse": 0.40963855421686746,
+   "good_graded_adverse": 0.24242424242424243,
+   "tier1_exact": 0.56,
+   "tier1_adverse_vs_not": 0.6457142857142857,
+   "share_findings_adverse": 0.33884297520661155,
+   "share_findings_neutral": 0.3140495867768595,
+   "share_findings_good": 0.34710743801652894,
+   "ci95": {
+    "coverage": [
+     0.21754878418684598,
+     0.34580591143091133
+    ],
+    "coverage_tier1": [
+     0.15929324775738468,
+     0.2974096337894487
+    ],
+    "matched_share": [
+     0.26396917148362237,
+     0.414499166048925
+    ],
+    "f1": [
+     0.24358869242834735,
+     0.3676506493407381
+    ],
+    "exact": [
+     0.5625,
+     0.6935640463513937
+    ],
+    "adverse_vs_not": [
+     0.64,
+     0.7701267748478701
+    ],
+    "kappa_four_grades": [
+     0.36833558237072156,
+     0.5547479640326083
+    ],
+    "kappa_adverse_vs_not": [
+     0.26043805332983694,
+     0.5186423455728068
+    ],
+    "model_harsher": [
+     0.18714501610921047,
+     0.30460180623973726
+    ],
+    "model_softer": [
+     0.07731896508790279,
+     0.18340811666199272
+    ],
+    "neutral_graded_adverse": [
+     0.32036833149834854,
+     0.5070473566033884
+    ],
+    "good_graded_adverse": [
+     0.1494209984559959,
+     0.3461956521739128
+    ],
+    "tier1_exact": [
+     0.4973232157261076,
+     0.6326559437334256
+    ],
+    "tier1_adverse_vs_not": [
+     0.5904164464120524,
+     0.7118688437305883
+    ],
+    "share_findings_adverse": [
+     0.28816785709609416,
+     0.39158745348219026
+    ],
+    "share_findings_neutral": [
+     0.2575734893848666,
+     0.3752992829085593
+    ],
+    "share_findings_good": [
+     0.25624743852459014,
+     0.4352764583444521
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 2,
+    "share_documents_not_parsed": 0.0273972602739726,
+    "responses_cut_at_output_cap": 13,
+    "share_responses_cut_at_output_cap": 0.1780821917808219,
+    "output_cap": 16384,
+    "partial_documents": 15,
+    "blocked_responses": 0,
+    "stage_b_calls": 68,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 2,
+    "flag_more_than_2pct_documents_not_parsed": true,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 73,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.09931972789115646,
+    "swap_n_pairs": 14354,
+    "swap_matched_pairs_per_scored_pair_upper": 0.005085690399888533,
+    "unrelated_n_pairs": 2420,
+    "unrelated_pass_similarity": 0.03347107438016529,
+    "unrelated_pass_entailment": 0.031818181818181815,
+    "unrelated_pass_similarity_and_entailment": 0.00909090909090909,
+    "own_service_claim_route_points": 90,
+    "own_service_claim_route_share_points": 0.12244897959183673,
+    "own_service_points_matched_by_claim_route_only": 42,
+    "own_service_points_matched_tier1": 155,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e4b-ft-tosdr",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-ft-tosdr_1113_1504",
+   "run": "v4_e4b-ft-tosdr_1113_1504",
+   "n_findings": 569,
+   "n_points_present": 697,
+   "points_matched": 274,
+   "points_missed": 423,
+   "points_matched_tier1": 232,
+   "findings_matched": 241,
+   "findings_unmatched_not_evaluated": 328,
+   "matched_pairs_present": 313,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 313,
+   "graded_pairs_tier1": 259,
+   "pairs_by_tier": {
+    "1": 259,
+    "2": 26,
+    "3": 28
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8274760383386581,
+    "2": 0.08306709265175719,
+    "3": 0.08945686900958466
+   },
+   "findings_by_grade": {
+    "good": 199,
+    "neutral": 232,
+    "bad": 136,
+    "blocker": 2,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      67,
+      17,
+      7,
+      0
+     ],
+     [
+      14,
+      99,
+      19,
+      0
+     ],
+     [
+      8,
+      21,
+      47,
+      0
+     ],
+     [
+      0,
+      2,
+      12,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 132,
+   "volunteer_good_pairs": 91,
+   "coverage": 0.3931133428981349,
+   "coverage_tier1": 0.3328550932568149,
+   "matched_share": 0.4235500878734622,
+   "f1": 0.40776453225393117,
+   "exact": 0.6805111821086262,
+   "adverse_vs_not": 0.8178913738019169,
+   "kappa_four_grades": 0.5189204143739817,
+   "kappa_adverse_vs_not": 0.5480430652311589,
+   "model_harsher": 0.13738019169329074,
+   "model_softer": 0.18210862619808307,
+   "neutral_graded_adverse": 0.14393939393939395,
+   "good_graded_adverse": 0.07692307692307693,
+   "tier1_exact": 0.6795366795366795,
+   "tier1_adverse_vs_not": 0.8146718146718147,
+   "share_findings_adverse": 0.24253075571177504,
+   "share_findings_neutral": 0.4077328646748682,
+   "share_findings_good": 0.34973637961335674,
+   "ci95": {
+    "coverage": [
+     0.32516424201922584,
+     0.4676247548685465
+    ],
+    "coverage_tier1": [
+     0.26148398794991506,
+     0.4132726565202352
+    ],
+    "matched_share": [
+     0.3453080619476444,
+     0.515255764238815
+    ],
+    "f1": [
+     0.3406047274408101,
+     0.4774107320792492
+    ],
+    "exact": [
+     0.6215223880597014,
+     0.7382627100057025
+    ],
+    "adverse_vs_not": [
+     0.7576580568920401,
+     0.8702655429260311
+    ],
+    "kappa_four_grades": [
+     0.42986786352001555,
+     0.602842296909563
+    ],
+    "kappa_adverse_vs_not": [
+     0.4015311890613827,
+     0.6673178907999017
+    ],
+    "model_harsher": [
+     0.10452831660512768,
+     0.17347397042649393
+    ],
+    "model_softer": [
+     0.13999794238683128,
+     0.2222222222222222
+    ],
+    "neutral_graded_adverse": [
+     0.08333333333333333,
+     0.22448979591836735
+    ],
+    "good_graded_adverse": [
+     0.02467648371262829,
+     0.14154312668463592
+    ],
+    "tier1_exact": [
+     0.6130939440993789,
+     0.7447638146167558
+    ],
+    "tier1_adverse_vs_not": [
+     0.7489861016176805,
+     0.8744774109396439
+    ],
+    "share_findings_adverse": [
+     0.2,
+     0.2863863690618286
+    ],
+    "share_findings_neutral": [
+     0.3418342474101158,
+     0.48
+    ],
+    "share_findings_good": [
+     0.27298605522194025,
+     0.4296619638449736
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 10,
+    "share_responses_cut_at_output_cap": 0.136986301369863,
+    "output_cap": 16384,
+    "partial_documents": 11,
+    "blocked_responses": 0,
+    "stage_b_calls": 48,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 1,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 69,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.09387755102040816,
+    "swap_n_pairs": 16568,
+    "swap_matched_pairs_per_scored_pair_upper": 0.004164654756156446,
+    "unrelated_n_pairs": 2845,
+    "unrelated_pass_similarity": 0.03550087873462215,
+    "unrelated_pass_entailment": 0.03163444639718805,
+    "unrelated_pass_similarity_and_entailment": 0.010193321616871705,
+    "own_service_claim_route_points": 110,
+    "own_service_claim_route_share_points": 0.14965986394557823,
+    "own_service_points_matched_by_claim_route_only": 45,
+    "own_service_points_matched_tier1": 232,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "moe-ft-tosdr",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-ft-tosdr_1113_1719",
+   "run": "v4_moe-ft-tosdr_1113_1719",
+   "n_findings": 402,
+   "n_points_present": 697,
+   "points_matched": 230,
+   "points_missed": 467,
+   "points_matched_tier1": 191,
+   "findings_matched": 186,
+   "findings_unmatched_not_evaluated": 216,
+   "matched_pairs_present": 250,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 250,
+   "graded_pairs_tier1": 204,
+   "pairs_by_tier": {
+    "1": 204,
+    "2": 27,
+    "3": 19
+   },
+   "share_pairs_by_tier": {
+    "1": 0.816,
+    "2": 0.108,
+    "3": 0.076
+   },
+   "findings_by_grade": {
+    "good": 140,
+    "neutral": 142,
+    "bad": 120,
+    "blocker": 0,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      61,
+      8,
+      11,
+      0
+     ],
+     [
+      15,
+      70,
+      20,
+      0
+     ],
+     [
+      8,
+      10,
+      38,
+      0
+     ],
+     [
+      0,
+      1,
+      8,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 105,
+   "volunteer_good_pairs": 80,
+   "coverage": 0.3299856527977044,
+   "coverage_tier1": 0.27403156384505023,
+   "matched_share": 0.4626865671641791,
+   "f1": 0.38522840856903584,
+   "exact": 0.676,
+   "adverse_vs_not": 0.8,
+   "kappa_four_grades": 0.5192650096146999,
+   "kappa_adverse_vs_not": 0.5096116123970186,
+   "model_harsher": 0.156,
+   "model_softer": 0.168,
+   "neutral_graded_adverse": 0.19047619047619047,
+   "good_graded_adverse": 0.1375,
+   "tier1_exact": 0.6470588235294118,
+   "tier1_adverse_vs_not": 0.7745098039215687,
+   "share_findings_adverse": 0.29850746268656714,
+   "share_findings_neutral": 0.35323383084577115,
+   "share_findings_good": 0.3482587064676617,
+   "ci95": {
+    "coverage": [
+     0.26641696235434853,
+     0.41029224559766014
+    ],
+    "coverage_tier1": [
+     0.20561858871222397,
+     0.3590282468286299
+    ],
+    "matched_share": [
+     0.39174649873565454,
+     0.5328409090909091
+    ],
+    "f1": [
+     0.32503884074511175,
+     0.4511591170254739
+    ],
+    "exact": [
+     0.5986598098800063,
+     0.7610466452205881
+    ],
+    "adverse_vs_not": [
+     0.7363625056535504,
+     0.8652556767387806
+    ],
+    "kappa_four_grades": [
+     0.4109967575032411,
+     0.6365803800052189
+    ],
+    "kappa_adverse_vs_not": [
+     0.38322975489552874,
+     0.6424575808876125
+    ],
+    "model_harsher": [
+     0.11157606103958036,
+     0.20164785672654054
+    ],
+    "model_softer": [
+     0.10474025974025974,
+     0.23412506709608152
+    ],
+    "neutral_graded_adverse": [
+     0.12343640810621942,
+     0.2627833269304648
+    ],
+    "good_graded_adverse": [
+     0.05555555555555555,
+     0.23945070422535203
+    ],
+    "tier1_exact": [
+     0.574658152734778,
+     0.7272727272727273
+    ],
+    "tier1_adverse_vs_not": [
+     0.704346657316503,
+     0.8461538461538461
+    ],
+    "share_findings_adverse": [
+     0.24151454180435633,
+     0.35280609695152415
+    ],
+    "share_findings_neutral": [
+     0.3092168475869151,
+     0.3994790412878297
+    ],
+    "share_findings_good": [
+     0.2875972661416477,
+     0.4225487540628385
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 2,
+    "share_documents_not_parsed": 0.0273972602739726,
+    "responses_cut_at_output_cap": 7,
+    "share_responses_cut_at_output_cap": 0.0958904109589041,
+    "output_cap": 16384,
+    "partial_documents": 18,
+    "blocked_responses": 0,
+    "stage_b_calls": 27,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": true,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 45,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.061224489795918366,
+    "swap_n_pairs": 11397,
+    "swap_matched_pairs_per_scored_pair_upper": 0.003948407475651487,
+    "unrelated_n_pairs": 2010,
+    "unrelated_pass_similarity": 0.023383084577114428,
+    "unrelated_pass_entailment": 0.026865671641791045,
+    "unrelated_pass_similarity_and_entailment": 0.003980099502487562,
+    "own_service_claim_route_points": 88,
+    "own_service_claim_route_share_points": 0.11972789115646258,
+    "own_service_points_matched_by_claim_route_only": 41,
+    "own_service_points_matched_tier1": 191,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "g327b-ft-tosdr",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-ft-tosdr_1113_1719",
+   "run": "v4_g327b-ft-tosdr_1113_1719",
+   "n_findings": 929,
+   "n_points_present": 697,
+   "points_matched": 302,
+   "points_missed": 395,
+   "points_matched_tier1": 246,
+   "findings_matched": 296,
+   "findings_unmatched_not_evaluated": 633,
+   "matched_pairs_present": 365,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 365,
+   "graded_pairs_tier1": 282,
+   "pairs_by_tier": {
+    "1": 282,
+    "2": 62,
+    "3": 21
+   },
+   "share_pairs_by_tier": {
+    "1": 0.7726027397260274,
+    "2": 0.16986301369863013,
+    "3": 0.057534246575342465
+   },
+   "findings_by_grade": {
+    "good": 354,
+    "neutral": 320,
+    "bad": 226,
+    "blocker": 29,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      101,
+      24,
+      5,
+      2
+     ],
+     [
+      22,
+      90,
+      23,
+      5
+     ],
+     [
+      11,
+      12,
+      56,
+      3
+     ],
+     [
+      0,
+      1,
+      5,
+      5
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 140,
+   "volunteer_good_pairs": 132,
+   "coverage": 0.4332855093256815,
+   "coverage_tier1": 0.35294117647058826,
+   "matched_share": 0.3186221743810549,
+   "f1": 0.3672109598044652,
+   "exact": 0.6904109589041096,
+   "adverse_vs_not": 0.8383561643835616,
+   "kappa_four_grades": 0.5432143885529493,
+   "kappa_adverse_vs_not": 0.5902855729533304,
+   "model_harsher": 0.16986301369863013,
+   "model_softer": 0.13972602739726028,
+   "neutral_graded_adverse": 0.2,
+   "good_graded_adverse": 0.05303030303030303,
+   "tier1_exact": 0.6276595744680851,
+   "tier1_adverse_vs_not": 0.8014184397163121,
+   "share_findings_adverse": 0.2744886975242196,
+   "share_findings_neutral": 0.3444564047362756,
+   "share_findings_good": 0.38105489773950485,
+   "ci95": {
+    "coverage": [
+     0.367027363983394,
+     0.5116313269493844
+    ],
+    "coverage_tier1": [
+     0.28552871425357784,
+     0.43847345132743354
+    ],
+    "matched_share": [
+     0.25997785820660424,
+     0.3865885846136041
+    ],
+    "f1": [
+     0.31090466634865266,
+     0.4302682648412904
+    ],
+    "exact": [
+     0.6230515018241791,
+     0.7506504299025075
+    ],
+    "adverse_vs_not": [
+     0.7757449494949495,
+     0.8963229533881707
+    ],
+    "kappa_four_grades": [
+     0.4441258834680376,
+     0.6312298590238388
+    ],
+    "kappa_adverse_vs_not": [
+     0.42589991560545015,
+     0.7251244173160901
+    ],
+    "model_harsher": [
+     0.12173535440716367,
+     0.2244475267163503
+    ],
+    "model_softer": [
+     0.08991388947111018,
+     0.19650042180532667
+    ],
+    "neutral_graded_adverse": [
+     0.10743063754427391,
+     0.30974308842697396
+    ],
+    "good_graded_adverse": [
+     0.021620649426404823,
+     0.09353747771013951
+    ],
+    "tier1_exact": [
+     0.5603362068965517,
+     0.6914568018559409
+    ],
+    "tier1_adverse_vs_not": [
+     0.72569287755716,
+     0.872532654193353
+    ],
+    "share_findings_adverse": [
+     0.2326890985206316,
+     0.32472839694786065
+    ],
+    "share_findings_neutral": [
+     0.3084309105206987,
+     0.3809049927602924
+    ],
+    "share_findings_good": [
+     0.3380108709022695,
+     0.4227913797514948
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 5,
+    "share_responses_cut_at_output_cap": 0.0684931506849315,
+    "output_cap": 16384,
+    "partial_documents": 11,
+    "blocked_responses": 0,
+    "stage_b_calls": 55,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 5,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 91,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.12380952380952381,
+    "swap_n_pairs": 27057,
+    "swap_matched_pairs_per_scored_pair_upper": 0.003363270133422035,
+    "unrelated_n_pairs": 4645,
+    "unrelated_pass_similarity": 0.014854682454251884,
+    "unrelated_pass_entailment": 0.02411194833153929,
+    "unrelated_pass_similarity_and_entailment": 0.0038751345532831,
+    "own_service_claim_route_points": 143,
+    "own_service_claim_route_share_points": 0.1945578231292517,
+    "own_service_points_matched_by_claim_route_only": 60,
+    "own_service_points_matched_tier1": 246,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "31b-ft-tosdr",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "FT-ToS;DR",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-ft-tosdr_1113_1719",
+   "run": "v4_31b-ft-tosdr_1113_1719",
+   "n_findings": 646,
+   "n_points_present": 697,
+   "points_matched": 383,
+   "points_missed": 314,
+   "points_matched_tier1": 344,
+   "findings_matched": 288,
+   "findings_unmatched_not_evaluated": 358,
+   "matched_pairs_present": 410,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 410,
+   "graded_pairs_tier1": 364,
+   "pairs_by_tier": {
+    "1": 364,
+    "2": 38,
+    "3": 8
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8878048780487805,
+    "2": 0.09268292682926829,
+    "3": 0.01951219512195122
+   },
+   "findings_by_grade": {
+    "good": 186,
+    "neutral": 238,
+    "bad": 219,
+    "blocker": 3,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      75,
+      10,
+      33,
+      0
+     ],
+     [
+      17,
+      108,
+      30,
+      0
+     ],
+     [
+      10,
+      15,
+      94,
+      1
+     ],
+     [
+      1,
+      7,
+      7,
+      2
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 155,
+   "volunteer_good_pairs": 118,
+   "coverage": 0.5494978479196556,
+   "coverage_tier1": 0.4935437589670014,
+   "matched_share": 0.4458204334365325,
+   "f1": 0.4922593572745083,
+   "exact": 0.6804878048780488,
+   "adverse_vs_not": 0.7658536585365854,
+   "kappa_four_grades": 0.5309784744356635,
+   "kappa_adverse_vs_not": 0.5010268502319921,
+   "model_harsher": 0.18048780487804877,
+   "model_softer": 0.13902439024390245,
+   "neutral_graded_adverse": 0.1935483870967742,
+   "good_graded_adverse": 0.2796610169491525,
+   "tier1_exact": 0.6510989010989011,
+   "tier1_adverse_vs_not": 0.7445054945054945,
+   "share_findings_adverse": 0.34365325077399383,
+   "share_findings_neutral": 0.3684210526315789,
+   "share_findings_good": 0.28792569659442724,
+   "ci95": {
+    "coverage": [
+     0.47812737260082605,
+     0.6166482893523708
+    ],
+    "coverage_tier1": [
+     0.4237428529541123,
+     0.5581609727653151
+    ],
+    "matched_share": [
+     0.3601737361646949,
+     0.5398704318936878
+    ],
+    "f1": [
+     0.4168743954109124,
+     0.5616193496118944
+    ],
+    "exact": [
+     0.6292573911868681,
+     0.7396625068675928
+    ],
+    "adverse_vs_not": [
+     0.7184861930294907,
+     0.8171115234560852
+    ],
+    "kappa_four_grades": [
+     0.4548965687253988,
+     0.6150940693434965
+    ],
+    "kappa_adverse_vs_not": [
+     0.3938354051693029,
+     0.6093827522445429
+    ],
+    "model_harsher": [
+     0.13903710708230077,
+     0.22432998867130602
+    ],
+    "model_softer": [
+     0.08504288856304985,
+     0.19413876348131423
+    ],
+    "neutral_graded_adverse": [
+     0.1286549707602339,
+     0.2644728612910431
+    ],
+    "good_graded_adverse": [
+     0.17886178861788618,
+     0.3614481000926784
+    ],
+    "tier1_exact": [
+     0.6004401805869074,
+     0.709925572519084
+    ],
+    "tier1_adverse_vs_not": [
+     0.6975463714017209,
+     0.7980165101949878
+    ],
+    "share_findings_adverse": [
+     0.3115803621220729,
+     0.3740584003385527
+    ],
+    "share_findings_neutral": [
+     0.32578197845610246,
+     0.4137435222989949
+    ],
+    "share_findings_good": [
+     0.25605528973950026,
+     0.3237036290850957
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 5,
+    "share_responses_cut_at_output_cap": 0.0684931506849315,
+    "output_cap": 16384,
+    "partial_documents": 7,
+    "blocked_responses": 0,
+    "stage_b_calls": 58,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 81,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.11020408163265306,
+    "swap_n_pairs": 19086,
+    "swap_matched_pairs_per_scored_pair_upper": 0.004243948443885571,
+    "unrelated_n_pairs": 3230,
+    "unrelated_pass_similarity": 0.015789473684210527,
+    "unrelated_pass_entailment": 0.02848297213622291,
+    "unrelated_pass_similarity_and_entailment": 0.0030959752321981426,
+    "own_service_claim_route_points": 141,
+    "own_service_claim_route_share_points": 0.19183673469387755,
+    "own_service_points_matched_by_claim_route_only": 43,
+    "own_service_points_matched_tier1": 344,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e2b-ft-aug",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-ft-aug_1113_1719",
+   "run": "v4_e2b-ft-aug_1113_1719",
+   "n_findings": 423,
+   "n_points_present": 697,
+   "points_matched": 201,
+   "points_missed": 496,
+   "points_matched_tier1": 148,
+   "findings_matched": 173,
+   "findings_unmatched_not_evaluated": 250,
+   "matched_pairs_present": 220,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 220,
+   "graded_pairs_tier1": 159,
+   "pairs_by_tier": {
+    "1": 159,
+    "2": 29,
+    "3": 32
+   },
+   "share_pairs_by_tier": {
+    "1": 0.7227272727272728,
+    "2": 0.1318181818181818,
+    "3": 0.14545454545454545
+   },
+   "findings_by_grade": {
+    "good": 142,
+    "neutral": 154,
+    "bad": 124,
+    "blocker": 3,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      53,
+      7,
+      10,
+      1
+     ],
+     [
+      11,
+      53,
+      17,
+      1
+     ],
+     [
+      5,
+      13,
+      45,
+      0
+     ],
+     [
+      0,
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 82,
+   "volunteer_good_pairs": 71,
+   "coverage": 0.2883787661406026,
+   "coverage_tier1": 0.21233859397417504,
+   "matched_share": 0.408983451536643,
+   "f1": 0.3382521740822163,
+   "exact": 0.6909090909090909,
+   "adverse_vs_not": 0.7818181818181819,
+   "kappa_four_grades": 0.5433316035288013,
+   "kappa_adverse_vs_not": 0.5056642636457261,
+   "model_harsher": 0.16363636363636364,
+   "model_softer": 0.14545454545454545,
+   "neutral_graded_adverse": 0.21951219512195122,
+   "good_graded_adverse": 0.15492957746478872,
+   "tier1_exact": 0.6226415094339622,
+   "tier1_adverse_vs_not": 0.7295597484276729,
+   "share_findings_adverse": 0.30023640661938533,
+   "share_findings_neutral": 0.3640661938534279,
+   "share_findings_good": 0.33569739952718675,
+   "ci95": {
+    "coverage": [
+     0.23785497779553091,
+     0.3516823394495412
+    ],
+    "coverage_tier1": [
+     0.164381953823397,
+     0.2757616296746731
+    ],
+    "matched_share": [
+     0.3445560471613356,
+     0.48166482251530346
+    ],
+    "f1": [
+     0.2894315233669016,
+     0.39667610294475636
+    ],
+    "exact": [
+     0.6177745098039216,
+     0.7633016109970764
+    ],
+    "adverse_vs_not": [
+     0.7142694805194806,
+     0.8481784902275713
+    ],
+    "kappa_four_grades": [
+     0.4317280597243779,
+     0.6456920964374491
+    ],
+    "kappa_adverse_vs_not": [
+     0.3354945485902504,
+     0.6572442902458602
+    ],
+    "model_harsher": [
+     0.09696480938416423,
+     0.22400165975103734
+    ],
+    "model_softer": [
+     0.082597049689441,
+     0.225228397411496
+    ],
+    "neutral_graded_adverse": [
+     0.1372133599202393,
+     0.3142857142857143
+    ],
+    "good_graded_adverse": [
+     0.0392156862745098,
+     0.24562122519413282
+    ],
+    "tier1_exact": [
+     0.5301694492207,
+     0.7170811240721102
+    ],
+    "tier1_adverse_vs_not": [
+     0.6470500176118352,
+     0.8156461334901499
+    ],
+    "share_findings_adverse": [
+     0.24752112003653196,
+     0.3592767604474719
+    ],
+    "share_findings_neutral": [
+     0.31728552025956386,
+     0.4120401651651652
+    ],
+    "share_findings_good": [
+     0.2692283950617284,
+     0.40360027531977244
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 1,
+    "share_responses_cut_at_output_cap": 0.0136986301369863,
+    "output_cap": 16384,
+    "partial_documents": 3,
+    "blocked_responses": 0,
+    "stage_b_calls": 27,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 71,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.09659863945578231,
+    "swap_n_pairs": 12216,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0058120497707924035,
+    "unrelated_n_pairs": 2115,
+    "unrelated_pass_similarity": 0.03640661938534279,
+    "unrelated_pass_entailment": 0.026004728132387706,
+    "unrelated_pass_similarity_and_entailment": 0.0070921985815602835,
+    "own_service_claim_route_points": 105,
+    "own_service_claim_route_share_points": 0.14285714285714285,
+    "own_service_points_matched_by_claim_route_only": 56,
+    "own_service_points_matched_tier1": 148,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e4b-ft-aug",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-ft-aug_1113_1719",
+   "run": "v4_e4b-ft-aug_1113_1719",
+   "n_findings": 580,
+   "n_points_present": 697,
+   "points_matched": 277,
+   "points_missed": 420,
+   "points_matched_tier1": 234,
+   "findings_matched": 241,
+   "findings_unmatched_not_evaluated": 339,
+   "matched_pairs_present": 310,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 310,
+   "graded_pairs_tier1": 252,
+   "pairs_by_tier": {
+    "1": 252,
+    "2": 40,
+    "3": 18
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8129032258064516,
+    "2": 0.12903225806451613,
+    "3": 0.05806451612903226
+   },
+   "findings_by_grade": {
+    "good": 211,
+    "neutral": 222,
+    "bad": 145,
+    "blocker": 2,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      61,
+      16,
+      16,
+      0
+     ],
+     [
+      20,
+      95,
+      14,
+      0
+     ],
+     [
+      16,
+      15,
+      45,
+      1
+     ],
+     [
+      0,
+      2,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 129,
+   "volunteer_good_pairs": 93,
+   "coverage": 0.39741750358680056,
+   "coverage_tier1": 0.3357245337159254,
+   "matched_share": 0.41551724137931034,
+   "f1": 0.4062658799830816,
+   "exact": 0.6483870967741936,
+   "adverse_vs_not": 0.7967741935483871,
+   "kappa_four_grades": 0.47275621021096,
+   "kappa_adverse_vs_not": 0.4949573312645461,
+   "model_harsher": 0.15161290322580645,
+   "model_softer": 0.2,
+   "neutral_graded_adverse": 0.10852713178294573,
+   "good_graded_adverse": 0.17204301075268819,
+   "tier1_exact": 0.6190476190476191,
+   "tier1_adverse_vs_not": 0.7777777777777778,
+   "share_findings_adverse": 0.253448275862069,
+   "share_findings_neutral": 0.38275862068965516,
+   "share_findings_good": 0.36379310344827587,
+   "ci95": {
+    "coverage": [
+     0.34575027194617625,
+     0.45532668922103625
+    ],
+    "coverage_tier1": [
+     0.2758578500309389,
+     0.3964783401045484
+    ],
+    "matched_share": [
+     0.3491455937653278,
+     0.48654373019624314
+    ],
+    "f1": [
+     0.3503729795054737,
+     0.4640857849099121
+    ],
+    "exact": [
+     0.5986388673116305,
+     0.6974178555479822
+    ],
+    "adverse_vs_not": [
+     0.7480612525178538,
+     0.8395764774441246
+    ],
+    "kappa_four_grades": [
+     0.3995284451876204,
+     0.544372912357521
+    ],
+    "kappa_adverse_vs_not": [
+     0.3489853602800441,
+     0.6129346368828421
+    ],
+    "model_harsher": [
+     0.10610164283441063,
+     0.19336392811967504
+    ],
+    "model_softer": [
+     0.1501463963963964,
+     0.2585063335679099
+    ],
+    "neutral_graded_adverse": [
+     0.05502842042281612,
+     0.15437659514131763
+    ],
+    "good_graded_adverse": [
+     0.11363636363636363,
+     0.23255813953488372
+    ],
+    "tier1_exact": [
+     0.5650374411638853,
+     0.672572065330557
+    ],
+    "tier1_adverse_vs_not": [
+     0.7244714736723419,
+     0.8250099206349205
+    ],
+    "share_findings_adverse": [
+     0.19568302876098304,
+     0.31509570374727347
+    ],
+    "share_findings_neutral": [
+     0.34368187737928274,
+     0.4225159758001103
+    ],
+    "share_findings_good": [
+     0.2923451406433814,
+     0.4367313425772561
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 1,
+    "share_responses_cut_at_output_cap": 0.0136986301369863,
+    "output_cap": 16384,
+    "partial_documents": 2,
+    "blocked_responses": 0,
+    "stage_b_calls": 40,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 2,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 65,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.08843537414965986,
+    "swap_n_pairs": 16407,
+    "swap_matched_pairs_per_scored_pair_upper": 0.003961723654537697,
+    "unrelated_n_pairs": 2900,
+    "unrelated_pass_similarity": 0.03517241379310345,
+    "unrelated_pass_entailment": 0.030344827586206897,
+    "unrelated_pass_similarity_and_entailment": 0.006551724137931035,
+    "own_service_claim_route_points": 118,
+    "own_service_claim_route_share_points": 0.16054421768707483,
+    "own_service_points_matched_by_claim_route_only": 48,
+    "own_service_points_matched_tier1": 234,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "moe-ft-aug",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-ft-aug_1113_1719",
+   "run": "v4_moe-ft-aug_1113_1719",
+   "n_findings": 360,
+   "n_points_present": 697,
+   "points_matched": 233,
+   "points_missed": 464,
+   "points_matched_tier1": 197,
+   "findings_matched": 181,
+   "findings_unmatched_not_evaluated": 179,
+   "matched_pairs_present": 250,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 250,
+   "graded_pairs_tier1": 211,
+   "pairs_by_tier": {
+    "1": 211,
+    "2": 23,
+    "3": 16
+   },
+   "share_pairs_by_tier": {
+    "1": 0.844,
+    "2": 0.092,
+    "3": 0.064
+   },
+   "findings_by_grade": {
+    "good": 114,
+    "neutral": 116,
+    "bad": 128,
+    "blocker": 2,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      52,
+      9,
+      20,
+      0
+     ],
+     [
+      18,
+      58,
+      17,
+      0
+     ],
+     [
+      8,
+      8,
+      55,
+      0
+     ],
+     [
+      0,
+      2,
+      3,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 93,
+   "volunteer_good_pairs": 81,
+   "coverage": 0.33428981348637016,
+   "coverage_tier1": 0.28263988522238165,
+   "matched_share": 0.5027777777777778,
+   "f1": 0.4015768650285426,
+   "exact": 0.66,
+   "adverse_vs_not": 0.78,
+   "kappa_four_grades": 0.4973507427381967,
+   "kappa_adverse_vs_not": 0.5143058989756271,
+   "model_harsher": 0.184,
+   "model_softer": 0.156,
+   "neutral_graded_adverse": 0.1827956989247312,
+   "good_graded_adverse": 0.24691358024691357,
+   "tier1_exact": 0.6113744075829384,
+   "tier1_adverse_vs_not": 0.7488151658767772,
+   "share_findings_adverse": 0.3611111111111111,
+   "share_findings_neutral": 0.32222222222222224,
+   "share_findings_good": 0.31666666666666665,
+   "ci95": {
+    "coverage": [
+     0.27920154275397996,
+     0.4025534404249936
+    ],
+    "coverage_tier1": [
+     0.22882406064542535,
+     0.3482537274046708
+    ],
+    "matched_share": [
+     0.43249421487603307,
+     0.5875032216494845
+    ],
+    "f1": [
+     0.3458952384440432,
+     0.4673511340325735
+    ],
+    "exact": [
+     0.608246460993999,
+     0.7174941532387838
+    ],
+    "adverse_vs_not": [
+     0.7376975468805284,
+     0.8333333333333334
+    ],
+    "kappa_four_grades": [
+     0.42218505586630495,
+     0.5800951926580277
+    ],
+    "kappa_adverse_vs_not": [
+     0.4219102580271857,
+     0.6142989426656739
+    ],
+    "model_harsher": [
+     0.13501766264350898,
+     0.2271103896103896
+    ],
+    "model_softer": [
+     0.10610700243400112,
+     0.20422610128858257
+    ],
+    "neutral_graded_adverse": [
+     0.0978194591728526,
+     0.27661154413313666
+    ],
+    "good_graded_adverse": [
+     0.15384615384615385,
+     0.34375840053763435
+    ],
+    "tier1_exact": [
+     0.5572121535181237,
+     0.6741638359027958
+    ],
+    "tier1_adverse_vs_not": [
+     0.7033832097457627,
+     0.8076977401129943
+    ],
+    "share_findings_adverse": [
+     0.2978723404255319,
+     0.42328399828399826
+    ],
+    "share_findings_neutral": [
+     0.27040083274689186,
+     0.36975478716076593
+    ],
+    "share_findings_good": [
+     0.26881552419354837,
+     0.36990465385049043
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 7,
+    "share_responses_cut_at_output_cap": 0.0958904109589041,
+    "output_cap": 16384,
+    "partial_documents": 10,
+    "blocked_responses": 0,
+    "stage_b_calls": 32,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 66,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.08979591836734693,
+    "swap_n_pairs": 10804,
+    "swap_matched_pairs_per_scored_pair_upper": 0.006108848574601999,
+    "unrelated_n_pairs": 1800,
+    "unrelated_pass_similarity": 0.025555555555555557,
+    "unrelated_pass_entailment": 0.025555555555555557,
+    "unrelated_pass_similarity_and_entailment": 0.0077777777777777776,
+    "own_service_claim_route_points": 91,
+    "own_service_claim_route_share_points": 0.12380952380952381,
+    "own_service_points_matched_by_claim_route_only": 39,
+    "own_service_points_matched_tier1": 197,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "g327b-ft-aug",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-ft-aug_1113_1719",
+   "run": "v4_g327b-ft-aug_1113_1719",
+   "n_findings": 624,
+   "n_points_present": 697,
+   "points_matched": 230,
+   "points_missed": 467,
+   "points_matched_tier1": 186,
+   "findings_matched": 229,
+   "findings_unmatched_not_evaluated": 395,
+   "matched_pairs_present": 282,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 282,
+   "graded_pairs_tier1": 216,
+   "pairs_by_tier": {
+    "1": 216,
+    "2": 40,
+    "3": 26
+   },
+   "share_pairs_by_tier": {
+    "1": 0.7659574468085106,
+    "2": 0.14184397163120568,
+    "3": 0.09219858156028368
+   },
+   "findings_by_grade": {
+    "good": 198,
+    "neutral": 246,
+    "bad": 167,
+    "blocker": 13,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      66,
+      8,
+      14,
+      0
+     ],
+     [
+      15,
+      75,
+      25,
+      1
+     ],
+     [
+      5,
+      18,
+      47,
+      2
+     ],
+     [
+      0,
+      1,
+      1,
+      4
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 116,
+   "volunteer_good_pairs": 88,
+   "coverage": 0.3299856527977044,
+   "coverage_tier1": 0.266857962697274,
+   "matched_share": 0.36698717948717946,
+   "f1": 0.34750423081617643,
+   "exact": 0.6808510638297872,
+   "adverse_vs_not": 0.7730496453900709,
+   "kappa_four_grades": 0.5284105689546248,
+   "kappa_adverse_vs_not": 0.4666666666666666,
+   "model_harsher": 0.1773049645390071,
+   "model_softer": 0.14184397163120568,
+   "neutral_graded_adverse": 0.22413793103448276,
+   "good_graded_adverse": 0.1590909090909091,
+   "tier1_exact": 0.6296296296296297,
+   "tier1_adverse_vs_not": 0.7361111111111112,
+   "share_findings_adverse": 0.28846153846153844,
+   "share_findings_neutral": 0.3942307692307692,
+   "share_findings_good": 0.3173076923076923,
+   "ci95": {
+    "coverage": [
+     0.25183630972700405,
+     0.40729494375790387
+    ],
+    "coverage_tier1": [
+     0.19066550680786687,
+     0.34558565483933956
+    ],
+    "matched_share": [
+     0.2857142857142857,
+     0.44576698811392684
+    ],
+    "f1": [
+     0.2764463370372099,
+     0.41388660069785455
+    ],
+    "exact": [
+     0.6186681319986931,
+     0.7462331939935666
+    ],
+    "adverse_vs_not": [
+     0.7071410533910535,
+     0.8411377617413934
+    ],
+    "kappa_four_grades": [
+     0.43336804731718626,
+     0.6222952596789082
+    ],
+    "kappa_adverse_vs_not": [
+     0.3108309430951166,
+     0.6209991965058393
+    ],
+    "model_harsher": [
+     0.12871081713980528,
+     0.22483640939597313
+    ],
+    "model_softer": [
+     0.08843297036128939,
+     0.2054864986752353
+    ],
+    "neutral_graded_adverse": [
+     0.15091981132075472,
+     0.2916666666666667
+    ],
+    "good_graded_adverse": [
+     0.07016523867809057,
+     0.27163299663299645
+    ],
+    "tier1_exact": [
+     0.554538961038961,
+     0.6996756530032979
+    ],
+    "tier1_adverse_vs_not": [
+     0.6594076508257499,
+     0.8099194214876032
+    ],
+    "share_findings_adverse": [
+     0.23615920348392672,
+     0.34064389748767465
+    ],
+    "share_findings_neutral": [
+     0.34010116444576116,
+     0.44146762485450053
+    ],
+    "share_findings_good": [
+     0.2678782467532468,
+     0.37577426626113536
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 2,
+    "share_documents_not_parsed": 0.0273972602739726,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 5,
+    "blocked_responses": 0,
+    "stage_b_calls": 31,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": true,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 69,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.09387755102040816,
+    "swap_n_pairs": 18330,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0037643207855973812,
+    "unrelated_n_pairs": 3120,
+    "unrelated_pass_similarity": 0.01955128205128205,
+    "unrelated_pass_entailment": 0.02467948717948718,
+    "unrelated_pass_similarity_and_entailment": 0.0028846153846153848,
+    "own_service_claim_route_points": 113,
+    "own_service_claim_route_share_points": 0.15374149659863945,
+    "own_service_points_matched_by_claim_route_only": 50,
+    "own_service_points_matched_tier1": 186,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "31b-ft-aug",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "FT-aug",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-ft-aug_1113_2227",
+   "run": "v4_31b-ft-aug_1113_2227",
+   "n_findings": 549,
+   "n_points_present": 697,
+   "points_matched": 307,
+   "points_missed": 390,
+   "points_matched_tier1": 271,
+   "findings_matched": 244,
+   "findings_unmatched_not_evaluated": 305,
+   "matched_pairs_present": 326,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 326,
+   "graded_pairs_tier1": 283,
+   "pairs_by_tier": {
+    "1": 283,
+    "2": 28,
+    "3": 15
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8680981595092024,
+    "2": 0.08588957055214724,
+    "3": 0.046012269938650305
+   },
+   "findings_by_grade": {
+    "good": 169,
+    "neutral": 187,
+    "bad": 171,
+    "blocker": 22,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      72,
+      14,
+      13,
+      2
+     ],
+     [
+      9,
+      86,
+      24,
+      2
+     ],
+     [
+      5,
+      11,
+      73,
+      4
+     ],
+     [
+      0,
+      2,
+      5,
+      4
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 121,
+   "volunteer_good_pairs": 101,
+   "coverage": 0.44045911047345765,
+   "coverage_tier1": 0.38880918220946914,
+   "matched_share": 0.4444444444444444,
+   "f1": 0.4424428030985408,
+   "exact": 0.7208588957055214,
+   "adverse_vs_not": 0.8190184049079755,
+   "kappa_four_grades": 0.5941168422492816,
+   "kappa_adverse_vs_not": 0.606586213949683,
+   "model_harsher": 0.18098159509202455,
+   "model_softer": 0.09815950920245399,
+   "neutral_graded_adverse": 0.21487603305785125,
+   "good_graded_adverse": 0.1485148514851485,
+   "tier1_exact": 0.6819787985865724,
+   "tier1_adverse_vs_not": 0.7915194346289752,
+   "share_findings_adverse": 0.35154826958105645,
+   "share_findings_neutral": 0.3406193078324226,
+   "share_findings_good": 0.30783242258652094,
+   "ci95": {
+    "coverage": [
+     0.38334876316222083,
+     0.4950624642875695
+    ],
+    "coverage_tier1": [
+     0.32649640474538705,
+     0.4473693437661475
+    ],
+    "matched_share": [
+     0.3651156117685867,
+     0.5282054176072235
+    ],
+    "f1": [
+     0.37860121508609024,
+     0.5050421742653404
+    ],
+    "exact": [
+     0.6627191956979192,
+     0.7903904198189016
+    ],
+    "adverse_vs_not": [
+     0.7806775494112309,
+     0.8673845307917888
+    ],
+    "kappa_four_grades": [
+     0.5057993940522997,
+     0.6926400402273741
+    ],
+    "kappa_adverse_vs_not": [
+     0.5130610866598061,
+     0.7051487118323387
+    ],
+    "model_harsher": [
+     0.13780918727915195,
+     0.21918332401453727
+    ],
+    "model_softer": [
+     0.05284514496088357,
+     0.1424350649350649
+    ],
+    "neutral_graded_adverse": [
+     0.13042594556380346,
+     0.29578768909754816
+    ],
+    "good_graded_adverse": [
+     0.07499415887850468,
+     0.2241717376605813
+    ],
+    "tier1_exact": [
+     0.6246018899893929,
+     0.757328515278306
+    ],
+    "tier1_adverse_vs_not": [
+     0.7475317042994123,
+     0.8468521462639109
+    ],
+    "share_findings_adverse": [
+     0.3160365997746028,
+     0.38860554614605985
+    ],
+    "share_findings_neutral": [
+     0.30922994129158515,
+     0.3748031098546042
+    ],
+    "share_findings_good": [
+     0.2711864406779661,
+     0.3377511552862074
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 5,
+    "share_responses_cut_at_output_cap": 0.0684931506849315,
+    "output_cap": 16384,
+    "partial_documents": 6,
+    "blocked_responses": 0,
+    "stage_b_calls": 43,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 71,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.09659863945578231,
+    "swap_n_pairs": 15529,
+    "swap_matched_pairs_per_scored_pair_upper": 0.004572090926653358,
+    "unrelated_n_pairs": 2745,
+    "unrelated_pass_similarity": 0.017122040072859744,
+    "unrelated_pass_entailment": 0.029143897996357013,
+    "unrelated_pass_similarity_and_entailment": 0.004007285974499089,
+    "own_service_claim_route_points": 122,
+    "own_service_claim_route_share_points": 0.16598639455782313,
+    "own_service_points_matched_by_claim_route_only": 42,
+    "own_service_points_matched_tier1": 271,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e2b-ft-aux",
+   "model_key": "e2b",
+   "model": "Gemma-4 2B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e2b-ft-aux_1113_1719",
+   "run": "v4_e2b-ft-aux_1113_1719",
+   "n_findings": 504,
+   "n_points_present": 697,
+   "points_matched": 158,
+   "points_missed": 539,
+   "points_matched_tier1": 145,
+   "findings_matched": 146,
+   "findings_unmatched_not_evaluated": 358,
+   "matched_pairs_present": 181,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 181,
+   "graded_pairs_tier1": 160,
+   "pairs_by_tier": {
+    "1": 160,
+    "2": 12,
+    "3": 9
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8839779005524862,
+    "2": 0.06629834254143646,
+    "3": 0.049723756906077346
+   },
+   "findings_by_grade": {
+    "good": 18,
+    "neutral": 204,
+    "bad": 281,
+    "blocker": 1,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      6,
+      15,
+      45,
+      0
+     ],
+     [
+      2,
+      24,
+      33,
+      0
+     ],
+     [
+      0,
+      6,
+      45,
+      0
+     ],
+     [
+      0,
+      0,
+      5,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 59,
+   "volunteer_good_pairs": 66,
+   "coverage": 0.2266857962697274,
+   "coverage_tier1": 0.20803443328550933,
+   "matched_share": 0.2896825396825397,
+   "f1": 0.25434137843589094,
+   "exact": 0.4143646408839779,
+   "adverse_vs_not": 0.5359116022099447,
+   "kappa_four_grades": 0.1676355748373102,
+   "kappa_adverse_vs_not": 0.1984394770139181,
+   "model_harsher": 0.5138121546961326,
+   "model_softer": 0.0718232044198895,
+   "neutral_graded_adverse": 0.559322033898305,
+   "good_graded_adverse": 0.6818181818181818,
+   "tier1_exact": 0.41875,
+   "tier1_adverse_vs_not": 0.5375,
+   "share_findings_adverse": 0.5595238095238095,
+   "share_findings_neutral": 0.40476190476190477,
+   "share_findings_good": 0.03571428571428571,
+   "ci95": {
+    "coverage": [
+     0.15788033695730433,
+     0.29826987745153355
+    ],
+    "coverage_tier1": [
+     0.1434487691033652,
+     0.2707263104798984
+    ],
+    "matched_share": [
+     0.23948220569239678,
+     0.37501940993788807
+    ],
+    "f1": [
+     0.2064067676371261,
+     0.2927780227290433
+    ],
+    "exact": [
+     0.3453174080453947,
+     0.46629449532622036
+    ],
+    "adverse_vs_not": [
+     0.41439356022689355,
+     0.6173280423280421
+    ],
+    "kappa_four_grades": [
+     0.07946791000474723,
+     0.23240269225793403
+    ],
+    "kappa_adverse_vs_not": [
+     0.06733902523412053,
+     0.29672607458416334
+    ],
+    "model_harsher": [
+     0.44927342478493376,
+     0.6043283935725671
+    ],
+    "model_softer": [
+     0.027615519839276743,
+     0.11688501556922608
+    ],
+    "neutral_graded_adverse": [
+     0.41025641025641024,
+     0.7948863636363636
+    ],
+    "good_graded_adverse": [
+     0.5,
+     0.8689168618266975
+    ],
+    "tier1_exact": [
+     0.33662299419597136,
+     0.4845360824742268
+    ],
+    "tier1_adverse_vs_not": [
+     0.41496598639455784,
+     0.6328292915723981
+    ],
+    "share_findings_adverse": [
+     0.42082651869158877,
+     0.7444519519519519
+    ],
+    "share_findings_neutral": [
+     0.21804192685102586,
+     0.5464747218727213
+    ],
+    "share_findings_good": [
+     0.01252544363256785,
+     0.07125745875745874
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 3,
+    "share_documents_not_parsed": 0.0410958904109589,
+    "responses_cut_at_output_cap": 8,
+    "share_responses_cut_at_output_cap": 0.1095890410958904,
+    "output_cap": 16384,
+    "partial_documents": 12,
+    "blocked_responses": 0,
+    "stage_b_calls": 58,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 1,
+    "flag_more_than_2pct_documents_not_parsed": true,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 30,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.04081632653061224,
+    "swap_n_pairs": 14069,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0021323477148340324,
+    "unrelated_n_pairs": 2520,
+    "unrelated_pass_similarity": 0.00873015873015873,
+    "unrelated_pass_entailment": 0.02261904761904762,
+    "unrelated_pass_similarity_and_entailment": 0.0007936507936507937,
+    "own_service_claim_route_points": 51,
+    "own_service_claim_route_share_points": 0.06938775510204082,
+    "own_service_points_matched_by_claim_route_only": 16,
+    "own_service_points_matched_tier1": 145,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "e4b-ft-aux",
+   "model_key": "e4b",
+   "model": "Gemma-4 4B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_e4b-ft-aux_1113_1719",
+   "run": "v4_e4b-ft-aux_1113_1719",
+   "n_findings": 888,
+   "n_points_present": 697,
+   "points_matched": 307,
+   "points_missed": 390,
+   "points_matched_tier1": 282,
+   "findings_matched": 280,
+   "findings_unmatched_not_evaluated": 608,
+   "matched_pairs_present": 384,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 384,
+   "graded_pairs_tier1": 349,
+   "pairs_by_tier": {
+    "1": 349,
+    "2": 19,
+    "3": 16
+   },
+   "share_pairs_by_tier": {
+    "1": 0.9088541666666666,
+    "2": 0.049479166666666664,
+    "3": 0.041666666666666664
+   },
+   "findings_by_grade": {
+    "good": 37,
+    "neutral": 504,
+    "bad": 347,
+    "blocker": 0,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      22,
+      25,
+      52,
+      0
+     ],
+     [
+      2,
+      114,
+      55,
+      0
+     ],
+     [
+      0,
+      29,
+      68,
+      0
+     ],
+     [
+      0,
+      5,
+      12,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 171,
+   "volunteer_good_pairs": 99,
+   "coverage": 0.44045911047345765,
+   "coverage_tier1": 0.40459110473457677,
+   "matched_share": 0.3153153153153153,
+   "f1": 0.3675263373922561,
+   "exact": 0.53125,
+   "adverse_vs_not": 0.6328125,
+   "kappa_four_grades": 0.2900429343248629,
+   "kappa_adverse_vs_not": 0.25777265997696996,
+   "model_harsher": 0.34375,
+   "model_softer": 0.125,
+   "neutral_graded_adverse": 0.3216374269005848,
+   "good_graded_adverse": 0.5252525252525253,
+   "tier1_exact": 0.5272206303724928,
+   "tier1_adverse_vs_not": 0.6246418338108882,
+   "share_findings_adverse": 0.39076576576576577,
+   "share_findings_neutral": 0.5675675675675675,
+   "share_findings_good": 0.041666666666666664,
+   "ci95": {
+    "coverage": [
+     0.38473220704529115,
+     0.4962789604487381
+    ],
+    "coverage_tier1": [
+     0.34676471331782793,
+     0.46536836335524423
+    ],
+    "matched_share": [
+     0.2424542684086776,
+     0.42296498621521306
+    ],
+    "f1": [
+     0.30301527145938423,
+     0.44532499305718554
+    ],
+    "exact": [
+     0.45495059012500877,
+     0.6186192548480685
+    ],
+    "adverse_vs_not": [
+     0.5582072197153766,
+     0.7102599009900991
+    ],
+    "kappa_four_grades": [
+     0.19921977178297942,
+     0.39821700300680885
+    ],
+    "kappa_adverse_vs_not": [
+     0.14323108862003045,
+     0.3787008456873999
+    ],
+    "model_harsher": [
+     0.24860898867599232,
+     0.42857142857142855
+    ],
+    "model_softer": [
+     0.07924189262842349,
+     0.16975605413105413
+    ],
+    "neutral_graded_adverse": [
+     0.20602124095655583,
+     0.45715219421101766
+    ],
+    "good_graded_adverse": [
+     0.3589622641509434,
+     0.6666666666666666
+    ],
+    "tier1_exact": [
+     0.4473663191525139,
+     0.6191825011047283
+    ],
+    "tier1_adverse_vs_not": [
+     0.54917135839267,
+     0.7050695149574318
+    ],
+    "share_findings_adverse": [
+     0.2898082503814188,
+     0.5199124846347067
+    ],
+    "share_findings_neutral": [
+     0.4131635581061693,
+     0.6787608089949058
+    ],
+    "share_findings_good": [
+     0.01565006370441153,
+     0.08771033044228034
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 10,
+    "share_responses_cut_at_output_cap": 0.136986301369863,
+    "output_cap": 16384,
+    "partial_documents": 11,
+    "blocked_responses": 0,
+    "stage_b_calls": 79,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 1,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 52,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.0707482993197279,
+    "swap_n_pairs": 26391,
+    "swap_matched_pairs_per_scored_pair_upper": 0.00197036868629457,
+    "unrelated_n_pairs": 4440,
+    "unrelated_pass_similarity": 0.009009009009009009,
+    "unrelated_pass_entailment": 0.027702702702702704,
+    "unrelated_pass_similarity_and_entailment": 0.0018018018018018018,
+    "own_service_claim_route_points": 93,
+    "own_service_claim_route_share_points": 0.12653061224489795,
+    "own_service_points_matched_by_claim_route_only": 31,
+    "own_service_points_matched_tier1": 282,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "moe-ft-aux",
+   "model_key": "moe",
+   "model": "Gemma-4 26B-MoE",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_moe-ft-aux_1113_1719",
+   "run": "v4_moe-ft-aux_1113_1719",
+   "n_findings": 386,
+   "n_points_present": 697,
+   "points_matched": 168,
+   "points_missed": 529,
+   "points_matched_tier1": 160,
+   "findings_matched": 125,
+   "findings_unmatched_not_evaluated": 261,
+   "matched_pairs_present": 178,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 178,
+   "graded_pairs_tier1": 165,
+   "pairs_by_tier": {
+    "1": 165,
+    "2": 5,
+    "3": 8
+   },
+   "share_pairs_by_tier": {
+    "1": 0.9269662921348315,
+    "2": 0.028089887640449437,
+    "3": 0.0449438202247191
+   },
+   "findings_by_grade": {
+    "good": 24,
+    "neutral": 239,
+    "bad": 123,
+    "blocker": 0,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      12,
+      12,
+      14,
+      0
+     ],
+     [
+      0,
+      55,
+      32,
+      0
+     ],
+     [
+      1,
+      15,
+      34,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 87,
+   "volunteer_good_pairs": 38,
+   "coverage": 0.24103299856527977,
+   "coverage_tier1": 0.22955523672883787,
+   "matched_share": 0.3238341968911917,
+   "f1": 0.27636488060379144,
+   "exact": 0.5674157303370787,
+   "adverse_vs_not": 0.6348314606741573,
+   "kappa_four_grades": 0.3076029300328366,
+   "kappa_adverse_vs_not": 0.23851520336975127,
+   "model_harsher": 0.3258426966292135,
+   "model_softer": 0.10674157303370786,
+   "neutral_graded_adverse": 0.367816091954023,
+   "good_graded_adverse": 0.3684210526315789,
+   "tier1_exact": 0.5757575757575758,
+   "tier1_adverse_vs_not": 0.6424242424242425,
+   "share_findings_adverse": 0.31865284974093266,
+   "share_findings_neutral": 0.6191709844559585,
+   "share_findings_good": 0.06217616580310881,
+   "ci95": {
+    "coverage": [
+     0.1637139206406693,
+     0.32365045924835756
+    ],
+    "coverage_tier1": [
+     0.15242870531530325,
+     0.3104028404979916
+    ],
+    "matched_share": [
+     0.2453767186462356,
+     0.4238180008845643
+    ],
+    "f1": [
+     0.20315857072768154,
+     0.3465885372311174
+    ],
+    "exact": [
+     0.4854333238149629,
+     0.6508028792912514
+    ],
+    "adverse_vs_not": [
+     0.5735104252968792,
+     0.6967890492359932
+    ],
+    "kappa_four_grades": [
+     0.20009129267699596,
+     0.41341769192456523
+    ],
+    "kappa_adverse_vs_not": [
+     0.1456366943652924,
+     0.33405550132194267
+    ],
+    "model_harsher": [
+     0.22610238693467338,
+     0.43300309874262555
+    ],
+    "model_softer": [
+     0.050931528662420386,
+     0.15217391304347827
+    ],
+    "neutral_graded_adverse": [
+     0.22970937805275157,
+     0.5303571428571425
+    ],
+    "good_graded_adverse": [
+     0.2399782608695652,
+     0.5483870967741935
+    ],
+    "tier1_exact": [
+     0.490674213584452,
+     0.6595744680851063
+    ],
+    "tier1_adverse_vs_not": [
+     0.5794495412844037,
+     0.708036800486618
+    ],
+    "share_findings_adverse": [
+     0.23614296830976467,
+     0.4285822183858437
+    ],
+    "share_findings_neutral": [
+     0.508018779999068,
+     0.7039026132791414
+    ],
+    "share_findings_good": [
+     0.030095955762766996,
+     0.10135488100040338
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 1,
+    "share_documents_not_parsed": 0.0136986301369863,
+    "responses_cut_at_output_cap": 25,
+    "share_responses_cut_at_output_cap": 0.3424657534246575,
+    "output_cap": 16384,
+    "partial_documents": 26,
+    "blocked_responses": 0,
+    "stage_b_calls": 157,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 32,
+    "swap_n_points": 683,
+    "swap_share_points_matched": 0.04685212298682284,
+    "swap_n_pairs": 10902,
+    "swap_matched_pairs_per_scored_pair_upper": 0.002935241240139424,
+    "unrelated_n_pairs": 1930,
+    "unrelated_pass_similarity": 0.01606217616580311,
+    "unrelated_pass_entailment": 0.032642487046632127,
+    "unrelated_pass_similarity_and_entailment": 0.004145077720207254,
+    "own_service_claim_route_points": 48,
+    "own_service_claim_route_share_points": 0.0653061224489796,
+    "own_service_points_matched_by_claim_route_only": 9,
+    "own_service_points_matched_tier1": 160,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "g327b-ft-aux",
+   "model_key": "g327b",
+   "model": "Gemma-3 27B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_g327b-ft-aux_1113_2227",
+   "run": "v4_g327b-ft-aux_1113_2227",
+   "n_findings": 1087,
+   "n_points_present": 697,
+   "points_matched": 285,
+   "points_missed": 412,
+   "points_matched_tier1": 266,
+   "findings_matched": 239,
+   "findings_unmatched_not_evaluated": 848,
+   "matched_pairs_present": 326,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 326,
+   "graded_pairs_tier1": 302,
+   "pairs_by_tier": {
+    "1": 302,
+    "2": 15,
+    "3": 9
+   },
+   "share_pairs_by_tier": {
+    "1": 0.9263803680981595,
+    "2": 0.046012269938650305,
+    "3": 0.027607361963190184
+   },
+   "findings_by_grade": {
+    "good": 110,
+    "neutral": 592,
+    "bad": 374,
+    "blocker": 11,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      24,
+      44,
+      34,
+      0
+     ],
+     [
+      3,
+      53,
+      63,
+      0
+     ],
+     [
+      0,
+      29,
+      67,
+      0
+     ],
+     [
+      0,
+      0,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 119,
+   "volunteer_good_pairs": 102,
+   "coverage": 0.40889526542324245,
+   "coverage_tier1": 0.381635581061693,
+   "matched_share": 0.21987120515179392,
+   "f1": 0.28597038486244114,
+   "exact": 0.44171779141104295,
+   "adverse_vs_not": 0.6134969325153374,
+   "kappa_four_grades": 0.17502780867630702,
+   "kappa_adverse_vs_not": 0.24350804817857014,
+   "model_harsher": 0.4325153374233129,
+   "model_softer": 0.12576687116564417,
+   "neutral_graded_adverse": 0.5294117647058824,
+   "good_graded_adverse": 0.3333333333333333,
+   "tier1_exact": 0.4370860927152318,
+   "tier1_adverse_vs_not": 0.6125827814569537,
+   "share_findings_adverse": 0.35418583256669733,
+   "share_findings_neutral": 0.5446182152713891,
+   "share_findings_good": 0.10119595216191353,
+   "ci95": {
+    "coverage": [
+     0.33432162018164474,
+     0.4793563574546068
+    ],
+    "coverage_tier1": [
+     0.3047575285513418,
+     0.4522651186969329
+    ],
+    "matched_share": [
+     0.16116638116743234,
+     0.3317393685999195
+    ],
+    "f1": [
+     0.2263572533967543,
+     0.3695996214219074
+    ],
+    "exact": [
+     0.37999367088607594,
+     0.5118906748389517
+    ],
+    "adverse_vs_not": [
+     0.5398918518169836,
+     0.7000087108013936
+    ],
+    "kappa_four_grades": [
+     0.07707937504639432,
+     0.27917097059458057
+    ],
+    "kappa_adverse_vs_not": [
+     0.10065724961426234,
+     0.39334434652652117
+    ],
+    "model_harsher": [
+     0.36501405729431147,
+     0.5000314861460955
+    ],
+    "model_softer": [
+     0.0721939869133574,
+     0.1774263796785433
+    ],
+    "neutral_graded_adverse": [
+     0.4107095864661654,
+     0.6454640151515152
+    ],
+    "good_graded_adverse": [
+     0.17240672696438666,
+     0.5357272256728778
+    ],
+    "tier1_exact": [
+     0.3682658993017892,
+     0.512202743902439
+    ],
+    "tier1_adverse_vs_not": [
+     0.5351493147123279,
+     0.7003516473142641
+    ],
+    "share_findings_adverse": [
+     0.30746966794380587,
+     0.4279707330541622
+    ],
+    "share_findings_neutral": [
+     0.4722171532846715,
+     0.5932849915449756
+    ],
+    "share_findings_good": [
+     0.06869356812209176,
+     0.13043569755526277
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 1,
+    "share_documents_not_parsed": 0.0136986301369863,
+    "responses_cut_at_output_cap": 14,
+    "share_responses_cut_at_output_cap": 0.1917808219178082,
+    "output_cap": 16384,
+    "partial_documents": 18,
+    "blocked_responses": 0,
+    "stage_b_calls": 120,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 37,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.050340136054421766,
+    "swap_n_pairs": 31888,
+    "swap_matched_pairs_per_scored_pair_upper": 0.0011603110888108378,
+    "unrelated_n_pairs": 5435,
+    "unrelated_pass_similarity": 0.0044158233670653175,
+    "unrelated_pass_entailment": 0.025390984360625576,
+    "unrelated_pass_similarity_and_entailment": 0.0007359705611775528,
+    "own_service_claim_route_points": 73,
+    "own_service_claim_route_share_points": 0.09931972789115646,
+    "own_service_points_matched_by_claim_route_only": 21,
+    "own_service_points_matched_tier1": 266,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "31b-ft-aux",
+   "model_key": "31b",
+   "model": "Gemma-4 31B",
+   "approach": "FT-aux",
+   "hosting": "local",
+   "run_dir": "results/runs/v4_31b-ft-aux_1114_0448",
+   "run": "v4_31b-ft-aux_1114_0448",
+   "n_findings": 502,
+   "n_points_present": 697,
+   "points_matched": 251,
+   "points_missed": 446,
+   "points_matched_tier1": 239,
+   "findings_matched": 171,
+   "findings_unmatched_not_evaluated": 331,
+   "matched_pairs_present": 266,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 266,
+   "graded_pairs_tier1": 247,
+   "pairs_by_tier": {
+    "1": 247,
+    "2": 12,
+    "3": 7
+   },
+   "share_pairs_by_tier": {
+    "1": 0.9285714285714286,
+    "2": 0.045112781954887216,
+    "3": 0.02631578947368421
+   },
+   "findings_by_grade": {
+    "good": 50,
+    "neutral": 258,
+    "bad": 193,
+    "blocker": 1,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      16,
+      27,
+      17,
+      0
+     ],
+     [
+      4,
+      65,
+      44,
+      0
+     ],
+     [
+      2,
+      19,
+      63,
+      0
+     ],
+     [
+      0,
+      1,
+      8,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 113,
+   "volunteer_good_pairs": 60,
+   "coverage": 0.3601147776183644,
+   "coverage_tier1": 0.3428981348637016,
+   "matched_share": 0.34063745019920316,
+   "f1": 0.35010542887323653,
+   "exact": 0.5413533834586466,
+   "adverse_vs_not": 0.6879699248120301,
+   "kappa_four_grades": 0.28976626105226294,
+   "kappa_adverse_vs_not": 0.3745254688650915,
+   "model_harsher": 0.3308270676691729,
+   "model_softer": 0.12781954887218044,
+   "neutral_graded_adverse": 0.3893805309734513,
+   "good_graded_adverse": 0.2833333333333333,
+   "tier1_exact": 0.5384615384615384,
+   "tier1_adverse_vs_not": 0.6882591093117408,
+   "share_findings_adverse": 0.38645418326693226,
+   "share_findings_neutral": 0.5139442231075697,
+   "share_findings_good": 0.099601593625498,
+   "ci95": {
+    "coverage": [
+     0.27736109073189463,
+     0.4359042553191489
+    ],
+    "coverage_tier1": [
+     0.2580090408805032,
+     0.4190951594468657
+    ],
+    "matched_share": [
+     0.2677260385966329,
+     0.43045717635673336
+    ],
+    "f1": [
+     0.28152120846850986,
+     0.41404225764040165
+    ],
+    "exact": [
+     0.45160204192462255,
+     0.6311630762857311
+    ],
+    "adverse_vs_not": [
+     0.6285714285714286,
+     0.7605112044817927
+    ],
+    "kappa_four_grades": [
+     0.15805748438546344,
+     0.4236022955719443
+    ],
+    "kappa_adverse_vs_not": [
+     0.2589331132057279,
+     0.5016490752408339
+    ],
+    "model_harsher": [
+     0.24913298948880327,
+     0.4102589641434263
+    ],
+    "model_softer": [
+     0.09316409071211902,
+     0.16129533159687434
+    ],
+    "neutral_graded_adverse": [
+     0.27585528102090684,
+     0.5271353065539113
+    ],
+    "good_graded_adverse": [
+     0.13043478260869565,
+     0.4772812075983717
+    ],
+    "tier1_exact": [
+     0.4465065553301077,
+     0.6339909134385461
+    ],
+    "tier1_adverse_vs_not": [
+     0.6241029727926459,
+     0.7650330947433233
+    ],
+    "share_findings_adverse": [
+     0.3214949809622707,
+     0.4733566593613893
+    ],
+    "share_findings_neutral": [
+     0.42092197697481415,
+     0.5835038521938714
+    ],
+    "share_findings_good": [
+     0.07228801136103348,
+     0.13769441498762808
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 3,
+    "share_documents_not_parsed": 0.0410958904109589,
+    "responses_cut_at_output_cap": 15,
+    "share_responses_cut_at_output_cap": 0.2054794520547945,
+    "output_cap": 16384,
+    "partial_documents": 16,
+    "blocked_responses": 0,
+    "stage_b_calls": 101,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": true,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 36,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.04897959183673469,
+    "swap_n_pairs": 14679,
+    "swap_matched_pairs_per_scored_pair_upper": 0.002452483139178418,
+    "unrelated_n_pairs": 2510,
+    "unrelated_pass_similarity": 0.004382470119521913,
+    "unrelated_pass_entailment": 0.02948207171314741,
+    "unrelated_pass_similarity_and_entailment": 0.0007968127490039841,
+    "own_service_claim_route_points": 65,
+    "own_service_claim_route_share_points": 0.08843537414965986,
+    "own_service_points_matched_by_claim_route_only": 14,
+    "own_service_points_matched_tier1": 239,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "gpt54-zs",
+   "model_key": "gpt54",
+   "model": "GPT 5.4",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_gpt54-zs_1112",
+   "run": "v4_gpt54-zs_1112",
+   "n_findings": 2016,
+   "n_points_present": 697,
+   "points_matched": 448,
+   "points_missed": 249,
+   "points_matched_tier1": 413,
+   "findings_matched": 440,
+   "findings_unmatched_not_evaluated": 1576,
+   "matched_pairs_present": 503,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 503,
+   "graded_pairs_tier1": 451,
+   "pairs_by_tier": {
+    "1": 451,
+    "2": 30,
+    "3": 22
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8966202783300199,
+    "2": 0.05964214711729622,
+    "3": 0.0437375745526839
+   },
+   "findings_by_grade": {
+    "good": 359,
+    "neutral": 782,
+    "bad": 820,
+    "blocker": 55,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      72,
+      25,
+      29,
+      2
+     ],
+     [
+      13,
+      86,
+      90,
+      12
+     ],
+     [
+      4,
+      35,
+      104,
+      11
+     ],
+     [
+      1,
+      3,
+      13,
+      3
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 201,
+   "volunteer_good_pairs": 128,
+   "coverage": 0.642754662840746,
+   "coverage_tier1": 0.5925394548063128,
+   "matched_share": 0.21825396825396826,
+   "f1": 0.32585911618649616,
+   "exact": 0.5268389662027833,
+   "adverse_vs_not": 0.6500994035785288,
+   "kappa_four_grades": 0.3144941478274811,
+   "kappa_adverse_vs_not": 0.3107550489715202,
+   "model_harsher": 0.3359840954274354,
+   "model_softer": 0.13717693836978131,
+   "neutral_graded_adverse": 0.5074626865671642,
+   "good_graded_adverse": 0.2421875,
+   "tier1_exact": 0.5365853658536586,
+   "tier1_adverse_vs_not": 0.6541019955654102,
+   "share_findings_adverse": 0.4340277777777778,
+   "share_findings_neutral": 0.3878968253968254,
+   "share_findings_good": 0.17807539682539683,
+   "ci95": {
+    "coverage": [
+     0.5989274682718969,
+     0.6876694106418515
+    ],
+    "coverage_tier1": [
+     0.5443714821763602,
+     0.6400720987886775
+    ],
+    "matched_share": [
+     0.17058185804813503,
+     0.28766710270908935
+    ],
+    "f1": [
+     0.26795466302556686,
+     0.4003097416172781
+    ],
+    "exact": [
+     0.47507516969816793,
+     0.5844433435220584
+    ],
+    "adverse_vs_not": [
+     0.6042854532163743,
+     0.6983164694253
+    ],
+    "kappa_four_grades": [
+     0.23947151505103806,
+     0.3916975457354416
+    ],
+    "kappa_adverse_vs_not": [
+     0.2267078611918737,
+     0.3962430639156167
+    ],
+    "model_harsher": [
+     0.30026759757582205,
+     0.37
+    ],
+    "model_softer": [
+     0.10068473679511697,
+     0.17174252717391303
+    ],
+    "neutral_graded_adverse": [
+     0.4553866335266501,
+     0.560814930784443
+    ],
+    "good_graded_adverse": [
+     0.13513513513513514,
+     0.35577330508474575
+    ],
+    "tier1_exact": [
+     0.4766266470410896,
+     0.5968852840474687
+    ],
+    "tier1_adverse_vs_not": [
+     0.6042551137763904,
+     0.7055672690763052
+    ],
+    "share_findings_adverse": [
+     0.39436409070218953,
+     0.4631901872045065
+    ],
+    "share_findings_neutral": [
+     0.3588584507423494,
+     0.4167446265430871
+    ],
+    "share_findings_good": [
+     0.15597083506711037,
+     0.20679413093264476
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 1,
+    "share_documents_not_parsed": 0.0136986301369863,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 1,
+    "stage_b_calls": 48,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 75,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.10204081632653061,
+    "swap_n_pairs": 61057,
+    "swap_matched_pairs_per_scored_pair_upper": 0.001228360384558691,
+    "unrelated_n_pairs": 10080,
+    "unrelated_pass_similarity": 0.005952380952380952,
+    "unrelated_pass_entailment": 0.02976190476190476,
+    "unrelated_pass_similarity_and_entailment": 0.0016865079365079366,
+    "own_service_claim_route_points": 153,
+    "own_service_claim_route_share_points": 0.20816326530612245,
+    "own_service_points_matched_by_claim_route_only": 42,
+    "own_service_points_matched_tier1": 413,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "sonnet5-zs",
+   "model_key": "sonnet5",
+   "model": "Claude Sonnet 5",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_sonnet5-zs_1112",
+   "run": "v4_sonnet5-zs_1112",
+   "n_findings": 1246,
+   "n_points_present": 697,
+   "points_matched": 334,
+   "points_missed": 363,
+   "points_matched_tier1": 283,
+   "findings_matched": 316,
+   "findings_unmatched_not_evaluated": 930,
+   "matched_pairs_present": 359,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 359,
+   "graded_pairs_tier1": 303,
+   "pairs_by_tier": {
+    "1": 303,
+    "2": 37,
+    "3": 19
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8440111420612814,
+    "2": 0.10306406685236769,
+    "3": 0.052924791086350974
+   },
+   "findings_by_grade": {
+    "good": 181,
+    "neutral": 532,
+    "bad": 495,
+    "blocker": 38,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      44,
+      22,
+      24,
+      0
+     ],
+     [
+      7,
+      57,
+      65,
+      8
+     ],
+     [
+      3,
+      39,
+      71,
+      3
+     ],
+     [
+      0,
+      6,
+      10,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 137,
+   "volunteer_good_pairs": 90,
+   "coverage": 0.47919655667144906,
+   "coverage_tier1": 0.406025824964132,
+   "matched_share": 0.2536115569823435,
+   "f1": 0.3316824215607402,
+   "exact": 0.479108635097493,
+   "adverse_vs_not": 0.596100278551532,
+   "kappa_four_grades": 0.22956952844371506,
+   "kappa_adverse_vs_not": 0.1939829366861248,
+   "model_harsher": 0.3398328690807799,
+   "model_softer": 0.181058495821727,
+   "neutral_graded_adverse": 0.5328467153284672,
+   "good_graded_adverse": 0.26666666666666666,
+   "tier1_exact": 0.46534653465346537,
+   "tier1_adverse_vs_not": 0.5973597359735974,
+   "share_findings_adverse": 0.42776886035313,
+   "share_findings_neutral": 0.42696629213483145,
+   "share_findings_good": 0.14526484751203853,
+   "ci95": {
+    "coverage": [
+     0.43116673648931714,
+     0.5301052538213642
+    ],
+    "coverage_tier1": [
+     0.3592161821337528,
+     0.4604451437534706
+    ],
+    "matched_share": [
+     0.2015392366059605,
+     0.3304162827804887
+    ],
+    "f1": [
+     0.2800781879635221,
+     0.3971203478299392
+    ],
+    "exact": [
+     0.41775374293551903,
+     0.5459333161989766
+    ],
+    "adverse_vs_not": [
+     0.5389288281811646,
+     0.6628980364670035
+    ],
+    "kappa_four_grades": [
+     0.1389374799441768,
+     0.329483966458655
+    ],
+    "kappa_adverse_vs_not": [
+     0.08140926726154861,
+     0.31807463497010613
+    ],
+    "model_harsher": [
+     0.2857142857142857,
+     0.3940571627744858
+    ],
+    "model_softer": [
+     0.1423306717551595,
+     0.21827879734478717
+    ],
+    "neutral_graded_adverse": [
+     0.44602654011244786,
+     0.6138026065707304
+    ],
+    "good_graded_adverse": [
+     0.15186470668299987,
+     0.3789673550966022
+    ],
+    "tier1_exact": [
+     0.3976750875757498,
+     0.5360030418250951
+    ],
+    "tier1_adverse_vs_not": [
+     0.5331407558250529,
+     0.671283984181908
+    ],
+    "share_findings_adverse": [
+     0.3823145310321417,
+     0.46931097914983844
+    ],
+    "share_findings_neutral": [
+     0.3949869255168795,
+     0.460431654676259
+    ],
+    "share_findings_good": [
+     0.12437648986058066,
+     0.16966589660121106
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 58,
+    "stage_b_calls_cut_at_output_cap": 10,
+    "stage_b_passes_not_parsed": 2,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 75,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.10204081632653061,
+    "swap_n_pairs": 36759,
+    "swap_matched_pairs_per_scored_pair_upper": 0.002040316657145189,
+    "unrelated_n_pairs": 6230,
+    "unrelated_pass_similarity": 0.007383627608346709,
+    "unrelated_pass_entailment": 0.03579454253611557,
+    "unrelated_pass_similarity_and_entailment": 0.0019261637239165329,
+    "own_service_claim_route_points": 131,
+    "own_service_claim_route_share_points": 0.1782312925170068,
+    "own_service_points_matched_by_claim_route_only": 57,
+    "own_service_points_matched_tier1": 283,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "gemini38flash-zs",
+   "model_key": "gemini38flash",
+   "model": "Gemini 3.8 Flash",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_gemini38flash-zs_1112",
+   "run": "v4_gemini38flash-zs_1112",
+   "n_findings": 586,
+   "n_points_present": 697,
+   "points_matched": 231,
+   "points_missed": 466,
+   "points_matched_tier1": 205,
+   "findings_matched": 201,
+   "findings_unmatched_not_evaluated": 385,
+   "matched_pairs_present": 235,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 235,
+   "graded_pairs_tier1": 206,
+   "pairs_by_tier": {
+    "1": 206,
+    "2": 18,
+    "3": 11
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8765957446808511,
+    "2": 0.07659574468085106,
+    "3": 0.04680851063829787
+   },
+   "findings_by_grade": {
+    "good": 134,
+    "neutral": 172,
+    "bad": 277,
+    "blocker": 3,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      40,
+      10,
+      12,
+      0
+     ],
+     [
+      9,
+      28,
+      50,
+      0
+     ],
+     [
+      4,
+      24,
+      45,
+      1
+     ],
+     [
+      0,
+      3,
+      9,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 87,
+   "volunteer_good_pairs": 62,
+   "coverage": 0.3314203730272597,
+   "coverage_tier1": 0.29411764705882354,
+   "matched_share": 0.3430034129692833,
+   "f1": 0.3371124252621949,
+   "exact": 0.4808510638297872,
+   "adverse_vs_not": 0.6042553191489362,
+   "kappa_four_grades": 0.23928040755678195,
+   "kappa_adverse_vs_not": 0.2076066857619376,
+   "model_harsher": 0.31063829787234043,
+   "model_softer": 0.20851063829787234,
+   "neutral_graded_adverse": 0.5747126436781609,
+   "good_graded_adverse": 0.1935483870967742,
+   "tier1_exact": 0.4563106796116505,
+   "tier1_adverse_vs_not": 0.587378640776699,
+   "share_findings_adverse": 0.4778156996587031,
+   "share_findings_neutral": 0.2935153583617747,
+   "share_findings_good": 0.22866894197952217,
+   "ci95": {
+    "coverage": [
+     0.29160812222742094,
+     0.3770227132991121
+    ],
+    "coverage_tier1": [
+     0.25236867847255323,
+     0.3401641816049589
+    ],
+    "matched_share": [
+     0.28344041549007676,
+     0.4122969679988451
+    ],
+    "f1": [
+     0.2931437270252663,
+     0.3848506322787301
+    ],
+    "exact": [
+     0.43062034821903244,
+     0.5357185577580315
+    ],
+    "adverse_vs_not": [
+     0.5545405138339922,
+     0.6560027149321267
+    ],
+    "kappa_four_grades": [
+     0.15738340234355205,
+     0.3219419282314798
+    ],
+    "kappa_adverse_vs_not": [
+     0.12598479850939073,
+     0.28460638499191243
+    ],
+    "model_harsher": [
+     0.26625255275697757,
+     0.3579404637329955
+    ],
+    "model_softer": [
+     0.1612736085575798,
+     0.2488499040762643
+    ],
+    "neutral_graded_adverse": [
+     0.48717105263157895,
+     0.6710571377072818
+    ],
+    "good_graded_adverse": [
+     0.10168877425693934,
+     0.29091484464902184
+    ],
+    "tier1_exact": [
+     0.39719097825576477,
+     0.5222284644194757
+    ],
+    "tier1_adverse_vs_not": [
+     0.5290961563688836,
+     0.646469696969697
+    ],
+    "share_findings_adverse": [
+     0.42368670208294135,
+     0.5289027832991308
+    ],
+    "share_findings_neutral": [
+     0.2564926451292906,
+     0.3308983565827936
+    ],
+    "share_findings_good": [
+     0.19564541663448917,
+     0.26998040939503704
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 1,
+    "share_documents_not_parsed": 0.0136986301369863,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 1,
+    "stage_b_calls": 29,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 36,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.04897959183673469,
+    "swap_n_pairs": 16953,
+    "swap_matched_pairs_per_scored_pair_upper": 0.002123517961422757,
+    "unrelated_n_pairs": 2930,
+    "unrelated_pass_similarity": 0.0037542662116040954,
+    "unrelated_pass_entailment": 0.040955631399317405,
+    "unrelated_pass_similarity_and_entailment": 0.0013651877133105802,
+    "own_service_claim_route_points": 76,
+    "own_service_claim_route_share_points": 0.10340136054421768,
+    "own_service_points_matched_by_claim_route_only": 29,
+    "own_service_points_matched_tier1": 205,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  },
+  {
+   "arm": "grok43-zs",
+   "model_key": "grok43",
+   "model": "Grok 4.3",
+   "approach": "zero-shot",
+   "hosting": "hosted",
+   "run_dir": "results/runs/v4_grok43-zs_1112",
+   "run": "v4_grok43-zs_1112",
+   "n_findings": 384,
+   "n_points_present": 697,
+   "points_matched": 175,
+   "points_missed": 522,
+   "points_matched_tier1": 156,
+   "findings_matched": 154,
+   "findings_unmatched_not_evaluated": 230,
+   "matched_pairs_present": 180,
+   "pairs_without_parsed_grade": 0,
+   "graded_pairs": 180,
+   "graded_pairs_tier1": 158,
+   "pairs_by_tier": {
+    "1": 158,
+    "2": 15,
+    "3": 7
+   },
+   "share_pairs_by_tier": {
+    "1": 0.8777777777777778,
+    "2": 0.08333333333333333,
+    "3": 0.03888888888888889
+   },
+   "findings_by_grade": {
+    "good": 58,
+    "neutral": 102,
+    "bad": 220,
+    "blocker": 4,
+    "no parsed grade": 0
+   },
+   "grade_table": {
+    "rows": "volunteer grade",
+    "columns": "model grade",
+    "order": [
+     "good",
+     "neutral",
+     "bad",
+     "blocker"
+    ],
+    "counts": [
+     [
+      23,
+      6,
+      14,
+      0
+     ],
+     [
+      3,
+      13,
+      53,
+      2
+     ],
+     [
+      1,
+      9,
+      49,
+      1
+     ],
+     [
+      0,
+      1,
+      5,
+      0
+     ]
+    ]
+   },
+   "volunteer_neutral_pairs": 71,
+   "volunteer_good_pairs": 43,
+   "coverage": 0.25107604017216645,
+   "coverage_tier1": 0.22381635581061693,
+   "matched_share": 0.4010416666666667,
+   "f1": 0.30881527231892203,
+   "exact": 0.4722222222222222,
+   "adverse_vs_not": 0.5555555555555556,
+   "kappa_four_grades": 0.21924938361793442,
+   "kappa_adverse_vs_not": 0.1924629878869448,
+   "model_harsher": 0.4222222222222222,
+   "model_softer": 0.10555555555555556,
+   "neutral_graded_adverse": 0.7746478873239436,
+   "good_graded_adverse": 0.32558139534883723,
+   "tier1_exact": 0.47468354430379744,
+   "tier1_adverse_vs_not": 0.569620253164557,
+   "share_findings_adverse": 0.5833333333333334,
+   "share_findings_neutral": 0.265625,
+   "share_findings_good": 0.15104166666666666,
+   "ci95": {
+    "coverage": [
+     0.1992491936811992,
+     0.3176519790072162
+    ],
+    "coverage_tier1": [
+     0.17819983818770227,
+     0.2846365248226949
+    ],
+    "matched_share": [
+     0.33174166555906776,
+     0.4734423052783529
+    ],
+    "f1": [
+     0.2571403264084998,
+     0.3663226089157864
+    ],
+    "exact": [
+     0.40760366344605475,
+     0.5405405405405406
+    ],
+    "adverse_vs_not": [
+     0.49648028962188256,
+     0.6179826353421858
+    ],
+    "kappa_four_grades": [
+     0.10836940050418278,
+     0.33043935777025013
+    ],
+    "kappa_adverse_vs_not": [
+     0.10294722578211774,
+     0.2861204523299541
+    ],
+    "model_harsher": [
+     0.34831460674157305,
+     0.4943835830212234
+    ],
+    "model_softer": [
+     0.058823529411764705,
+     0.1500058685446009
+    ],
+    "neutral_graded_adverse": [
+     0.6718691697761194,
+     0.876951219512195
+    ],
+    "good_graded_adverse": [
+     0.17391304347826086,
+     0.5
+    ],
+    "tier1_exact": [
+     0.4042482739185571,
+     0.5531950354609929
+    ],
+    "tier1_adverse_vs_not": [
+     0.5,
+     0.6423841059602649
+    ],
+    "share_findings_adverse": [
+     0.519997512437811,
+     0.6525252245260007
+    ],
+    "share_findings_neutral": [
+     0.2083079268292683,
+     0.31860868655467206
+    ],
+    "share_findings_good": [
+     0.11294022770398482,
+     0.1938032151480493
+    ]
+   },
+   "health": {
+    "documents": 73,
+    "documents_not_parsed": 0,
+    "share_documents_not_parsed": 0.0,
+    "responses_cut_at_output_cap": 0,
+    "share_responses_cut_at_output_cap": 0.0,
+    "output_cap": 16384,
+    "partial_documents": 0,
+    "blocked_responses": 0,
+    "stage_b_calls": 25,
+    "stage_b_calls_cut_at_output_cap": 0,
+    "stage_b_passes_not_parsed": 0,
+    "flag_more_than_2pct_documents_not_parsed": false,
+    "source": "stage_a_report.json (parse_failures, truncated_responses, documents), stage_b_report.json (calls)"
+   },
+   "null": {
+    "swap_points_matched": 35,
+    "swap_n_points": 735,
+    "swap_share_points_matched": 0.047619047619047616,
+    "swap_n_pairs": 11215,
+    "swap_matched_pairs_per_scored_pair_upper": 0.003120820329915292,
+    "unrelated_n_pairs": 1920,
+    "unrelated_pass_similarity": 0.0067708333333333336,
+    "unrelated_pass_entailment": 0.034375,
+    "unrelated_pass_similarity_and_entailment": 0.0010416666666666667,
+    "own_service_claim_route_points": 63,
+    "own_service_claim_route_share_points": 0.08571428571428572,
+    "own_service_points_matched_by_claim_route_only": 23,
+    "own_service_points_matched_tier1": 156,
+    "n_points": 735,
+    "source": "gt_match_v2_3/summary.json null_check; gt_match_v2_3/pairs_all.csv.gz"
+   }
+  }
+ ]
+}

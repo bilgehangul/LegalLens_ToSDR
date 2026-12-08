@@ -1,0 +1,230 @@
+{
+  "run_dir": "results/runs/v4_g327b-ft-aug_1113_1719",
+  "rule": {
+    "sentence_cover_share": 0.5,
+    "fallback_content_overlap": 0.5
+  },
+  "stage_a": {
+    "n_items": 1157,
+    "n_items_located": 1116,
+    "fallback_pairs": 30,
+    "coarse": {
+      "pairs": 654,
+      "pairs_differ": 362,
+      "pair_rate": 0.5535168195718655,
+      "sentences_multi": 145,
+      "sentences_differ": 58,
+      "sentence_rate": 0.4,
+      "items_involved": 86,
+      "items_involved_share": 0.07433016421780467,
+      "pair_origin": {
+        "different_document": {
+          "pairs": 347,
+          "differ": 204
+        },
+        "same_chunk": {
+          "pairs": 307,
+          "differ": 158
+        }
+      },
+      "pair_rate_ci95": [
+        0.1618475858551513,
+        0.610592589529402
+      ],
+      "sentence_rate_ci95": [
+        0.2291517857142857,
+        0.5279187817258884
+      ],
+      "with_fallback": {
+        "pairs": 684,
+        "pair_rate": 0.5497076023391813
+      }
+    },
+    "exact": {
+      "pairs": 654,
+      "pairs_differ": 368,
+      "pair_rate": 0.5626911314984709,
+      "sentences_multi": 145,
+      "sentences_differ": 60,
+      "sentence_rate": 0.41379310344827586,
+      "items_involved": 89,
+      "items_involved_share": 0.07692307692307693,
+      "pair_origin": {
+        "different_document": {
+          "pairs": 347,
+          "differ": 207
+        },
+        "same_chunk": {
+          "pairs": 307,
+          "differ": 161
+        }
+      },
+      "pair_rate_ci95": [
+        0.16666666666666666,
+        0.6200185911832686
+      ],
+      "sentence_rate_ci95": [
+        0.23912562524047712,
+        0.5503386490979619
+      ],
+      "with_fallback": {
+        "pairs": 684,
+        "pair_rate": 0.5584795321637427
+      }
+    },
+    "lost": {
+      "not_located": 41
+    }
+  },
+  "stage_b": {
+    "n_items": 624,
+    "n_items_located": 581,
+    "fallback_pairs": 25,
+    "coarse": {
+      "pairs": 207,
+      "pairs_differ": 126,
+      "pair_rate": 0.6086956521739131,
+      "sentences_multi": 71,
+      "sentences_differ": 32,
+      "sentence_rate": 0.4507042253521127,
+      "items_involved": 38,
+      "items_involved_share": 0.060897435897435896,
+      "pair_origin": {
+        "different_document": {
+          "pairs": 75,
+          "differ": 47
+        },
+        "same_chunk": {
+          "pairs": 132,
+          "differ": 79
+        }
+      },
+      "pair_rate_ci95": [
+        0.16,
+        0.6533450937155457
+      ],
+      "sentence_rate_ci95": [
+        0.12121212121212122,
+        0.7142857142857143
+      ],
+      "with_fallback": {
+        "pairs": 232,
+        "pair_rate": 0.5689655172413793
+      }
+    },
+    "exact": {
+      "pairs": 207,
+      "pairs_differ": 127,
+      "pair_rate": 0.6135265700483091,
+      "sentences_multi": 71,
+      "sentences_differ": 33,
+      "sentence_rate": 0.4647887323943662,
+      "items_involved": 40,
+      "items_involved_share": 0.0641025641025641,
+      "pair_origin": {
+        "different_document": {
+          "pairs": 75,
+          "differ": 48
+        },
+        "same_chunk": {
+          "pairs": 132,
+          "differ": 79
+        }
+      },
+      "pair_rate_ci95": [
+        0.19044401544401543,
+        0.6532272780786437
+      ],
+      "sentence_rate_ci95": [
+        0.1521574440052701,
+        0.7184732417712525
+      ],
+      "with_fallback": {
+        "pairs": 232,
+        "pair_rate": 0.5732758620689655
+      }
+    },
+    "trace_coarse": {
+      "carried_from_stage_a": 124,
+      "introduced_at_stage_b": 2
+    },
+    "trace_exact": {
+      "carried_from_stage_a": 125,
+      "introduced_at_stage_b": 2
+    },
+    "lost": {
+      "not_located": 43
+    }
+  },
+  "stage_b_quote_set": {
+    "n_items": 624,
+    "n_items_located": 597,
+    "fallback_pairs": 28,
+    "coarse": {
+      "pairs": 227,
+      "pairs_differ": 130,
+      "pair_rate": 0.5726872246696035,
+      "sentences_multi": 103,
+      "sentences_differ": 38,
+      "sentence_rate": 0.36893203883495146,
+      "items_involved": 45,
+      "items_involved_share": 0.07211538461538461,
+      "pair_origin": {
+        "different_document": {
+          "pairs": 75,
+          "differ": 47
+        },
+        "same_chunk": {
+          "pairs": 152,
+          "differ": 83
+        }
+      },
+      "pair_rate_ci95": [
+        0.1296146953405018,
+        0.6437197716610883
+      ],
+      "sentence_rate_ci95": [
+        0.11880211047420532,
+        0.6195933283358319
+      ],
+      "with_fallback": {
+        "pairs": 255,
+        "pair_rate": 0.5294117647058824
+      }
+    },
+    "exact": {
+      "pairs": 227,
+      "pairs_differ": 131,
+      "pair_rate": 0.5770925110132159,
+      "sentences_multi": 103,
+      "sentences_differ": 39,
+      "sentence_rate": 0.3786407766990291,
+      "items_involved": 47,
+      "items_involved_share": 0.07532051282051282,
+      "pair_origin": {
+        "different_document": {
+          "pairs": 75,
+          "differ": 48
+        },
+        "same_chunk": {
+          "pairs": 152,
+          "differ": 83
+        }
+      },
+      "pair_rate_ci95": [
+        0.14814814814814814,
+        0.6457220930857497
+      ],
+      "sentence_rate_ci95": [
+        0.13458333333333333,
+        0.6095238095238096
+      ],
+      "with_fallback": {
+        "pairs": 255,
+        "pair_rate": 0.5333333333333333
+      }
+    },
+    "note": "finding attached through its kept quote and every parent quote, as v3's rule did"
+  },
+  "arm": "ft_aug"
+}

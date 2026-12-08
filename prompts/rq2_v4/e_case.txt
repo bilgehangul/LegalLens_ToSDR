@@ -1,0 +1,11 @@
+You previously analyzed a legal agreement and produced the finding shown below.
+
+YOUR FINDING (verbatim):
+{finding_json}
+
+TOS;DR CASES:
+{case_list}
+
+QUESTION ABOUT YOUR REASONING:
+ToS;DR volunteers file every clause they rate under one of the cases listed above. Which case does this finding fall under? If no case fits, answer "none". Then state in one sentence why you gave the clause the grade "{judgment}". Answer with one JSON object and nothing else, in this form:
+{{"case_id": "a case number from the list, or none", "grade_reason": "one sentence"}}

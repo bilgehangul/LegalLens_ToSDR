@@ -1,0 +1,12 @@
+{
+  "attr_top1_is_cited": 0.5333333333333333,
+  "attr_top3_has_cited": 0.81,
+  "similar_top1_is_cited": 0.49333333333333335,
+  "random_top1_is_cited_expected": 0.018270265529903445,
+  "random_top3_has_cited_expected": 0.05344596244444367,
+  "attr_top1_equals_similar_top1": 0.32,
+  "occl_top_abs_delta": 2.0238052368164063,
+  "occl_random_abs_delta": 0.25283465469092653,
+  "n_items": 300,
+  "occlusion_top_minus_random_p": 0.0001999600079984003
+}

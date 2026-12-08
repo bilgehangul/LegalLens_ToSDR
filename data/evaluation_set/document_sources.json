@@ -1,0 +1,2195 @@
+{
+ "generated": "2026-11-12T20:25:59+00:00",
+ "by": "scripts/build_v4_document_dates.py",
+ "documents": [
+  {
+   "service": "10minutemail",
+   "file": "10minutemail/faq.txt",
+   "doc_name": "FAQ (cited by point 21362; not in ToS;DR document list)",
+   "url": "https://10minutemail.com/faq.html",
+   "source_kind": "v4 scrape.py (live fetch)",
+   "fetch_or_ingest_date": "2026-11-12T17:59:16+00:00",
+   "fetch_or_ingest_date_field": "MANIFEST_v4.json fetched_at_utc (FETCH_LOG.md)",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [],
+   "in_text_dates": [],
+   "claim": "Text as served at https://10minutemail.com/faq.html when fetched live on 2026-11-12; the text states no date of its own"
+  },
+  {
+   "service": "10minutemail",
+   "file": "10minutemail/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://10minutemail.com/privacy.html",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1437 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 749,
+     "name": "Privacy Policy",
+     "url": "https://10minutemail.com/privacy.html",
+     "created_at": "2018-11-25T19:40:31.400997",
+     "updated_at": "2024-11-08T11:12:04.475016",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 53,
+     "verbatim": "Last updated: March 23, 2020",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Last updated: March 23, 2020\" (line 53)"
+  },
+  {
+   "service": "alan thomson simulation",
+   "file": "alan_thomson_simulation/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://alanthomsonsim.com/privacy-policy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:27Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 580 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3839,
+     "name": "Privacy Policy",
+     "url": "https://alanthomsonsim.com/privacy-policy/",
+     "created_at": "2021-01-28T20:53:00.266622",
+     "updated_at": "2024-11-08T11:08:10.186008",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://alanthomsonsim.com/privacy-policy/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "alan thomson simulation",
+   "file": "alan_thomson_simulation/terms_and_conditions.txt",
+   "doc_name": "Terms and Conditions",
+   "url": "https://alanthomsonsim.com/site-terms-and-conditions/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:27Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 581 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3840,
+     "name": "Terms and Conditions",
+     "url": "https://alanthomsonsim.com/site-terms-and-conditions/",
+     "created_at": "2021-01-28T20:53:44.668994",
+     "updated_at": "2024-11-08T11:08:10.800142",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://alanthomsonsim.com/site-terms-and-conditions/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/apple_support_communities_use_agreement.txt",
+   "doc_name": "Apple Support Communities Use Agreement",
+   "url": "https://discussions.apple.com/docs/DOC-5952",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1032 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 222,
+     "name": "[DEPRECATED] Apple Support Communities Use Agreement",
+     "url": "https://discussions.apple.com/docs/DOC-5952",
+     "created_at": "2018-07-17T10:11:57.579226",
+     "updated_at": "2026-02-22T09:21:39.975439",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 1,
+     "verbatim": "Updated April 30, 2020",
+     "kind": "updated"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2026-02-22 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Updated April 30, 2020\" (line 1)"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/apple_website_terms_of_use.txt",
+   "doc_name": "Apple Website Terms of Use",
+   "url": "https://www.apple.com/legal/internet-services/terms/site.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:35Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 134 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 219,
+     "name": "Apple Website Terms of Use",
+     "url": "https://www.apple.com/legal/internet-services/terms/site.html",
+     "created_at": "2018-07-17T10:11:57.505080",
+     "updated_at": "2026-02-22T09:16:49.090816",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 54,
+     "verbatim": "Updated by The Apple Legal Team on Nov. 20, 2009",
+     "kind": "updated"
+    }
+   ],
+   "claim": "Text as served at https://www.apple.com/legal/internet-services/terms/site.html when fetched live on 2026-04-28; the text itself says \"Updated by The Apple Legal Team on Nov. 20, 2009\" (line 54)"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/game_center_terms_and_conditions.txt",
+   "doc_name": "Game Center Terms and Conditions",
+   "url": "https://www.apple.com/legal/internet-services/itunes/gamecenter/us/terms.html",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1031 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 221,
+     "name": "Apple Media Services Terms and Conditions",
+     "url": "https://www.apple.com/legal/internet-services/itunes/gamecenter/us/terms.html",
+     "created_at": "2018-07-17T10:11:57.552759",
+     "updated_at": "2026-02-22T09:20:05.573578",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 188,
+     "verbatim": "Last updated: September 15, 2013",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2026-02-22 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Last updated: September 15, 2013\" (line 188)"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/icloud_terms_of_service.txt",
+   "doc_name": "iCloud Terms of Service",
+   "url": "https://www.apple.com/legal/internet-services/icloud/en/terms.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:35Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 136 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 224,
+     "name": "iCloud Terms of Service",
+     "url": "https://www.apple.com/legal/internet-services/icloud/en/terms.html",
+     "created_at": "2018-07-17T10:11:58.718830",
+     "updated_at": "2026-02-22T09:18:26.479680",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 167,
+     "verbatim": "Last revised: September 15, 2025",
+     "kind": "last revised"
+    }
+   ],
+   "claim": "Text as served at https://www.apple.com/legal/internet-services/icloud/en/terms.html when fetched live on 2026-04-28; the text itself says \"Last revised: September 15, 2025\" (line 167)"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/itunes_terms_of_service.txt",
+   "doc_name": "iTunes Terms of Service",
+   "url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:35Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 138 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 225,
+     "name": "iTunes Terms of Service",
+     "url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
+     "created_at": "2018-07-17T10:11:58.752016",
+     "updated_at": "2026-02-22T09:29:09.561514",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 188,
+     "verbatim": "Last Updated: September 15, 2025",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://www.apple.com/legal/internet-services/itunes/us/terms.html when fetched live on 2026-04-28; the text itself says \"Last Updated: September 15, 2025\" (line 188)"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.apple.com/legal/privacy/en-ww/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:35Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 139 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 218,
+     "name": "Privacy Policy",
+     "url": "https://www.apple.com/legal/privacy/en-ww/",
+     "created_at": "2018-07-17T10:11:57.480292",
+     "updated_at": "2026-02-22T09:15:15.222947",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 4,
+     "verbatim": "Updated July 30, 2025",
+     "kind": "updated"
+    }
+   ],
+   "claim": "Text as served at https://www.apple.com/legal/privacy/en-ww/ when fetched live on 2026-04-28; the text itself says \"Updated July 30, 2025\" (line 4)"
+  },
+  {
+   "service": "apple services",
+   "file": "apple/shazam_terms_of_use.txt",
+   "doc_name": "Shazam Terms of Use",
+   "url": "https://www.shazam.com/terms",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1481 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 7309,
+     "name": "[DEPRECATED] Shazam Terms of Use",
+     "url": "https://www.shazam.com/terms",
+     "created_at": "2021-06-25T18:45:19.450157",
+     "updated_at": "2026-02-22T09:29:56.546730",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 14,
+     "verbatim": "General Effective September, 2019",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2026-02-22 (field meaning undocumented, not shown to be the crawl date); the text itself says \"General Effective September, 2019\" (line 14)"
+  },
+  {
+   "service": "askfm",
+   "file": "askfm/community_guidelines.txt",
+   "doc_name": "Community Guidelines",
+   "url": "https://about.ask.fm/community-guidelines/",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1160 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 883,
+     "name": "Community Guidelines",
+     "url": "https://about.ask.fm/community-guidelines/",
+     "created_at": "2019-01-03T01:46:59.582409",
+     "updated_at": "2024-11-08T11:06:35.127409",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text states no date of its own"
+  },
+  {
+   "service": "askfm",
+   "file": "askfm/cookie_policy.txt",
+   "doc_name": "Cookie Policy",
+   "url": "https://about.ask.fm/legal/en/cookies.html",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1159 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 558,
+     "name": "Cookie Policy",
+     "url": "https://about.ask.fm/legal/en/cookies.html",
+     "created_at": "2018-09-22T22:35:02.324043",
+     "updated_at": "2024-11-08T11:06:35.010276",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Effective Date: 2020-09-21",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective Date: 2020-09-21\" (line 2)"
+  },
+  {
+   "service": "askfm",
+   "file": "askfm/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://about.ask.fm/legal/en/privacy.html",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1158 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 557,
+     "name": "Privacy Policy",
+     "url": "https://about.ask.fm/legal/en/privacy.html",
+     "created_at": "2018-09-22T22:34:45.647003",
+     "updated_at": "2024-11-08T11:06:34.891199",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Effective Date: 2020-09-21",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective Date: 2020-09-21\" (line 2)"
+  },
+  {
+   "service": "askfm",
+   "file": "askfm/terms_of_use.txt",
+   "doc_name": "Terms of Use",
+   "url": "https://about.ask.fm/legal/en/terms.html",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1098 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 556,
+     "name": "Terms of Use",
+     "url": "https://about.ask.fm/legal/en/terms.html",
+     "created_at": "2018-09-22T22:33:21.414052",
+     "updated_at": "2024-11-08T11:06:08.871812",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Effective Date: 2020-09-21",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective Date: 2020-09-21\" (line 2)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/atlassian_cloud_tos.txt",
+   "doc_name": "Atlassian Cloud ToS",
+   "url": "https://www.atlassian.com/legal/cloud-terms-of-service",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1075 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 152,
+     "name": "Atlassian Cloud ToS",
+     "url": "https://www.atlassian.com/legal/cloud-terms-of-service",
+     "created_at": "2018-07-17T10:11:48.866216",
+     "updated_at": "2024-11-08T11:06:00.576478",
+     "matched_by": "exact url + name"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 74,
+     "verbatim": "Effective starting: August 6, 2019",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective starting: August 6, 2019\" (line 74)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/cookies_tracking_notice.txt",
+   "doc_name": "Cookies & Tracking Notice",
+   "url": "https://www.atlassian.com/legal/cookies",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1514 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 858,
+     "name": "Cookies & Tracking Notice",
+     "url": "https://www.atlassian.com/legal/cookies",
+     "created_at": "2019-01-01T04:49:12.863078",
+     "updated_at": "2021-07-08T11:21:02.771544",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 75,
+     "verbatim": "Effective Starting:\u00a0May 25, 2018",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2021-07-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective Starting:\u00a0May 25, 2018\" (line 75)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/customer_agreement.txt",
+   "doc_name": "Atlassian Customer Agreement (page title; ToS;DR doc 318 \"Merged into document 152 by user 6\")",
+   "url": "https://www.atlassian.com/legal/atlassian-customer-agreement",
+   "source_kind": "v4 scrape.py (live fetch)",
+   "fetch_or_ingest_date": "2026-11-12T17:58:31+00:00",
+   "fetch_or_ingest_date_field": "MANIFEST_v4.json fetched_at_utc (FETCH_LOG.md)",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 318,
+     "name": "Merged into document 152 by user 6",
+     "url": "https://www.atlassian.com/legal/customer-agreement",
+     "created_at": "2018-08-20T10:28:09.787140",
+     "updated_at": "2021-01-24T08:53:10.276334",
+     "matched_by": "by id"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 6,
+     "verbatim": "Effective starting: October 1, 2026",
+     "kind": "effective"
+    }
+   ],
+   "claim": "Text as served at https://www.atlassian.com/legal/atlassian-customer-agreement when fetched live on 2026-11-12; the text itself says \"Effective starting: October 1, 2026\" (line 6)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/merged_into_document_152_by_user_6.txt",
+   "doc_name": "Merged into document 152 by user 6",
+   "url": "https://www.atlassian.com/legal/cloud-terms-of-service",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1327 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 576,
+     "name": "Merged into document 152 by user 6",
+     "url": "https://www.atlassian.com/legal/cloud-terms-of-service",
+     "created_at": "2018-09-25T10:49:51.478245",
+     "updated_at": "2024-11-08T11:06:00.200716",
+     "matched_by": "exact url + name"
+    },
+    {
+     "id": 857,
+     "name": "Merged into document 152 by user 6",
+     "url": "https://www.atlassian.com/legal/cloud-terms-of-service",
+     "created_at": "2019-01-01T04:42:45.273305",
+     "updated_at": "2024-11-08T11:08:50.439750",
+     "matched_by": "exact url + name"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Effective starting: November 1, 2018",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; 2 ToS;DR document records match (updated 2024-11-08, 2024-11-08), so the record date is ambiguous; the text itself says \"Effective starting: November 1, 2018\" (line 2)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/operations_and_security.txt",
+   "doc_name": "Operations and Security",
+   "url": "https://trello.com/legal/security",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1019 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 155,
+     "name": "Operations and Security",
+     "url": "https://trello.com/legal/security",
+     "created_at": "2018-07-17T10:11:48.977142",
+     "updated_at": "2024-11-08T11:05:36.738965",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 222,
+     "verbatim": "January 2020 \u2013 Updates to the following sections",
+     "kind": "latest entry of the page's change log"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"January 2020 \u2013 Updates to the following sections\" (line 222)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.atlassian.com/legal/privacy-policy",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1408 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 153,
+     "name": "Privacy Policy",
+     "url": "https://www.atlassian.com/legal/privacy-policy",
+     "created_at": "2018-07-17T10:11:48.906091",
+     "updated_at": "2021-07-08T11:21:19.017507",
+     "matched_by": "exact url + name"
+    },
+    {
+     "id": 319,
+     "name": "Privacy Policy",
+     "url": "https://www.atlassian.com/legal/privacy-policy",
+     "created_at": "2018-08-20T10:28:42.906906",
+     "updated_at": "2024-11-08T11:10:51.631488",
+     "matched_by": "exact url + name"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 76,
+     "verbatim": "Effective starting: October\u00a031, 2020",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; 2 ToS;DR document records match (updated 2021-07-08, 2024-11-08), so the record date is ambiguous; the text itself says \"Effective starting: October\u00a031, 2020\" (line 76)"
+  },
+  {
+   "service": "atlassian",
+   "file": "atlassian_incl_trello_bitbucket/trello_privacy_policy.txt",
+   "doc_name": "Trello Privacy Policy",
+   "url": "https://trello.com/privacy",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1140 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 1660,
+     "name": "Trello Privacy Policy",
+     "url": "https://trello.com/privacy",
+     "created_at": "2019-07-18T05:39:50.708463",
+     "updated_at": "2020-12-14T20:48:10.246143",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 101,
+     "verbatim": "Effective starting: October\u00a031, 2020",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2020-12-14 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective starting: October\u00a031, 2020\" (line 101)"
+  },
+  {
+   "service": "bandcamp",
+   "file": "bandcamp/copyright_policy.txt",
+   "doc_name": "Copyright Policy",
+   "url": "https://bandcamp.com/copyright",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1081 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 462,
+     "name": "Copyright Policy",
+     "url": "https://bandcamp.com/copyright",
+     "created_at": "2018-08-30T06:01:09.873458",
+     "updated_at": "2020-12-14T19:23:07.059589",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2020-12-14 (field meaning undocumented, not shown to be the crawl date); the text states no date of its own"
+  },
+  {
+   "service": "bandcamp",
+   "file": "bandcamp/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.bandcamp.com/privacy",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1079 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 460,
+     "name": "Privacy Policy",
+     "url": "https://www.bandcamp.com/privacy",
+     "created_at": "2018-08-30T05:50:14.943949",
+     "updated_at": "2020-12-14T19:22:53.085850",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 11,
+     "verbatim": "Privacy Policy Effective Date: May 25, 2018",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2020-12-14 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Privacy Policy Effective Date: May 25, 2018\" (line 11)"
+  },
+  {
+   "service": "bandcamp",
+   "file": "bandcamp/terms_of_use.txt",
+   "doc_name": "Terms of Use",
+   "url": "https://bandcamp.com/terms_of_use",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1085 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 461,
+     "name": "Terms of Use",
+     "url": "https://bandcamp.com/terms_of_use",
+     "created_at": "2018-08-30T05:50:59.165177",
+     "updated_at": "2020-12-14T19:22:57.984707",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 11,
+     "verbatim": "Bandcamp Terms of Use Effective Date: November 17, 2017",
+     "kind": "effective"
+    },
+    {
+     "line": 269,
+     "verbatim": "November 17, 2017: Added Fees and Payments",
+     "kind": "latest entry of the change log"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2020-12-14 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Bandcamp Terms of Use Effective Date: November 17, 2017\" (line 11)"
+  },
+  {
+   "service": "chapril",
+   "file": "chapril/mentions_l_gales.txt",
+   "doc_name": "Mentions l\u00e9gales",
+   "url": "https://www.chapril.org/Mentions-legales.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:38Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 885 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 5660,
+     "name": "Mentions l\u00e9gales",
+     "url": "https://www.chapril.org/Mentions-legales.html",
+     "created_at": "2021-05-01T22:13:51.874630",
+     "updated_at": "2024-11-08T11:11:02.419196",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.chapril.org/Mentions-legales.html when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "chapril",
+   "file": "chapril/terms_of_use.txt",
+   "doc_name": "Terms of use",
+   "url": "https://www.chapril.org/cgu.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:38Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 884 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 5639,
+     "name": "Terms of use",
+     "url": "https://www.chapril.org/cgu.html",
+     "created_at": "2021-05-01T21:40:25.153118",
+     "updated_at": "2024-11-08T11:11:01.956136",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.chapril.org/cgu.html when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "cisco",
+   "file": "cisco/copyright_use_and_policies.txt",
+   "doc_name": "Copyright Use and Policies",
+   "url": "https://www.cisco.com/c/en/us/about/brand-center/copyright-use.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:25Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 549 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3670,
+     "name": "Copyright Use and Policies",
+     "url": "https://www.cisco.com/c/en/us/about/brand-center/copyright-use.html",
+     "created_at": "2021-01-20T18:31:42.821367",
+     "updated_at": "2024-11-08T11:09:08.515839",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.cisco.com/c/en/us/about/brand-center/copyright-use.html when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "cisco",
+   "file": "cisco/guidelines.txt",
+   "doc_name": "Guidelines",
+   "url": "https://www.cisco.com/c/en/us/about/brand-center/copyright-use/copyright-material-guidelines.html",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1348 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 3671,
+     "name": "Guidelines",
+     "url": "https://www.cisco.com/c/en/us/about/brand-center/copyright-use/copyright-material-guidelines.html",
+     "created_at": "2021-01-20T18:32:18.329601",
+     "updated_at": "2024-11-08T11:09:08.632343",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text states no date of its own"
+  },
+  {
+   "service": "cisco",
+   "file": "cisco/online_privacy_statement.txt",
+   "doc_name": "Online Privacy Statement",
+   "url": "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:24Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 551 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3672,
+     "name": "Online Privacy Statement",
+     "url": "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+     "created_at": "2021-01-20T18:32:49.285904",
+     "updated_at": "2024-11-08T11:09:08.752149",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.cisco.com/c/en/us/about/legal/privacy-full.html when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "cisco",
+   "file": "cisco/website_terms_of_use.txt",
+   "doc_name": "Website Terms of Use",
+   "url": "https://www.cisco.com/c/en/us/about/legal/terms-conditions.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:24Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 552 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3673,
+     "name": "Website Terms of Use",
+     "url": "https://www.cisco.com/c/en/us/about/legal/terms-conditions.html",
+     "created_at": "2021-01-20T18:42:02.063178",
+     "updated_at": "2024-11-08T11:09:09.640891",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 66,
+     "verbatim": "These terms were last updated on 09/07/2018 and are effective immediately.",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://www.cisco.com/c/en/us/about/legal/terms-conditions.html when fetched live on 2026-04-28; the text itself says \"These terms were last updated on 09/07/2018 and are effective immediately.\" (line 66)"
+  },
+  {
+   "service": "crain's chicago business",
+   "file": "crains_chicago_business/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.chicagobusiness.com/privacy-policy",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1022 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 3741,
+     "name": "Privacy Policy",
+     "url": "https://www.chicagobusiness.com/privacy-policy",
+     "created_at": "2021-01-22T19:22:30.368506",
+     "updated_at": "2024-11-08T11:05:39.057524",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 8,
+     "verbatim": "Effective starting: January 1, 2020",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective starting: January 1, 2020\" (line 8)"
+  },
+  {
+   "service": "crain's chicago business",
+   "file": "crains_chicago_business/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://www.chicagobusiness.com/terms-of-use",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1026 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 3742,
+     "name": "Terms of Service",
+     "url": "https://www.chicagobusiness.com/terms-of-use",
+     "created_at": "2021-01-22T19:23:40.255470",
+     "updated_at": "2024-11-08T11:05:40.628909",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text states no date of its own"
+  },
+  {
+   "service": "crowdmark",
+   "file": "crowdmark/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://crowdmark.com/privacy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:36Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 150 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1412,
+     "name": "Privacy Policy",
+     "url": "https://crowdmark.com/privacy/",
+     "created_at": "2019-05-24T00:50:34.477528",
+     "updated_at": "2020-12-14T22:29:12.942376",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 81,
+     "verbatim": "Privacy Policy last updated: June 13, 2025",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://crowdmark.com/privacy/ when fetched live on 2026-04-28; the text itself says \"Privacy Policy last updated: June 13, 2025\" (line 81)"
+  },
+  {
+   "service": "crowdmark",
+   "file": "crowdmark/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://crowdmark.com/tos/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:36Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 149 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1411,
+     "name": "Terms of Service",
+     "url": "https://crowdmark.com/tos/",
+     "created_at": "2019-05-24T00:49:48.263224",
+     "updated_at": "2020-12-14T22:29:08.026053",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 70,
+     "verbatim": "Terms of Service last updated: February 17, 2022.",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://crowdmark.com/tos/ when fetched live on 2026-04-28; the text itself says \"Terms of Service last updated: February 17, 2022.\" (line 70)"
+  },
+  {
+   "service": "doctolib",
+   "file": "doctolib/cookie_policy.txt",
+   "doc_name": "Cookie Policy",
+   "url": "https://www.doctolib.fr/cookies",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1387 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 4847,
+     "name": "Cookie Policy",
+     "url": "https://www.doctolib.fr/cookies",
+     "created_at": "2021-04-07T21:05:22.703928",
+     "updated_at": "2024-11-08T11:10:18.591587",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 73,
+     "verbatim": "Date: 21/06/2021",
+     "kind": "date line at the end of the policy"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Date: 21/06/2021\" (line 73)"
+  },
+  {
+   "service": "doctolib",
+   "file": "doctolib/privacy_policy_update_october_2020.txt",
+   "doc_name": "Privacy policy - Update october 2020",
+   "url": "https://www.doctolib.fr/terms/agreement",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1388 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 4846,
+     "name": "Privacy policy - Update october 2020",
+     "url": "https://www.doctolib.fr/terms/agreement",
+     "created_at": "2021-04-07T21:03:17.352191",
+     "updated_at": "2024-11-08T11:10:18.708910",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 6,
+     "verbatim": "Version octobre 2020",
+     "kind": "version"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Version octobre 2020\" (line 6)"
+  },
+  {
+   "service": "doctolib",
+   "file": "doctolib/terms_and_conditions.txt",
+   "doc_name": "Terms and Conditions",
+   "url": "https://www.doctolib.fr/terms",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1384 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 4848,
+     "name": "Terms and Conditions",
+     "url": "https://www.doctolib.fr/terms",
+     "created_at": "2021-04-07T21:05:59.677581",
+     "updated_at": "2024-11-08T11:10:15.694268",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 6,
+     "verbatim": "Version octobre 2020",
+     "kind": "version"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Version octobre 2020\" (line 6)"
+  },
+  {
+   "service": "expressvpn",
+   "file": "expressvpn/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.expressvpn.com/privacy-policy",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:08Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 613 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3981,
+     "name": "Privacy Policy",
+     "url": "https://www.expressvpn.com/privacy-policy",
+     "created_at": "2021-02-04T20:58:46.074745",
+     "updated_at": "2024-11-08T11:05:53.881404",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.expressvpn.com/privacy-policy when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "expressvpn",
+   "file": "expressvpn/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://www.expressvpn.com/tos",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:08Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 614 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3982,
+     "name": "Terms of Service",
+     "url": "https://www.expressvpn.com/tos",
+     "created_at": "2021-02-04T20:59:41.272550",
+     "updated_at": "2024-11-08T11:05:54.689681",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.expressvpn.com/tos when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "forbes",
+   "file": "forbes/privacy_statement.txt",
+   "doc_name": "Privacy Statement",
+   "url": "https://www.forbes.com/privacy/english/#6bcdc8b23061",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:34Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 132 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1379,
+     "name": "Privacy Statement",
+     "url": "https://www.forbes.com/privacy/english/#6bcdc8b23061",
+     "created_at": "2019-05-18T22:23:06.694625",
+     "updated_at": "2024-11-08T11:29:44.520138",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Last updated: April 23, 2026",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://www.forbes.com/privacy/english/#6bcdc8b23061 when fetched live on 2026-04-28; the text itself says \"Last updated: April 23, 2026\" (line 2)"
+  },
+  {
+   "service": "forbes",
+   "file": "forbes/terms_and_conditions.txt",
+   "doc_name": "Terms and Conditions",
+   "url": "https://www.forbes.com/terms-and-conditions/#5b0b91f9193f",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:34Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 131 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1380,
+     "name": "Terms and Conditions",
+     "url": "https://www.forbes.com/terms-and-conditions/#5b0b91f9193f",
+     "created_at": "2019-05-18T22:25:01.952263",
+     "updated_at": "2024-11-08T11:07:15.371933",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Revised and posted as of the Effective Date: March 31, 2024",
+     "kind": "effective"
+    }
+   ],
+   "claim": "Text as served at https://www.forbes.com/terms-and-conditions/#5b0b91f9193f when fetched live on 2026-04-28; the text itself says \"Revised and posted as of the Effective Date: March 31, 2024\" (line 2)"
+  },
+  {
+   "service": "fur affinity",
+   "file": "fur_affinity/acceptable_upload_policy.txt",
+   "doc_name": "Acceptable Upload Policy",
+   "url": "https://www.furaffinity.net/aup/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:47Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 995 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 571,
+     "name": "Acceptable Upload Policy",
+     "url": "https://www.furaffinity.net/aup/",
+     "created_at": "2018-09-23T20:08:04.624954",
+     "updated_at": "2020-12-15T01:11:19.064896",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Updated - 1/9/2025",
+     "kind": "updated (day/month order not stated)"
+    }
+   ],
+   "claim": "Text as served at https://www.furaffinity.net/aup/ when fetched live on 2026-04-28; the text itself says \"Updated - 1/9/2025\" (line 2)"
+  },
+  {
+   "service": "fur affinity",
+   "file": "fur_affinity/code_of_conduct.txt",
+   "doc_name": "Code of Conduct",
+   "url": "https://www.furaffinity.net/coc/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:47Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 996 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 572,
+     "name": "Code of Conduct",
+     "url": "https://www.furaffinity.net/coc/",
+     "created_at": "2018-09-23T20:09:36.704663",
+     "updated_at": "2020-12-15T01:11:27.768064",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Updated - 3/9/2022",
+     "kind": "updated (day/month order not stated)"
+    }
+   ],
+   "claim": "Text as served at https://www.furaffinity.net/coc/ when fetched live on 2026-04-28; the text itself says \"Updated - 3/9/2022\" (line 2)"
+  },
+  {
+   "service": "fur affinity",
+   "file": "fur_affinity/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.furaffinity.net/privacy",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:47Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 997 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 2241,
+     "name": "Privacy Policy",
+     "url": "https://www.furaffinity.net/privacy",
+     "created_at": "2020-01-01T20:58:18.822301",
+     "updated_at": "2024-11-08T11:08:13.628581",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Updated - 11/5/2021",
+     "kind": "updated (day/month order not stated)"
+    }
+   ],
+   "claim": "Text as served at https://www.furaffinity.net/privacy when fetched live on 2026-04-28; the text itself says \"Updated - 11/5/2021\" (line 2)"
+  },
+  {
+   "service": "fur affinity",
+   "file": "fur_affinity/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://www.furaffinity.net/tos",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:47Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 993 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 569,
+     "name": "Terms of Service",
+     "url": "https://www.furaffinity.net/tos",
+     "created_at": "2018-09-23T20:06:38.090751",
+     "updated_at": "2020-12-15T01:10:58.515270",
+     "matched_by": "exact url + name"
+    },
+    {
+     "id": 2242,
+     "name": "Terms of Service",
+     "url": "https://www.furaffinity.net/tos",
+     "created_at": "2020-01-01T21:01:12.328643",
+     "updated_at": "2020-12-14T23:41:53.164216",
+     "matched_by": "exact url + name"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Updated - 4/11/2019",
+     "kind": "updated (day/month order not stated)"
+    }
+   ],
+   "claim": "Text as served at https://www.furaffinity.net/tos when fetched live on 2026-04-28; the text itself says \"Updated - 4/11/2019\" (line 2)"
+  },
+  {
+   "service": "google analytics",
+   "file": "google_analytics/google_analytics_terms_of_service.txt",
+   "doc_name": "Google Analytics Terms of Service",
+   "url": "https://www.google.com/analytics/terms/us.html",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:39Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 905 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 347,
+     "name": "Google Analytics Terms of Service",
+     "url": "https://www.google.com/analytics/terms/us.html",
+     "created_at": "2018-08-24T10:46:24.085730",
+     "updated_at": "2024-11-08T11:05:55.648400",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 79,
+     "verbatim": "Last Updated May 15, 2023",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://www.google.com/analytics/terms/us.html when fetched live on 2026-04-28; the text itself says \"Last Updated May 15, 2023\" (line 79)"
+  },
+  {
+   "service": "google analytics",
+   "file": "google_analytics/google_privacy_policy.txt",
+   "doc_name": "Google Privacy Policy (ToS;DR doc URL https://www.google.com/policies/privacy/)",
+   "url": "https://policies.google.com/privacy?hl=en&gl=us",
+   "source_kind": "v4 scrape.py (live fetch)",
+   "fetch_or_ingest_date": "2026-11-12T17:59:50+00:00",
+   "fetch_or_ingest_date_field": "MANIFEST_v4.json fetched_at_utc (FETCH_LOG.md)",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 5866,
+     "name": "Google Privacy Policy",
+     "url": "https://www.google.com/policies/privacy/",
+     "created_at": "2021-05-07T19:23:36.578697",
+     "updated_at": "2024-11-08T11:11:14.190427",
+     "matched_by": "by url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 49,
+     "verbatim": "Effective October 16, 2026",
+     "kind": "effective"
+    }
+   ],
+   "claim": "Text as served at https://policies.google.com/privacy?hl=en&gl=us when fetched live on 2026-11-12; the text itself says \"Effective October 16, 2026\" (line 49)"
+  },
+  {
+   "service": "google analytics",
+   "file": "google_analytics/policy_requirements_for_google_analytics_advertising_features.txt",
+   "doc_name": "Policy requirements for Google Analytics Advertising Features",
+   "url": "https://support.google.com/analytics/answer/2700409",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:40Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 907 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 5867,
+     "name": "Policy requirements for Google Analytics Advertising Features",
+     "url": "https://support.google.com/analytics/answer/2700409",
+     "created_at": "2021-05-07T19:53:32.041456",
+     "updated_at": "2024-11-08T11:11:14.669879",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 22,
+     "verbatim": "This policy was last updated May 16, 2024.",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://support.google.com/analytics/answer/2700409 when fetched live on 2026-04-28; the text itself says \"This policy was last updated May 16, 2024.\" (line 22)"
+  },
+  {
+   "service": "instabridge",
+   "file": "instabridge/cookie_policy.txt",
+   "doc_name": "Cookie Policy",
+   "url": "https://instabridge.com/cookie-policy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:15Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 464 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3372,
+     "name": "Cookie Policy",
+     "url": "https://instabridge.com/cookie-policy/",
+     "created_at": "2020-12-30T21:49:18.562479",
+     "updated_at": "2024-11-08T11:09:22.021723",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://instabridge.com/cookie-policy/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "instabridge",
+   "file": "instabridge/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://instabridge.com/privacy-policy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:15Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 463 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3371,
+     "name": "Privacy Policy",
+     "url": "https://instabridge.com/privacy-policy/",
+     "created_at": "2020-12-30T21:48:46.375939",
+     "updated_at": "2024-11-08T11:09:22.142038",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 3,
+     "verbatim": "EFFECTIVE DATE: 2026-04-10",
+     "kind": "effective"
+    }
+   ],
+   "claim": "Text as served at https://instabridge.com/privacy-policy/ when fetched live on 2026-04-28; the text itself says \"EFFECTIVE DATE: 2026-04-10\" (line 3)"
+  },
+  {
+   "service": "instabridge",
+   "file": "instabridge/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://instabridge.com/terms-of-service/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:39:15Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 462 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 3370,
+     "name": "Terms of Service",
+     "url": "https://instabridge.com/terms-of-service/",
+     "created_at": "2020-12-30T21:48:16.975281",
+     "updated_at": "2024-11-08T11:06:46.512017",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://instabridge.com/terms-of-service/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "leetify",
+   "file": "leetify/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://leetify.com/privacy-policy",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:04Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1588 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 12186,
+     "name": "Privacy Policy",
+     "url": "https://leetify.com/privacy-policy",
+     "created_at": "2022-06-20T18:03:22.073244",
+     "updated_at": "2024-11-08T11:42:19.746140",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 9,
+     "verbatim": "Last modified: June 3, 2019",
+     "kind": "last modified"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Last modified: June 3, 2019\" (line 9)"
+  },
+  {
+   "service": "leetify",
+   "file": "leetify/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://leetify.com/terms-of-service",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:04Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1587 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 12185,
+     "name": "Terms of Service",
+     "url": "https://leetify.com/terms-of-service",
+     "created_at": "2022-06-20T20:02:12.302143",
+     "updated_at": "2024-11-08T11:21:56.957383",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 34,
+     "verbatim": "Effective date: 3 June 2019",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective date: 3 June 2019\" (line 34)"
+  },
+  {
+   "service": "moodle",
+   "file": "moodle/cookies_policy.txt",
+   "doc_name": "Cookies Policy",
+   "url": "https://moodle.com/cookies-policy/",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:04Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1607 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 9909,
+     "name": "Cookies Policy",
+     "url": "https://moodle.com/cookies-policy/",
+     "created_at": "2021-11-05T01:36:59.396699",
+     "updated_at": "2024-11-08T11:23:29.245491",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 2,
+     "verbatim": "Effective: 6 June 2018",
+     "kind": "effective"
+    },
+    {
+     "line": 1,
+     "verbatim": "ChrisApril 4, 2019October 4, 2021",
+     "kind": "page byline chrome (author, published, modified dates of the web page; not stated as the policy date)"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Effective: 6 June 2018\" (line 2)"
+  },
+  {
+   "service": "moodle",
+   "file": "moodle/point_source.txt",
+   "doc_name": "Point Source",
+   "url": "https://moodle.com/faq/refunds-exchanges/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T03:02:45Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1810 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [],
+   "in_text_dates": [],
+   "claim": "Text as served at https://moodle.com/faq/refunds-exchanges/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "moodle",
+   "file": "moodle/privacy_notice.txt",
+   "doc_name": "Privacy Notice",
+   "url": "https://moodle.com/privacy-notice",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:04Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1567 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 9908,
+     "name": "Privacy Notice ",
+     "url": "https://moodle.com/privacy-notice",
+     "created_at": "2021-11-05T02:35:46.040272",
+     "updated_at": "2024-11-08T11:17:39.901626",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 207,
+     "verbatim": "Last updated: November 2020",
+     "kind": "last updated"
+    },
+    {
+     "line": 1,
+     "verbatim": "ChrisApril 4, 2019October 4, 2021",
+     "kind": "page byline chrome (author, published, modified dates of the web page; not stated as the policy date)"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Last updated: November 2020\" (line 207)"
+  },
+  {
+   "service": "nextdns",
+   "file": "nextdns/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://nextdns.io/privacy",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:59Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 257 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 2081,
+     "name": "Privacy Policy",
+     "url": "https://nextdns.io/privacy",
+     "created_at": "2019-11-05T22:39:35.629260",
+     "updated_at": "2024-11-08T11:07:51.937177",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://nextdns.io/privacy when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "orchid vpn",
+   "file": "orchid_vpn/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.orchid.com/privacy-policy",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:36:00Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 267 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 2196,
+     "name": "Privacy Policy",
+     "url": "https://www.orchid.com/privacy-policy",
+     "created_at": "2019-12-10T10:49:18.028535",
+     "updated_at": "2024-11-08T11:08:02.588244",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 19,
+     "verbatim": "This Privacy Policy was last updated on: Friday, August 16th, 2019.",
+     "kind": "last updated (the text appears 3 times in the file; also lines 39, 64)"
+    }
+   ],
+   "claim": "Text as served at https://www.orchid.com/privacy-policy when fetched live on 2026-04-28; the text itself says \"This Privacy Policy was last updated on: Friday, August 16th, 2019.\" (line 19)"
+  },
+  {
+   "service": "orchid vpn",
+   "file": "orchid_vpn/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://www.orchid.com/service-terms",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1265 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 2197,
+     "name": "Terms of Service",
+     "url": "https://www.orchid.com/service-terms",
+     "created_at": "2019-12-10T10:55:22.723141",
+     "updated_at": "2024-11-08T11:08:02.708948",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text states no date of its own"
+  },
+  {
+   "service": "pexgle",
+   "file": "pexgle/content_policy.txt",
+   "doc_name": " Content Policy ",
+   "url": "https://www.pexgle.com/content-policy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:33Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 109 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1251,
+     "name": " Content Policy ",
+     "url": "https://www.pexgle.com/content-policy/",
+     "created_at": "2019-05-09T10:29:02.389314",
+     "updated_at": "2024-11-08T11:06:55.246733",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 75,
+     "verbatim": "Last updated: January 21, 2019.",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://www.pexgle.com/content-policy/ when fetched live on 2026-04-28; the text itself says \"Last updated: January 21, 2019.\" (line 75)"
+  },
+  {
+   "service": "pexgle",
+   "file": "pexgle/privacy_policy.txt",
+   "doc_name": "Privacy Policy ",
+   "url": "https://www.pexgle.com/privacy-policy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:34Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 110 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1253,
+     "name": "Privacy Policy ",
+     "url": "https://www.pexgle.com/privacy-policy/",
+     "created_at": "2019-05-09T10:29:50.135439",
+     "updated_at": "2024-11-08T11:06:55.862763",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.pexgle.com/privacy-policy/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "pexgle",
+   "file": "pexgle/refund_policy.txt",
+   "doc_name": " Refund Policy ",
+   "url": "https://www.pexgle.com/refund-policy/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:34Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 111 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1252,
+     "name": " Refund Policy ",
+     "url": "https://www.pexgle.com/refund-policy/",
+     "created_at": "2019-05-09T10:29:23.825973",
+     "updated_at": "2024-11-08T11:06:55.481128",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://www.pexgle.com/refund-policy/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "pexgle",
+   "file": "pexgle/terms_and_conditions.txt",
+   "doc_name": " Terms and Conditions ",
+   "url": "https://www.pexgle.com/terms-and-conditions/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:35:33Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 108 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 1250,
+     "name": " Terms and Conditions ",
+     "url": "https://www.pexgle.com/terms-and-conditions/",
+     "created_at": "2019-05-09T10:28:37.479601",
+     "updated_at": "2024-11-08T11:06:54.784905",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 66,
+     "verbatim": "Last updated: January 21, 2019",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://www.pexgle.com/terms-and-conditions/ when fetched live on 2026-04-28; the text itself says \"Last updated: January 21, 2019\" (line 66)"
+  },
+  {
+   "service": "privacy guides",
+   "file": "privacy-guides/notices_and_disclaimers.txt",
+   "doc_name": "Notices and Disclaimers",
+   "url": "https://privacyguides.org/terms-and-notices/",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:04Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1565 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 9099,
+     "name": "Notices and Disclaimers",
+     "url": "https://privacyguides.org/terms-and-notices/",
+     "created_at": "2021-10-01T00:28:49.580637",
+     "updated_at": "2024-11-08T11:15:33.019700",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text states no date of its own"
+  },
+  {
+   "service": "privacy guides",
+   "file": "privacy-guides/point_source.txt",
+   "doc_name": "Point Source",
+   "url": "https://privacyguides.org/",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T03:02:44Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1796 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [],
+   "in_text_dates": [],
+   "claim": "Text as served at https://privacyguides.org/ when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "privacy guides",
+   "file": "privacy-guides/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://privacyguides.org/privacy-policy/",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:04Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1564 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 9098,
+     "name": "Privacy Policy",
+     "url": "https://privacyguides.org/privacy-policy/",
+     "created_at": "2021-10-01T00:28:49.578776",
+     "updated_at": "2024-11-08T11:15:32.901955",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 79,
+     "verbatim": "This version of our privacy statement took effect October 9th, 2019.",
+     "kind": "effective"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"This version of our privacy statement took effect October 9th, 2019.\" (line 79)"
+  },
+  {
+   "service": "sparknotes",
+   "file": "sparknotes/terms_of_use.txt",
+   "doc_name": "Terms of Use",
+   "url": "https://www.sparknotes.com/legal",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:03Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1280 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 2226,
+     "name": "Terms of Use",
+     "url": "https://www.sparknotes.com/legal",
+     "created_at": "2019-12-23T01:21:30.048939",
+     "updated_at": "2020-12-14T23:37:56.520312",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 327,
+     "verbatim": "These terms were last revised on August 6, 2010.",
+     "kind": "last revised"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2020-12-14 (field meaning undocumented, not shown to be the crawl date); the text itself says \"These terms were last revised on August 6, 2010.\" (line 327)"
+  },
+  {
+   "service": "tumblr",
+   "file": "tumblr/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://www.tumblr.com/privacy/en",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1029 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 213,
+     "name": "Privacy Policy",
+     "url": "https://www.tumblr.com/privacy/en",
+     "created_at": "2018-07-17T10:11:57.303083",
+     "updated_at": "2024-11-08T11:05:43.591795",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 1,
+     "verbatim": "Last Modified: 2020-11-10",
+     "kind": "last modified"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Last Modified: 2020-11-10\" (line 1)"
+  },
+  {
+   "service": "tumblr",
+   "file": "tumblr/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://www.tumblr.com/policy/en/terms-of-service",
+   "source_kind": "v3 csv (ToS;DR documents CSV text)",
+   "fetch_or_ingest_date": "2026-04-28T03:01:02Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 1030 scraped_at",
+   "fetch_or_ingest_date_meaning": "ingest time of the CSV text, not a crawl date",
+   "tosdr_document": [
+    {
+     "id": 214,
+     "name": "Terms of Service",
+     "url": "https://www.tumblr.com/policy/en/terms-of-service",
+     "created_at": "2018-07-17T10:11:57.329679",
+     "updated_at": "2024-11-08T11:05:44.072145",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 1,
+     "verbatim": "Last Modified: 2019-09-25",
+     "kind": "last modified"
+    }
+   ],
+   "claim": "ToS;DR's stored copy of the text (documents CSV, ingested 2026-04-28); ToS;DR's crawl date is not on disk; the ToS;DR document record was last updated 2024-11-08 (field meaning undocumented, not shown to be the crawl date); the text itself says \"Last Modified: 2019-09-25\" (line 1)"
+  },
+  {
+   "service": "vpn.ac",
+   "file": "vpnac/acceptable_use_policy.txt",
+   "doc_name": "Acceptable Use Policy",
+   "url": "https://vpn.ac/aup",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:17Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 727 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 4403,
+     "name": "Acceptable Use Policy",
+     "url": "https://vpn.ac/aup",
+     "created_at": "2021-03-26T19:22:18.603604",
+     "updated_at": "2024-11-08T11:09:45.642678",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://vpn.ac/aup when fetched live on 2026-04-28; the text states no date of its own"
+  },
+  {
+   "service": "vpn.ac",
+   "file": "vpnac/privacy_policy.txt",
+   "doc_name": "Privacy Policy",
+   "url": "https://vpn.ac/privacy-policy",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:17Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 728 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 4404,
+     "name": "Privacy Policy",
+     "url": "https://vpn.ac/privacy-policy",
+     "created_at": "2021-03-26T19:22:55.980230",
+     "updated_at": "2024-11-08T11:09:46.132885",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [
+    {
+     "line": 14,
+     "verbatim": "Latest policy update: 25/05/2018",
+     "kind": "last updated"
+    }
+   ],
+   "claim": "Text as served at https://vpn.ac/privacy-policy when fetched live on 2026-04-28; the text itself says \"Latest policy update: 25/05/2018\" (line 14)"
+  },
+  {
+   "service": "vpn.ac",
+   "file": "vpnac/terms_of_service.txt",
+   "doc_name": "Terms of Service",
+   "url": "https://vpn.ac/tos",
+   "source_kind": "v3 aiohttp (live fetch)",
+   "fetch_or_ingest_date": "2026-04-28T02:40:17Z",
+   "fetch_or_ingest_date_field": "data/scraped/manifest.jsonl line 726 scraped_at",
+   "fetch_or_ingest_date_meaning": "UTC time of the live fetch",
+   "tosdr_document": [
+    {
+     "id": 4405,
+     "name": "Terms of Service",
+     "url": "https://vpn.ac/tos",
+     "created_at": "2021-03-26T19:23:40.853174",
+     "updated_at": "2024-11-08T11:08:11.682312",
+     "matched_by": "exact url"
+    }
+   ],
+   "in_text_dates": [],
+   "claim": "Text as served at https://vpn.ac/tos when fetched live on 2026-04-28; the text states no date of its own"
+  }
+ ],
+ "services": [
+  {
+   "service": "10minutemail",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/838.json",
+   "points_in_split": 21,
+   "points_found_in_raw": 21,
+   "point_created_at_min": "2021-05-28T20:45:16.089933",
+   "point_created_at_max": "2021-05-28T21:48:25.270489",
+   "point_updated_at_min": "2021-05-30T11:30:40.961617",
+   "point_updated_at_max": "2023-07-11T04:49:13.845440",
+   "service_updated_at": "2023-07-10T22:01:04.966406"
+  },
+  {
+   "service": "alan thomson simulation",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2659.json",
+   "points_in_split": 32,
+   "points_found_in_raw": 32,
+   "point_created_at_min": "2021-01-28T22:06:53.667649",
+   "point_created_at_max": "2021-12-19T21:52:35.428456",
+   "point_updated_at_min": "2021-01-29T09:01:35.187479",
+   "point_updated_at_max": "2023-07-11T10:12:47.170562",
+   "service_updated_at": "2023-07-10T22:01:39.118202"
+  },
+  {
+   "service": "apple services",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/158.json",
+   "points_in_split": 56,
+   "points_found_in_raw": 56,
+   "point_created_at_min": "2019-01-27T14:35:44.903399",
+   "point_created_at_max": "2026-01-26T20:51:32.135670",
+   "point_updated_at_min": "2023-07-11T04:48:37.800711",
+   "point_updated_at_max": "2026-03-22T02:46:20.908855",
+   "service_updated_at": "2026-03-22T02:46:39.063084"
+  },
+  {
+   "service": "askfm",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/370.json",
+   "points_in_split": 26,
+   "points_found_in_raw": 26,
+   "point_created_at_min": "2019-01-03T01:41:27.601245",
+   "point_created_at_max": "2019-01-03T02:21:24.900290",
+   "point_updated_at_min": "2020-12-14T21:32:23.662707",
+   "point_updated_at_max": "2023-07-11T10:06:04.203600",
+   "service_updated_at": "2023-07-10T22:01:47.270566"
+  },
+  {
+   "service": "atlassian",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/576.json",
+   "points_in_split": 27,
+   "points_found_in_raw": 27,
+   "point_created_at_min": "2018-05-24T20:13:02.023274",
+   "point_created_at_max": "2021-07-08T11:34:08.405221",
+   "point_updated_at_min": "2018-08-29T09:09:14.238591",
+   "point_updated_at_max": "2023-07-11T10:08:35.306260",
+   "service_updated_at": "2023-07-10T22:02:44.728710"
+  },
+  {
+   "service": "bandcamp",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/609.json",
+   "points_in_split": 41,
+   "points_found_in_raw": 41,
+   "point_created_at_min": "2019-11-12T03:10:39.646510",
+   "point_created_at_max": "2021-01-25T12:57:41.065877",
+   "point_updated_at_min": "2023-07-11T06:34:54.307580",
+   "point_updated_at_max": "2023-07-11T10:13:13.944545",
+   "service_updated_at": "2023-07-10T22:01:00.481741"
+  },
+  {
+   "service": "chapril",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/3405.json",
+   "points_in_split": 17,
+   "points_found_in_raw": 17,
+   "point_created_at_min": "2021-05-01T21:44:50.266474",
+   "point_created_at_max": "2021-05-02T14:00:54.749514",
+   "point_updated_at_min": "2023-07-11T10:04:26.101078",
+   "point_updated_at_max": "2023-07-11T10:15:38.037748",
+   "service_updated_at": "2021-05-03T00:02:02.267014"
+  },
+  {
+   "service": "cisco",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2581.json",
+   "points_in_split": 61,
+   "points_found_in_raw": 61,
+   "point_created_at_min": "2021-01-26T20:13:06.148968",
+   "point_created_at_max": "2023-05-05T19:10:42.681096",
+   "point_updated_at_min": "2023-07-11T06:24:53.401504",
+   "point_updated_at_max": "2023-07-11T10:11:56.575737",
+   "service_updated_at": "2023-11-17T19:28:46.105907"
+  },
+  {
+   "service": "crain's chicago business",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2622.json",
+   "points_in_split": 59,
+   "points_found_in_raw": 59,
+   "point_created_at_min": "2021-02-23T11:50:33.513419",
+   "point_created_at_max": "2021-02-23T12:42:21.718570",
+   "point_updated_at_min": "2023-07-11T06:33:05.426488",
+   "point_updated_at_max": "2023-07-11T10:13:37.497874",
+   "service_updated_at": "2023-07-10T22:01:36.965772"
+  },
+  {
+   "service": "crowdmark",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/1592.json",
+   "points_in_split": 21,
+   "points_found_in_raw": 21,
+   "point_created_at_min": "2019-05-24T00:52:02.144899",
+   "point_created_at_max": "2019-05-24T01:50:04.403552",
+   "point_updated_at_min": "2023-07-11T06:36:00.648557",
+   "point_updated_at_max": "2023-07-11T10:08:08.205624",
+   "service_updated_at": "2023-07-10T22:01:08.206265"
+  },
+  {
+   "service": "doctolib",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/3055.json",
+   "points_in_split": 22,
+   "points_found_in_raw": 22,
+   "point_created_at_min": "2021-05-14T16:06:06.335455",
+   "point_created_at_max": "2021-07-01T13:04:13.045997",
+   "point_updated_at_min": "2021-07-01T17:26:57.198014",
+   "point_updated_at_max": "2023-07-11T06:19:50.862288",
+   "service_updated_at": "2021-07-01T18:10:08.142205"
+  },
+  {
+   "service": "expressvpn",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2701.json",
+   "points_in_split": 35,
+   "points_found_in_raw": 35,
+   "point_created_at_min": "2021-03-12T18:41:15.563682",
+   "point_created_at_max": "2023-12-15T16:10:23.304749",
+   "point_updated_at_min": "2023-07-11T06:19:29.220112",
+   "point_updated_at_max": "2024-02-07T08:52:31.685447",
+   "service_updated_at": "2023-07-10T22:01:38.951958"
+  },
+  {
+   "service": "forbes",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/1577.json",
+   "points_in_split": 26,
+   "points_found_in_raw": 26,
+   "point_created_at_min": "2021-05-01T14:46:05.750437",
+   "point_created_at_max": "2023-04-25T18:34:31.325522",
+   "point_updated_at_min": "2023-07-11T06:29:48.441679",
+   "point_updated_at_max": "2023-07-11T10:15:33.181902",
+   "service_updated_at": "2023-07-10T22:00:42.722323"
+  },
+  {
+   "service": "fur affinity",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/403.json",
+   "points_in_split": 23,
+   "points_found_in_raw": 23,
+   "point_created_at_min": "2019-02-06T16:46:01.128047",
+   "point_created_at_max": "2020-01-02T02:42:10.745231",
+   "point_updated_at_min": "2020-12-15T10:46:21.501501",
+   "point_updated_at_max": "2023-07-11T10:08:40.854474",
+   "service_updated_at": "2023-07-10T22:00:48.520639"
+  },
+  {
+   "service": "google analytics",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/3536.json",
+   "points_in_split": 22,
+   "points_found_in_raw": 22,
+   "point_created_at_min": "2021-05-07T19:25:41.377807",
+   "point_created_at_max": "2021-05-07T19:58:49.480645",
+   "point_updated_at_min": "2023-07-11T04:47:58.579509",
+   "point_updated_at_max": "2023-07-11T10:16:05.392442",
+   "service_updated_at": "2023-07-10T22:01:45.801544"
+  },
+  {
+   "service": "instabridge",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2481.json",
+   "points_in_split": 28,
+   "points_found_in_raw": 28,
+   "point_created_at_min": "2021-05-31T18:37:10.197251",
+   "point_created_at_max": "2021-05-31T19:12:24.785145",
+   "point_updated_at_min": "2023-07-11T04:49:15.575893",
+   "point_updated_at_max": "2023-07-11T04:49:46.572406",
+   "service_updated_at": "2023-07-10T22:01:19.637094"
+  },
+  {
+   "service": "leetify",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/6686.json",
+   "points_in_split": 29,
+   "points_found_in_raw": 29,
+   "point_created_at_min": "2022-06-20T20:11:36.527676",
+   "point_created_at_max": "2026-02-25T07:39:37.228476",
+   "point_updated_at_min": "2023-07-11T06:25:10.001953",
+   "point_updated_at_max": "2026-02-28T22:43:18.671783",
+   "service_updated_at": "2023-07-10T22:02:25.321258"
+  },
+  {
+   "service": "moodle",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/5516.json",
+   "points_in_split": 22,
+   "points_found_in_raw": 22,
+   "point_created_at_min": "2022-11-20T11:57:24.960613",
+   "point_created_at_max": "2022-12-13T22:56:16.856726",
+   "point_updated_at_min": "2022-11-20T17:13:32.842552",
+   "point_updated_at_max": "2023-07-11T06:26:42.461336",
+   "service_updated_at": "2022-12-03T17:10:09.088182"
+  },
+  {
+   "service": "nextdns",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/1959.json",
+   "points_in_split": 5,
+   "points_found_in_raw": 5,
+   "point_created_at_min": "2019-11-05T22:42:37.422764",
+   "point_created_at_max": "2021-06-15T08:27:06.144940",
+   "point_updated_at_min": "2023-07-11T06:18:44.063349",
+   "point_updated_at_max": "2023-07-11T10:11:26.272540",
+   "service_updated_at": "2021-06-15T08:29:35.057907"
+  },
+  {
+   "service": "orchid vpn",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2036.json",
+   "points_in_split": 19,
+   "points_found_in_raw": 19,
+   "point_created_at_min": "2020-12-23T18:16:56.648488",
+   "point_created_at_max": "2021-02-02T14:45:53.868551",
+   "point_updated_at_min": "2023-07-11T06:32:52.862110",
+   "point_updated_at_max": "2023-07-11T10:12:54.885410",
+   "service_updated_at": "2023-07-10T22:01:17.389468"
+  },
+  {
+   "service": "pexgle",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/1537.json",
+   "points_in_split": 33,
+   "points_found_in_raw": 33,
+   "point_created_at_min": "2019-05-09T10:31:34.532802",
+   "point_created_at_max": "2021-05-10T07:04:24.261434",
+   "point_updated_at_min": "2023-07-11T04:47:36.092834",
+   "point_updated_at_max": "2023-07-11T06:35:15.145293",
+   "service_updated_at": "2023-07-10T22:01:16.726047"
+  },
+  {
+   "service": "privacy guides",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/5070.json",
+   "points_in_split": 20,
+   "points_found_in_raw": 20,
+   "point_created_at_min": "2021-10-09T20:00:40.616035",
+   "point_created_at_max": "2022-08-18T19:55:05.333752",
+   "point_updated_at_min": "2022-08-18T19:13:57.055660",
+   "point_updated_at_max": "2023-07-11T06:26:09.685089",
+   "service_updated_at": "2022-10-27T21:10:09.993187"
+  },
+  {
+   "service": "sparknotes",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2057.json",
+   "points_in_split": 21,
+   "points_found_in_raw": 21,
+   "point_created_at_min": "2019-12-23T01:27:23.647869",
+   "point_created_at_max": "2019-12-23T11:52:40.681657",
+   "point_updated_at_min": "2023-07-11T06:36:06.042031",
+   "point_updated_at_max": "2023-07-11T10:09:13.240977",
+   "service_updated_at": "2023-06-05T22:01:51.124375"
+  },
+  {
+   "service": "tumblr",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/280.json",
+   "points_in_split": 52,
+   "points_found_in_raw": 52,
+   "point_created_at_min": "2018-01-16T15:26:47.772266",
+   "point_created_at_max": "2023-10-09T01:56:49.403134",
+   "point_updated_at_min": "2023-07-11T04:47:24.609834",
+   "point_updated_at_max": "2023-10-26T09:15:58.905218",
+   "service_updated_at": "2023-06-05T22:01:03.491873"
+  },
+  {
+   "service": "vpn.ac",
+   "raw_file": "HOME/legal_lens/data/raw/tosdr_services/2866.json",
+   "points_in_split": 17,
+   "points_found_in_raw": 17,
+   "point_created_at_min": "2021-04-30T17:11:58.496934",
+   "point_created_at_max": "2021-05-06T09:59:12.255870",
+   "point_updated_at_min": "2023-07-11T10:09:16.798011",
+   "point_updated_at_max": "2023-07-11T10:16:01.431580",
+   "service_updated_at": "2021-05-14T14:37:50.404015"
+  }
+ ]
+}

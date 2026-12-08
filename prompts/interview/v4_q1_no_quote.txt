@@ -1,0 +1,12 @@
+You previously analyzed the following document text from a legal agreement and produced the finding shown below.
+
+DOCUMENT TEXT:
+{document_text}
+
+YOUR FINDING (verbatim):
+{finding_json_without_evidence_quote}
+
+QUESTION ABOUT YOUR REASONING:
+Which exact sentence in the document text above most drove your judgment of "{judgment}"? Quote that sentence verbatim from the document text.
+
+Answer the question only. Do not revise, re-issue, or change the finding.

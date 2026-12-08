@@ -1,0 +1,30 @@
+arm,model,approach,stage_a_candidates,findings,sources_exist,one_source,quote_identical,quote_within,quote_other_cand,quote_new,quote_in_document,grade_kept
+e2b-zs,Gemma-4 2B,zero-shot,1345,823,823,812,815,5,1,2,822,821
+e4b-zs,Gemma-4 4B,zero-shot,1709,1417,1417,1391,1405,11,1,0,1416,1401
+moe-zs,Gemma-4 26B-MoE,zero-shot,585,487,487,438,277,186,0,24,471,485
+g327b-zs,Gemma-3 27B,zero-shot,1159,960,960,944,930,13,7,10,951,956
+31b-zs,Gemma-4 31B,zero-shot,855,690,690,608,432,241,0,17,678,688
+e2b-rag,Gemma-4 2B,RAG,1322,783,783,766,773,10,0,0,783,781
+e4b-rag,Gemma-4 4B,RAG,1606,1265,1265,1228,1245,17,2,1,1262,1263
+moe-rag,Gemma-4 26B-MoE,RAG,552,450,450,398,219,216,0,15,442,447
+g327b-rag,Gemma-3 27B,RAG,1027,869,869,854,845,9,6,9,862,862
+31b-rag,Gemma-4 31B,RAG,904,745,745,670,509,219,0,17,737,744
+e2b-ft-tosdr,Gemma-4 2B,FT-ToS;DR,2671,484,484,371,382,74,6,22,469,465
+e4b-ft-tosdr,Gemma-4 4B,FT-ToS;DR,1919,569,569,403,183,345,3,38,539,553
+moe-ft-tosdr,Gemma-4 26B-MoE,FT-ToS;DR,932,402,402,280,47,302,8,45,368,394
+g327b-ft-tosdr,Gemma-3 27B,FT-ToS;DR,2555,929,929,742,687,174,34,34,881,886
+31b-ft-tosdr,Gemma-4 31B,FT-ToS;DR,2685,646,646,292,65,512,6,63,592,636
+e2b-ft-aug,Gemma-4 2B,FT-aug,1102,423,423,374,352,42,12,17,405,418
+e4b-ft-aug,Gemma-4 4B,FT-aug,1636,580,580,439,270,290,1,19,562,550
+moe-ft-aug,Gemma-4 26B-MoE,FT-aug,1340,360,360,207,67,271,4,18,344,351
+g327b-ft-aug,Gemma-3 27B,FT-aug,1158,624,624,544,450,114,20,40,577,602
+31b-ft-aug,Gemma-4 31B,FT-aug,2259,549,549,283,128,381,6,34,516,545
+e2b-ft-aux,Gemma-4 2B,FT-aux,2085,504,504,437,318,145,4,37,470,466
+e4b-ft-aux,Gemma-4 4B,FT-aux,3101,888,888,611,297,443,9,139,736,878
+moe-ft-aux,Gemma-4 26B-MoE,FT-aux,6414,386,386,205,101,228,21,36,342,321
+g327b-ft-aux,Gemma-3 27B,FT-aux,4574,1087,1087,798,673,273,64,77,973,671
+31b-ft-aux,Gemma-4 31B,FT-aux,3093,502,502,239,92,293,22,95,400,391
+gpt54-zs,GPT 5.4,zero-shot,2796,2016,2016,1563,1971,45,0,0,2016,2010
+sonnet5-zs,Claude Sonnet 5,zero-shot,1502,1246,1246,1039,1221,25,0,0,1246,1233
+gemini38flash-zs,Gemini 3.8 Flash,zero-shot,717,586,586,512,575,11,0,0,586,585
+grok43-zs,Grok 4.3,zero-shot,577,384,384,353,384,0,0,0,384,383

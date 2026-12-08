@@ -1,0 +1,24 @@
+# v4 hosted arm. Written by hand from configs/v4/frontier_models.json.
+#
+# Same model and decoding settings as configs/models/api_claude_sonnet5.yaml (v3), with
+# four v4 differences: the key is read from ANTHROPIC_V4_API_KEY, calls are throttled
+# client-side to 45,000 input+output tokens per minute, the retry count is explicit,
+# and the client timeout is explicit so a large output cap is accepted.
+# max_tokens is a fallback; generation.stage_a_max_tokens in the run config overrides it.
+name: claude-sonnet-5
+provider: anthropic
+api_key_env: ANTHROPIC_V4_API_KEY
+max_context_tokens: 200000
+prompt_overhead_tokens: 500
+max_input_tokens: 8192
+max_tokens: 4096
+batch_size: 32
+max_concurrent: 8
+reasoning: false
+accepts_temperature: false
+thinking: disabled
+tokens_per_minute: 45000
+max_retries: 6
+# Without an explicit timeout the anthropic SDK refuses non-streaming calls with
+# max_tokens above about 21,333 ("Streaming is required ...").
+timeout_s: 1800

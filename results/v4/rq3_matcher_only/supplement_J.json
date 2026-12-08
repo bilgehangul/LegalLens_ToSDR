@@ -1,0 +1,1153 @@
+{
+  "layer": 31,
+  "n_sentences": 12333,
+  "matched_group_definition": "matcher rule v2.3 matches a finding to the point",
+  "counts": {
+    "point_missed_not_quoted": 174,
+    "point_matched": 123,
+    "point_missed_quoted_at_stage_a": 20
+  },
+  "n_random_unreported_sentences": 10564,
+  "n_reported_sentences": 1523,
+  "selection_auc_quoted_vs_not": {
+    "hidden_state_L31": 0.8867392672733082,
+    "bag_of_words": 0.6765795336301362,
+    "sentence_embedding": 0.6360588110297644,
+    "length_plus_position": 0.6572537899853479
+  },
+  "rule": {
+    "hidden_state_L31": {
+      "noticed_rate_reported": 0.7997373604727511,
+      "noticed_rate_random_unreported": {
+        "n": 10564,
+        "n_services": 25,
+        "mean": 0.18165467625899281,
+        "ci95": [
+          0.148313499952016,
+          0.23200557164734245
+        ]
+      },
+      "point_missed_not_quoted": {
+        "n": 174,
+        "n_services": 25,
+        "mean": 0.4942528735632184,
+        "ci95": [
+          0.3807513550779764,
+          0.6519106957424712
+        ]
+      },
+      "point_missed_not_quoted_minus_random_unreported": {
+        "a_mean": 0.4942528735632184,
+        "b_mean": 0.18165467625899281,
+        "n_a": 174,
+        "n_b": 10564,
+        "diff": 0.31259819730422556,
+        "ci95": [
+          0.19767610252214543,
+          0.466744109461186
+        ]
+      },
+      "point_matched": {
+        "n": 123,
+        "n_services": 23,
+        "mean": 0.8861788617886179,
+        "ci95": [
+          0.7916666666666666,
+          0.9452081549657534
+        ]
+      },
+      "point_matched_minus_random_unreported": {
+        "a_mean": 0.8861788617886179,
+        "b_mean": 0.18165467625899281,
+        "n_a": 123,
+        "n_b": 10564,
+        "diff": 0.7045241855296251,
+        "ci95": [
+          0.628039447699677,
+          0.7556239889768772
+        ]
+      },
+      "point_missed_quoted_at_stage_a": {
+        "n": 20,
+        "n_services": 14,
+        "mean": 0.9,
+        "ci95": [
+          0.6842105263157895,
+          1.0
+        ]
+      },
+      "point_missed_quoted_at_stage_a_minus_random_unreported": {
+        "a_mean": 0.9,
+        "b_mean": 0.18165467625899281,
+        "n_a": 20,
+        "n_b": 10564,
+        "diff": 0.7183453237410072,
+        "ci95": [
+          0.5020529773838964,
+          0.8452401190322133
+        ]
+      }
+    },
+    "bag_of_words": {
+      "noticed_rate_reported": 0.8003939592908733,
+      "noticed_rate_random_unreported": {
+        "n": 10564,
+        "n_services": 25,
+        "mean": 0.5660734570238546,
+        "ci95": [
+          0.5253158168275042,
+          0.6209302350179313
+        ]
+      },
+      "point_missed_not_quoted": {
+        "n": 174,
+        "n_services": 25,
+        "mean": 0.7701149425287356,
+        "ci95": [
+          0.7346907281431091,
+          0.8102249415581317
+        ]
+      },
+      "point_missed_not_quoted_minus_random_unreported": {
+        "a_mean": 0.7701149425287356,
+        "b_mean": 0.5660734570238546,
+        "n_a": 174,
+        "n_b": 10564,
+        "diff": 0.204041485504881,
+        "ci95": [
+          0.14496984216204967,
+          0.2573537775080962
+        ]
+      },
+      "point_matched": {
+        "n": 123,
+        "n_services": 23,
+        "mean": 0.943089430894309,
+        "ci95": [
+          0.9081482593037215,
+          0.9752066115702479
+        ]
+      },
+      "point_matched_minus_random_unreported": {
+        "a_mean": 0.943089430894309,
+        "b_mean": 0.5660734570238546,
+        "n_a": 123,
+        "n_b": 10564,
+        "diff": 0.3770159738704544,
+        "ci95": [
+          0.3099287519973587,
+          0.43210016814363533
+        ]
+      },
+      "point_missed_quoted_at_stage_a": {
+        "n": 20,
+        "n_services": 14,
+        "mean": 0.9,
+        "ci95": [
+          0.7220238095238095,
+          1.0
+        ]
+      },
+      "point_missed_quoted_at_stage_a_minus_random_unreported": {
+        "a_mean": 0.9,
+        "b_mean": 0.5660734570238546,
+        "n_a": 20,
+        "n_b": 10564,
+        "diff": 0.33392654297614544,
+        "ci95": [
+          0.15250121438748396,
+          0.459382791979163
+        ]
+      }
+    },
+    "sentence_embedding": {
+      "noticed_rate_reported": 0.7997373604727511,
+      "noticed_rate_random_unreported": {
+        "n": 10564,
+        "n_services": 25,
+        "mean": 0.6166224914804999,
+        "ci95": [
+          0.5744488440630202,
+          0.6740696069828253
+        ]
+      },
+      "point_missed_not_quoted": {
+        "n": 174,
+        "n_services": 25,
+        "mean": 0.8390804597701149,
+        "ci95": [
+          0.7727194357366771,
+          0.8928619174942705
+        ]
+      },
+      "point_missed_not_quoted_minus_random_unreported": {
+        "a_mean": 0.8390804597701149,
+        "b_mean": 0.6166224914804999,
+        "n_a": 174,
+        "n_b": 10564,
+        "diff": 0.22245796828961506,
+        "ci95": [
+          0.1421262872017003,
+          0.28082547223233545
+        ]
+      },
+      "point_matched": {
+        "n": 123,
+        "n_services": 23,
+        "mean": 0.926829268292683,
+        "ci95": [
+          0.8954076367389061,
+          0.9611650485436893
+        ]
+      },
+      "point_matched_minus_random_unreported": {
+        "a_mean": 0.926829268292683,
+        "b_mean": 0.6166224914804999,
+        "n_a": 123,
+        "n_b": 10564,
+        "diff": 0.3102067768121831,
+        "ci95": [
+          0.24401554271046602,
+          0.3613216453597243
+        ]
+      },
+      "point_missed_quoted_at_stage_a": {
+        "n": 20,
+        "n_services": 14,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "point_missed_quoted_at_stage_a_minus_random_unreported": {
+        "a_mean": 1.0,
+        "b_mean": 0.6166224914804999,
+        "n_a": 20,
+        "n_b": 10564,
+        "diff": 0.38337750851950014,
+        "ci95": [
+          0.3259303930171747,
+          0.4255511559369798
+        ]
+      }
+    },
+    "length_plus_position": {
+      "noticed_rate_reported": 0.7997373604727511,
+      "noticed_rate_random_unreported": {
+        "n": 10564,
+        "n_services": 25,
+        "mean": 0.6087656190836804,
+        "ci95": [
+          0.5655918330927602,
+          0.6428867261787659
+        ]
+      },
+      "point_missed_not_quoted": {
+        "n": 174,
+        "n_services": 25,
+        "mean": 0.764367816091954,
+        "ci95": [
+          0.709244691513414,
+          0.8309925176056338
+        ]
+      },
+      "point_missed_not_quoted_minus_random_unreported": {
+        "a_mean": 0.764367816091954,
+        "b_mean": 0.6087656190836804,
+        "n_a": 174,
+        "n_b": 10564,
+        "diff": 0.1556021970082736,
+        "ci95": [
+          0.09769301255683209,
+          0.2392595094146793
+        ]
+      },
+      "point_matched": {
+        "n": 123,
+        "n_services": 23,
+        "mean": 0.8292682926829268,
+        "ci95": [
+          0.7383121940364931,
+          0.9081704512791031
+        ]
+      },
+      "point_matched_minus_random_unreported": {
+        "a_mean": 0.8292682926829268,
+        "b_mean": 0.6087656190836804,
+        "n_a": 123,
+        "n_b": 10564,
+        "diff": 0.22050267359924636,
+        "ci95": [
+          0.11893817168153005,
+          0.3146761887043068
+        ]
+      },
+      "point_missed_quoted_at_stage_a": {
+        "n": 20,
+        "n_services": 14,
+        "mean": 0.85,
+        "ci95": [
+          0.6875,
+          1.0
+        ]
+      },
+      "point_missed_quoted_at_stage_a_minus_random_unreported": {
+        "a_mean": 0.85,
+        "b_mean": 0.6087656190836804,
+        "n_a": 20,
+        "n_b": 10564,
+        "diff": 0.24123438091631955,
+        "ci95": [
+          0.06521124261246686,
+          0.38776033926929876
+        ]
+      }
+    }
+  },
+  "point_vs_random_unreported_auc": {
+    "hidden_state_L31": {
+      "n": 10738,
+      "positives": 174,
+      "auc": 0.7442327444759256,
+      "ci95": [
+        0.6892060020676126,
+        0.8001211299713112
+      ]
+    },
+    "bag_of_words": {
+      "n": 10738,
+      "positives": 174,
+      "auc": 0.6394317395448432,
+      "ci95": [
+        0.6009833665743952,
+        0.6746904419904857
+      ]
+    },
+    "sentence_embedding": {
+      "n": 10738,
+      "positives": 174,
+      "auc": 0.6835362018914813,
+      "ci95": [
+        0.6391303607374569,
+        0.7206285970633516
+      ]
+    },
+    "length_plus_position": {
+      "n": 10738,
+      "positives": 174,
+      "auc": 0.6051646885758181,
+      "ci95": [
+        0.5573375520909445,
+        0.66780094141137
+      ]
+    }
+  },
+  "point_vs_random_unreported_auc_hidden_minus": {
+    "bag_of_words": {
+      "diff": 0.10480100493108235,
+      "ci95": [
+        0.05773616057487782,
+        0.15753758312956445
+      ],
+      "n_bootstrap": 500
+    },
+    "sentence_embedding": {
+      "diff": 0.060696542584444235,
+      "ci95": [
+        -0.005052945506305188,
+        0.12535093022205407
+      ],
+      "n_bootstrap": 500
+    },
+    "length_plus_position": {
+      "diff": 0.1390680559001075,
+      "ci95": [
+        0.061160172764961614,
+        0.206126632681821
+      ],
+      "n_bootstrap": 500
+    }
+  },
+  "n_missed_points_on_one_sentence": 151,
+  "point_vs_random_unreported_auc_one_sentence_points": {
+    "hidden_state_L31": {
+      "n": 10715,
+      "positives": 151,
+      "auc": 0.7325905048007603,
+      "ci95": [
+        0.6711433751428533,
+        0.7952321257283215
+      ]
+    },
+    "bag_of_words": {
+      "n": 10715,
+      "positives": 151,
+      "auc": 0.6187203948935658,
+      "ci95": [
+        0.5739413350662067,
+        0.6574662995470139
+      ]
+    },
+    "sentence_embedding": {
+      "n": 10715,
+      "positives": 151,
+      "auc": 0.6644097409419972,
+      "ci95": [
+        0.6149682999934825,
+        0.7007965181051954
+      ]
+    },
+    "length_plus_position": {
+      "n": 10715,
+      "positives": 151,
+      "auc": 0.6218658394998884,
+      "ci95": [
+        0.5731849248419121,
+        0.6851574302271726
+      ]
+    }
+  },
+  "missed_noticed_hidden_minus_bag_of_words": {
+    "n": 174,
+    "n_services": 25,
+    "mean": -0.27586206896551724,
+    "ci95": [
+      -0.3834989619588447,
+      -0.12094354838709691
+    ]
+  },
+  "excess_over_random_hidden_minus_bag_of_words_ci95": [
+    0.006350517444510039,
+    0.25427148461521515
+  ],
+  "grade_probe_at_point_sentences": {
+    "note": "AUC of the adverse score at the point's sentence against the point's ToS;DR grade (bad or blocker against good or neutral); the probe and the bag-of-words control are trained on quote-anchored candidate quotes of the other folds' services",
+    "n_training_candidates": 391,
+    "point_missed_not_quoted": {
+      "hidden_state_L31": {
+        "n": 174,
+        "positives": 38,
+        "auc": 0.8390092879256966,
+        "ci95": [
+          0.7818745363651024,
+          0.9089985698771776
+        ]
+      },
+      "bag_of_words": {
+        "n": 174,
+        "positives": 38,
+        "auc": 0.7952786377708978,
+        "ci95": [
+          0.7085723033326525,
+          0.8688383889401986
+        ]
+      },
+      "hidden_minus_bag_of_words_ci95": [
+        -0.021311254202028094,
+        0.12937353420379075
+      ]
+    },
+    "point_matched": {
+      "hidden_state_L31": {
+        "n": 123,
+        "positives": 39,
+        "auc": 0.811050061050061,
+        "ci95": [
+          0.7110811442809533,
+          0.9136776254816837
+        ]
+      },
+      "bag_of_words": {
+        "n": 123,
+        "positives": 39,
+        "auc": 0.7796092796092796,
+        "ci95": [
+          0.6753311835650861,
+          0.8879658984806043
+        ]
+      },
+      "hidden_minus_bag_of_words_ci95": [
+        -0.021827128333152434,
+        0.08560995184590685
+      ]
+    },
+    "point_missed_quoted_at_stage_a": {
+      "hidden_state_L31": {
+        "n": 20,
+        "positives": 6,
+        "auc": 0.7321428571428571,
+        "ci95": [
+          0.3093864468864469,
+          0.9743687859759288
+        ]
+      },
+      "bag_of_words": {
+        "n": 20,
+        "positives": 6,
+        "auc": 0.8273809523809523,
+        "ci95": [
+          0.512794237012987,
+          1.0
+        ]
+      },
+      "hidden_minus_bag_of_words_ci95": [
+        -0.3125,
+        0.07845717234262119
+      ]
+    }
+  },
+  "g_features_at_sentences": {
+    "note": "features selected by grade-slot attribution on training services (G_selection_main.json); each sentence uses the list of the fold that holds its service out; a point with several sentences takes the maximum",
+    "layers": {
+      "16": {
+        "k8_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 0.32266666666666666,
+            "ci95": [
+              0.2841498364726011,
+              0.3548825779801897
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 0.3434011818778726,
+            "ci95": [
+              0.25483458049746815,
+              0.43222432884279893
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 0.3160919540229885,
+            "ci95": [
+              0.14969371601624337,
+              0.5028633540372671
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 0.3160919540229885,
+            "b_mean": 0.32266666666666666,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": -0.006574712643678149,
+            "ci95": [
+              -0.1816300356397873,
+              0.1800938683193433
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 0.3902439024390244,
+            "ci95": [
+              0.22854679802955666,
+              0.5700973198424345
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 0.3902439024390244,
+            "b_mean": 0.32266666666666666,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 0.06757723577235775,
+            "ci95": [
+              -0.09631361825579064,
+              0.2469377653156556
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 0.0,
+            "b_mean": 0.32266666666666666,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": -0.32266666666666666,
+            "ci95": [
+              -0.35488257798018974,
+              -0.2841498364726011
+            ]
+          }
+        },
+        "k32_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 3.4616666666666664,
+            "ci95": [
+              3.1383570118529467,
+              3.6917671938602443
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 2.999343401181878,
+            "ci95": [
+              2.6940402821313696,
+              3.3529165363710014
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 3.735632183908046,
+            "ci95": [
+              3.0819295270397586,
+              4.305315880039331
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 3.735632183908046,
+            "b_mean": 3.4616666666666664,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 0.2739655172413795,
+            "ci95": [
+              -0.37600728516667925,
+              0.8643015112206233
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 3.5772357723577235,
+            "ci95": [
+              3.1058562618595826,
+              4.0721700352685835
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 3.5772357723577235,
+            "b_mean": 3.4616666666666664,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 0.11556910569105705,
+            "ci95": [
+              -0.36459048775545616,
+              0.6077866917701129
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 3.3,
+            "ci95": [
+              2.470187165775401,
+              4.111111111111111
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 3.3,
+            "b_mean": 3.4616666666666664,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": -0.16166666666666663,
+            "ci95": [
+              -1.0342317607645362,
+              0.7158599962887665
+            ]
+          }
+        }
+      },
+      "31": {
+        "k8_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 0.9873333333333333,
+            "ci95": [
+              0.9019766218417438,
+              1.0823450366254104
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 1.3204202232435982,
+            "ci95": [
+              1.2083467758830184,
+              1.423210007054359
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 1.3735632183908046,
+            "ci95": [
+              1.1412394717687429,
+              1.6428726708074533
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 1.3735632183908046,
+            "b_mean": 0.9873333333333333,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 0.38622988505747136,
+            "ci95": [
+              0.18336644694362145,
+              0.6140765949802611
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 1.6585365853658536,
+            "ci95": [
+              1.4,
+              1.8914296788482836
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 1.6585365853658536,
+            "b_mean": 0.9873333333333333,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 0.6712032520325203,
+            "ci95": [
+              0.41324140947873755,
+              0.8973280222449853
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 1.9,
+            "ci95": [
+              1.5767857142857142,
+              2.3333333333333335
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 1.9,
+            "b_mean": 0.9873333333333333,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": 0.9126666666666666,
+            "ci95": [
+              0.5943839437123012,
+              1.3351278738874746
+            ]
+          }
+        },
+        "k32_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 2.9963333333333333,
+            "ci95": [
+              2.825396262635307,
+              3.2238905468348085
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 4.200262639527248,
+            "ci95": [
+              3.9571350595417374,
+              4.468987958920776
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 4.160919540229885,
+            "ci95": [
+              3.5337240159221586,
+              4.8591604313380286
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 4.160919540229885,
+            "b_mean": 2.9963333333333333,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 1.1645862068965513,
+            "ci95": [
+              0.5665363677659647,
+              1.8232701829679063
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 5.528455284552845,
+            "ci95": [
+              4.924529569892473,
+              6.101856575963719
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 5.528455284552845,
+            "b_mean": 2.9963333333333333,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 2.532121951219512,
+            "ci95": [
+              1.8659647336739635,
+              3.1130235383999443
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 6.7,
+            "ci95": [
+              5.479904761904763,
+              8.316228070175436
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 6.7,
+            "b_mean": 2.9963333333333333,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": 3.703666666666667,
+            "ci95": [
+              2.4399375543355966,
+              5.40275140368657
+            ]
+          }
+        }
+      },
+      "40": {
+        "k8_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 1.2116666666666667,
+            "ci95": [
+              1.0695219149378312,
+              1.32126193843253
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 1.2403151674326987,
+            "ci95": [
+              1.1328240108508973,
+              1.3458774551782438
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 1.4540229885057472,
+            "ci95": [
+              1.2486384783798576,
+              1.6729654088050314
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 1.4540229885057472,
+            "b_mean": 1.2116666666666667,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 0.2423563218390805,
+            "ci95": [
+              0.02977315617600333,
+              0.4668603352103127
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 1.5284552845528456,
+            "ci95": [
+              1.3243180680680682,
+              1.7468538773503748
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 1.5284552845528456,
+            "b_mean": 1.2116666666666667,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 0.31678861788617896,
+            "ci95": [
+              0.08264998448825692,
+              0.578163439574197
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 1.5,
+            "ci95": [
+              1.0952380952380953,
+              1.8501785714285706
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 1.5,
+            "b_mean": 1.2116666666666667,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": 0.28833333333333333,
+            "ci95": [
+              -0.16542585276115995,
+              0.6463151974869916
+            ]
+          }
+        },
+        "k32_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 4.554,
+            "ci95": [
+              4.197612247532375,
+              4.847469727846953
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 4.958634274458306,
+            "ci95": [
+              4.651699616759522,
+              5.309269379033996
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 5.431034482758621,
+            "ci95": [
+              4.7390384172992865,
+              6.242812072541146
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 5.431034482758621,
+            "b_mean": 4.554,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 0.8770344827586207,
+            "ci95": [
+              0.18683809323442904,
+              1.671732653986321
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 6.08130081300813,
+            "ci95": [
+              5.455848930481284,
+              6.673310643564356
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 6.08130081300813,
+            "b_mean": 4.554,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 1.5273008130081296,
+            "ci95": [
+              0.8206759122540722,
+              2.2476399000996614
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 6.85,
+            "ci95": [
+              5.833333333333333,
+              8.105263157894736
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 6.85,
+            "b_mean": 4.554,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": 2.2959999999999994,
+            "ci95": [
+              1.1960834741036819,
+              3.678432063561209
+            ]
+          }
+        }
+      },
+      "53": {
+        "k8_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 1.0153333333333334,
+            "ci95": [
+              0.9101090123439414,
+              1.1239008101445327
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 1.2390019697964543,
+            "ci95": [
+              1.1253880982540687,
+              1.3616100948284844
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 1.2241379310344827,
+            "ci95": [
+              1.0570967741935484,
+              1.4522755285863278
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 1.2241379310344827,
+            "b_mean": 1.0153333333333334,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 0.20880459770114923,
+            "ci95": [
+              0.021097191644297526,
+              0.4405195139300822
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 1.3495934959349594,
+            "ci95": [
+              1.1538167938931296,
+              1.5508920606601246
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 1.3495934959349594,
+            "b_mean": 1.0153333333333334,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 0.33426016260162594,
+            "ci95": [
+              0.12807730650330634,
+              0.5508849781972733
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 1.5,
+            "ci95": [
+              1.1333333333333333,
+              1.8751249999999993
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 1.5,
+            "b_mean": 1.0153333333333334,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": 0.4846666666666666,
+            "ci95": [
+              0.0874235469247008,
+              0.867931348986351
+            ]
+          }
+        },
+        "k32_mean_number_of_selected_features_active": {
+          "random_unreported": {
+            "n": 3000,
+            "n_services": 24,
+            "mean": 4.0953333333333335,
+            "ci95": [
+              3.8092166844180326,
+              4.388022363546883
+            ]
+          },
+          "reported": {
+            "n": 1523,
+            "n_services": 25,
+            "mean": 4.8456992777413,
+            "ci95": [
+              4.47523519665183,
+              5.246918665276329
+            ]
+          },
+          "point_missed_not_quoted": {
+            "n": 174,
+            "n_services": 25,
+            "mean": 5.327586206896552,
+            "ci95": [
+              4.563179026924893,
+              6.140413533834587
+            ]
+          },
+          "point_missed_not_quoted_minus_random_unreported": {
+            "a_mean": 5.327586206896552,
+            "b_mean": 4.0953333333333335,
+            "n_a": 174,
+            "n_b": 3000,
+            "diff": 1.232252873563218,
+            "ci95": [
+              0.48558245089436247,
+              2.0529128914515633
+            ]
+          },
+          "point_matched": {
+            "n": 123,
+            "n_services": 23,
+            "mean": 6.284552845528455,
+            "ci95": [
+              5.4900131118881115,
+              7.041125683060109
+            ]
+          },
+          "point_matched_minus_random_unreported": {
+            "a_mean": 6.284552845528455,
+            "b_mean": 4.0953333333333335,
+            "n_a": 123,
+            "n_b": 3000,
+            "diff": 2.1892195121951215,
+            "ci95": [
+              1.4037640664211646,
+              2.960946710870441
+            ]
+          },
+          "point_missed_quoted_at_stage_a": {
+            "n": 20,
+            "n_services": 14,
+            "mean": 6.95,
+            "ci95": [
+              5.611050724637681,
+              8.294117647058824
+            ]
+          },
+          "point_missed_quoted_at_stage_a_minus_random_unreported": {
+            "a_mean": 6.95,
+            "b_mean": 4.0953333333333335,
+            "n_a": 20,
+            "n_b": 3000,
+            "diff": 2.8546666666666667,
+            "ci95": [
+              1.3901535391843594,
+              4.280166635585377
+            ]
+          }
+        }
+      }
+    }
+  }
+}

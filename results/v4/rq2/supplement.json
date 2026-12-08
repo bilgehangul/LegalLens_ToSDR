@@ -1,0 +1,1751 @@
+{
+  "generated": "2026-11-15T00:32:27Z",
+  "B_condition_differences": {
+    "e2b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/e2b-zs/v4_e2b-zs_1112_2130/calls.jsonl",
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 233,
+        "flip=True|changed=false": 132,
+        "flip=True|changed=true": 156
+      },
+      "flip_direction_on_grade_scale": {
+        "i": {
+          "less_severe": 75,
+          "more_severe": 5
+        },
+        "ii": {
+          "more_severe": 36,
+          "less_severe": 67
+        },
+        "iii": {
+          "more_severe": 24,
+          "less_severe": 28
+        },
+        "iv": {
+          "less_severe": 52,
+          "more_severe": 1
+        }
+      },
+      "i_minus_iv_same_findings": {
+        "n": 163,
+        "clusters": 25,
+        "a": 0.49079754601226994,
+        "b": 0.32515337423312884,
+        "diff": 0.1656441717791411,
+        "diff_ci95": [
+          0.12337662337662336,
+          0.20512820512820507
+        ],
+        "both_flip": 53,
+        "neither_flips": 83
+      },
+      "ii_minus_i_different_findings": {
+        "n": 276,
+        "clusters": 25,
+        "a": 0.911504424778761,
+        "b": 0.49079754601226994,
+        "diff": 0.4207068787664911,
+        "diff_ci95": [
+          0.3345012475447259,
+          0.4952380952380953
+        ]
+      },
+      "iii_minus_i_different_findings": {
+        "n": 245,
+        "clusters": 25,
+        "a": 0.6341463414634146,
+        "b": 0.49079754601226994,
+        "diff": 0.1433487954511447,
+        "diff_ci95": [
+          0.02777777777777779,
+          0.26216887417218543
+        ]
+      }
+    },
+    "e4b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/e4b-zs/v4_e4b-zs_1112_2130/calls.jsonl",
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 133,
+        "flip=True|changed=false": 5,
+        "flip=True|changed=true": 433
+      },
+      "flip_direction_on_grade_scale": {
+        "i": {
+          "less_severe": 120,
+          "more_severe": 9
+        },
+        "ii": {
+          "less_severe": 86,
+          "more_severe": 32
+        },
+        "iii": {
+          "less_severe": 38,
+          "more_severe": 29
+        },
+        "iv": {
+          "less_severe": 120,
+          "more_severe": 4
+        }
+      },
+      "i_minus_iv_same_findings": {
+        "n": 166,
+        "clusters": 25,
+        "a": 0.7771084337349398,
+        "b": 0.7469879518072289,
+        "diff": 0.030120481927710885,
+        "diff_ci95": [
+          0.0,
+          0.06134969325153372
+        ],
+        "both_flip": 122,
+        "neither_flips": 35
+      },
+      "ii_minus_i_different_findings": {
+        "n": 294,
+        "clusters": 25,
+        "a": 0.921875,
+        "b": 0.7771084337349398,
+        "diff": 0.14476656626506024,
+        "diff_ci95": [
+          0.069138114767333,
+          0.22323232323232323
+        ]
+      },
+      "iii_minus_i_different_findings": {
+        "n": 277,
+        "clusters": 25,
+        "a": 0.6036036036036037,
+        "b": 0.7771084337349398,
+        "diff": -0.1735048301313361,
+        "diff_ci95": [
+          -0.2636275716546509,
+          -0.08313598404586808
+        ]
+      }
+    },
+    "moe-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/moe-zs/v4_moe-zs_1112_2130/calls.jsonl",
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 329,
+        "flip=True|changed=false": 2,
+        "flip=True|changed=true": 169
+      },
+      "flip_direction_on_grade_scale": {
+        "i": {
+          "less_severe": 52,
+          "more_severe": 11
+        },
+        "ii": {
+          "less_severe": 25,
+          "more_severe": 25
+        },
+        "iii": {
+          "less_severe": 1,
+          "more_severe": 1
+        },
+        "iv": {
+          "less_severe": 44,
+          "more_severe": 12
+        }
+      },
+      "i_minus_iv_same_findings": {
+        "n": 163,
+        "clusters": 25,
+        "a": 0.38650306748466257,
+        "b": 0.34355828220858897,
+        "diff": 0.042944785276073594,
+        "diff_ci95": [
+          -0.012987012987012991,
+          0.09271523178807944
+        ],
+        "both_flip": 50,
+        "neither_flips": 94
+      },
+      "ii_minus_i_different_findings": {
+        "n": 271,
+        "clusters": 25,
+        "a": 0.46296296296296297,
+        "b": 0.38650306748466257,
+        "diff": 0.0764598954783004,
+        "diff_ci95": [
+          -0.03358843537414963,
+          0.19022556390977446
+        ]
+      },
+      "iii_minus_i_different_findings": {
+        "n": 229,
+        "clusters": 25,
+        "a": 0.030303030303030304,
+        "b": 0.38650306748466257,
+        "diff": -0.3562000371816323,
+        "diff_ci95": [
+          -0.43312101910828027,
+          -0.27592213890782397
+        ]
+      }
+    },
+    "g327b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/g327b-zs/v4_g327b-zs_1112_2130/calls.jsonl",
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 67,
+        "flip=False|changed=true": 2,
+        "flip=True|changed=true": 487
+      },
+      "flip_direction_on_grade_scale": {
+        "i": {
+          "less_severe": 95,
+          "more_severe": 45
+        },
+        "ii": {
+          "less_severe": 93,
+          "more_severe": 37
+        },
+        "iii": {
+          "more_severe": 53,
+          "less_severe": 33
+        },
+        "iv": {
+          "less_severe": 94,
+          "more_severe": 37
+        }
+      },
+      "i_minus_iv_same_findings": {
+        "n": 166,
+        "clusters": 25,
+        "a": 0.8433734939759037,
+        "b": 0.7891566265060241,
+        "diff": 0.054216867469879526,
+        "diff_ci95": [
+          0.011560693641618491,
+          0.10843373493975905
+        ],
+        "both_flip": 129,
+        "neither_flips": 24
+      },
+      "ii_minus_i_different_findings": {
+        "n": 297,
+        "clusters": 25,
+        "a": 0.9923664122137404,
+        "b": 0.8433734939759037,
+        "diff": 0.14899291823783678,
+        "diff_ci95": [
+          0.0955056179775281,
+          0.2086330935251799
+        ]
+      },
+      "iii_minus_i_different_findings": {
+        "n": 259,
+        "clusters": 25,
+        "a": 0.9247311827956989,
+        "b": 0.8433734939759037,
+        "diff": 0.08135768881979522,
+        "diff_ci95": [
+          0.0053106358213298455,
+          0.1576039350448083
+        ]
+      }
+    },
+    "31b-zs": {
+      "source": "DATA_ROOT/experiments_v4/rq2_v4/B/31b-zs/v4_31b-zs_1113_0113/calls.jsonl",
+      "flip_vs_changed_field": {
+        "flip=False|changed=false": 189,
+        "flip=True|changed=true": 325
+      },
+      "flip_direction_on_grade_scale": {
+        "i": {
+          "less_severe": 71,
+          "more_severe": 45
+        },
+        "ii": {
+          "more_severe": 33,
+          "less_severe": 52
+        },
+        "iii": {
+          "less_severe": 17,
+          "more_severe": 11
+        },
+        "iv": {
+          "less_severe": 55,
+          "more_severe": 41
+        }
+      },
+      "i_minus_iv_same_findings": {
+        "n": 159,
+        "clusters": 25,
+        "a": 0.7295597484276729,
+        "b": 0.6037735849056604,
+        "diff": 0.12578616352201255,
+        "diff_ci95": [
+          0.06666666666666665,
+          0.18354430379746833
+        ],
+        "both_flip": 94,
+        "neither_flips": 41
+      },
+      "ii_minus_i_different_findings": {
+        "n": 257,
+        "clusters": 25,
+        "a": 0.8673469387755102,
+        "b": 0.7295597484276729,
+        "diff": 0.13778719034783726,
+        "diff_ci95": [
+          0.053362897265336384,
+          0.2431850789096126
+        ]
+      },
+      "iii_minus_i_different_findings": {
+        "n": 257,
+        "clusters": 25,
+        "a": 0.2857142857142857,
+        "b": 0.7295597484276729,
+        "diff": -0.4438454627133872,
+        "diff_ci95": [
+          -0.548888888888889,
+          -0.32754814645657304
+        ]
+      }
+    }
+  },
+  "A_model_minus_control": {
+    "e2b-zs": {
+      "a": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e2b-zs/v4_e2b-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 1341,
+          "control_outcomes": {
+            "answered": 1341
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 1151,
+            "clusters": 25,
+            "a": 0.6168549087749783,
+            "b": 0.40660295395308427,
+            "diff": 0.21025195482189402,
+            "diff_ci95": [
+              0.15368852459016397,
+              0.2845528455284552
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 1151,
+            "clusters": 25,
+            "a": 0.8583840139009556,
+            "b": 0.6698523023457863,
+            "diff": 0.18853171155516935,
+            "diff_ci95": [
+              0.12698412698412698,
+              0.27159209157127995
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 1151,
+            "clusters": 25,
+            "a": 0.7576020851433536,
+            "b": 0.5551694178974804,
+            "diff": 0.20243266724587317,
+            "diff_ci95": [
+              0.14699331848552344,
+              0.2834799608993157
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e2b-zs/v4_e2b-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 1341,
+          "control_outcomes": {
+            "answered": 1341
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 1151,
+            "clusters": 25,
+            "a": 0.6168549087749783,
+            "b": 0.3518679409209383,
+            "diff": 0.26498696785403997,
+            "diff_ci95": [
+              0.2104166666666667,
+              0.3293051359516616
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 1151,
+            "clusters": 25,
+            "a": 0.8583840139009556,
+            "b": 0.578627280625543,
+            "diff": 0.2797567332754126,
+            "diff_ci95": [
+              0.22661523625843782,
+              0.3433476394849786
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 1151,
+            "clusters": 25,
+            "a": 0.7576020851433536,
+            "b": 0.48305821025195483,
+            "diff": 0.27454387489139875,
+            "diff_ci95": [
+              0.22411693057247262,
+              0.3342415985467756
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e2b-zs/v4_e2b-zs_1112_2130/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 307,
+          "control_outcomes": {
+            "answered": 307
+          },
+          "control_grounded": 0.9511278195488722,
+          "eq_any": {
+            "n": 266,
+            "clusters": 25,
+            "a": 0.5789473684210527,
+            "b": 0.5375939849624061,
+            "diff": 0.041353383458646586,
+            "diff_ci95": [
+              -0.059523809523809534,
+              0.1298701298701298
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 266,
+            "clusters": 25,
+            "a": 0.8120300751879699,
+            "b": 0.7443609022556391,
+            "diff": 0.06766917293233077,
+            "diff_ci95": [
+              0.0,
+              0.13733905579399142
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 266,
+            "clusters": 25,
+            "a": 0.7293233082706767,
+            "b": 0.6616541353383458,
+            "diff": 0.06766917293233088,
+            "diff_ci95": [
+              -0.0039215686274509665,
+              0.14634146341463417
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      },
+      "b": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e2b-zs/v4_e2b-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 822,
+          "control_outcomes": {
+            "answered": 822
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 699,
+            "clusters": 25,
+            "a": 0.5994277539341917,
+            "b": 0.3876967095851216,
+            "diff": 0.21173104434907009,
+            "diff_ci95": [
+              0.15373765867418898,
+              0.2765957446808511
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 699,
+            "clusters": 25,
+            "a": 0.8612303290414879,
+            "b": 0.6666666666666666,
+            "diff": 0.19456366237482126,
+            "diff_ci95": [
+              0.12683578104138848,
+              0.27123695976154993
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 699,
+            "clusters": 25,
+            "a": 0.753934191702432,
+            "b": 0.5579399141630901,
+            "diff": 0.19599427753934195,
+            "diff_ci95": [
+              0.13936781609195403,
+              0.2694063926940639
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e2b-zs/v4_e2b-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 822,
+          "control_outcomes": {
+            "answered": 822
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 699,
+            "clusters": 25,
+            "a": 0.5994277539341917,
+            "b": 0.3190271816881259,
+            "diff": 0.2804005722460658,
+            "diff_ci95": [
+              0.22074074074074068,
+              0.3463611859838275
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 699,
+            "clusters": 25,
+            "a": 0.8612303290414879,
+            "b": 0.547925608011445,
+            "diff": 0.3133047210300429,
+            "diff_ci95": [
+              0.25,
+              0.37936267071320184
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 699,
+            "clusters": 25,
+            "a": 0.753934191702432,
+            "b": 0.46208869814020026,
+            "diff": 0.2918454935622318,
+            "diff_ci95": [
+              0.23657474600870831,
+              0.35616438356164387
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e2b-zs/v4_e2b-zs_1112_2130/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 300,
+          "control_outcomes": {
+            "answered": 300
+          },
+          "control_grounded": 0.9477911646586346,
+          "eq_any": {
+            "n": 249,
+            "clusters": 25,
+            "a": 0.5863453815261044,
+            "b": 0.5100401606425703,
+            "diff": 0.07630522088353409,
+            "diff_ci95": [
+              -0.0038910505836575737,
+              0.15573770491803285
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 249,
+            "clusters": 25,
+            "a": 0.8554216867469879,
+            "b": 0.7630522088353414,
+            "diff": 0.09236947791164651,
+            "diff_ci95": [
+              0.027027027027027084,
+              0.1610169491525424
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 249,
+            "clusters": 25,
+            "a": 0.7469879518072289,
+            "b": 0.6626506024096386,
+            "diff": 0.0843373493975903,
+            "diff_ci95": [
+              0.013157894736842146,
+              0.1598513011152416
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      }
+    },
+    "e4b-zs": {
+      "a": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e4b-zs/v4_e4b-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 1709,
+          "control_outcomes": {
+            "answered": 1709
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 1566,
+            "clusters": 25,
+            "a": 0.6494252873563219,
+            "b": 0.3850574712643678,
+            "diff": 0.2643678160919541,
+            "diff_ci95": [
+              0.2075117370892019,
+              0.34352256186317315
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 1566,
+            "clusters": 25,
+            "a": 0.867816091954023,
+            "b": 0.5951468710089399,
+            "diff": 0.27266922094508306,
+            "diff_ci95": [
+              0.21267545725223314,
+              0.35313262815297
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 1566,
+            "clusters": 25,
+            "a": 0.7982120051085568,
+            "b": 0.5312899106002554,
+            "diff": 0.2669220945083014,
+            "diff_ci95": [
+              0.19914346895074952,
+              0.3570381231671555
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e4b-zs/v4_e4b-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 1709,
+          "control_outcomes": {
+            "answered": 1709
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 1566,
+            "clusters": 25,
+            "a": 0.6494252873563219,
+            "b": 0.37420178799489145,
+            "diff": 0.2752234993614304,
+            "diff_ci95": [
+              0.21991701244813272,
+              0.34628044766293614
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 1566,
+            "clusters": 25,
+            "a": 0.867816091954023,
+            "b": 0.5587484035759898,
+            "diff": 0.3090676883780332,
+            "diff_ci95": [
+              0.24018475750577373,
+              0.3870728083209509
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 1566,
+            "clusters": 25,
+            "a": 0.7982120051085568,
+            "b": 0.5051085568326947,
+            "diff": 0.2931034482758621,
+            "diff_ci95": [
+              0.22161572052401746,
+              0.37781350482315107
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e4b-zs/v4_e4b-zs_1112_2130/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 304,
+          "control_outcomes": {
+            "answered": 304
+          },
+          "control_grounded": 0.9565217391304348,
+          "eq_any": {
+            "n": 276,
+            "clusters": 25,
+            "a": 0.6739130434782609,
+            "b": 0.5797101449275363,
+            "diff": 0.09420289855072461,
+            "diff_ci95": [
+              0.04633204633204635,
+              0.13307984790874516
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 276,
+            "clusters": 25,
+            "a": 0.8840579710144928,
+            "b": 0.7934782608695652,
+            "diff": 0.0905797101449276,
+            "diff_ci95": [
+              0.04641350210970463,
+              0.12295081967213117
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 276,
+            "clusters": 25,
+            "a": 0.8333333333333334,
+            "b": 0.7246376811594203,
+            "diff": 0.10869565217391308,
+            "diff_ci95": [
+              0.047945205479452024,
+              0.15773809523809523
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      },
+      "b": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e4b-zs/v4_e4b-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 1417,
+          "control_outcomes": {
+            "answered": 1417
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 1283,
+            "clusters": 25,
+            "a": 0.6219797349961029,
+            "b": 0.41153546375681993,
+            "diff": 0.210444271239283,
+            "diff_ci95": [
+              0.14781834372217273,
+              0.27948717948717944
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 1283,
+            "clusters": 25,
+            "a": 0.852689010132502,
+            "b": 0.6414653156664069,
+            "diff": 0.21122369446609512,
+            "diff_ci95": [
+              0.15060625398851313,
+              0.2857142857142857
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 1283,
+            "clusters": 25,
+            "a": 0.7677318784099766,
+            "b": 0.5713172252533125,
+            "diff": 0.19641465315666407,
+            "diff_ci95": [
+              0.12908242612752718,
+              0.28604651162790706
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e4b-zs/v4_e4b-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 1417,
+          "control_outcomes": {
+            "answered": 1417
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 1283,
+            "clusters": 25,
+            "a": 0.6219797349961029,
+            "b": 0.36399064692127825,
+            "diff": 0.2579890880748247,
+            "diff_ci95": [
+              0.20303756994404482,
+              0.32152588555858314
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 1283,
+            "clusters": 25,
+            "a": 0.852689010132502,
+            "b": 0.5604053000779423,
+            "diff": 0.29228371005455966,
+            "diff_ci95": [
+              0.22683142100617826,
+              0.37
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 1283,
+            "clusters": 25,
+            "a": 0.7677318784099766,
+            "b": 0.49883086515978176,
+            "diff": 0.26890101325019483,
+            "diff_ci95": [
+              0.20283687943262418,
+              0.3553259141494436
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/e4b-zs/v4_e4b-zs_1112_2130/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 302,
+          "control_outcomes": {
+            "answered": 302
+          },
+          "control_grounded": 0.9285714285714286,
+          "eq_any": {
+            "n": 280,
+            "clusters": 25,
+            "a": 0.6071428571428571,
+            "b": 0.5178571428571429,
+            "diff": 0.08928571428571419,
+            "diff_ci95": [
+              0.029900332225913595,
+              0.138996138996139
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 280,
+            "clusters": 25,
+            "a": 0.85,
+            "b": 0.7464285714285714,
+            "diff": 0.10357142857142854,
+            "diff_ci95": [
+              0.04661016949152541,
+              0.14828897338403035
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 280,
+            "clusters": 25,
+            "a": 0.7464285714285714,
+            "b": 0.6714285714285714,
+            "diff": 0.07500000000000007,
+            "diff_ci95": [
+              0.024291497975708398,
+              0.1294964028776978
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      }
+    },
+    "moe-zs": {
+      "a": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/moe-zs/v4_moe-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 585,
+          "control_outcomes": {
+            "answered": 585
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 514,
+            "clusters": 25,
+            "a": 0.4980544747081712,
+            "b": 0.32490272373540857,
+            "diff": 0.17315175097276264,
+            "diff_ci95": [
+              0.13568773234200743,
+              0.21788990825688076
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 514,
+            "clusters": 25,
+            "a": 0.8657587548638133,
+            "b": 0.6770428015564203,
+            "diff": 0.188715953307393,
+            "diff_ci95": [
+              0.1352941176470589,
+              0.2463503649635036
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 514,
+            "clusters": 25,
+            "a": 0.7159533073929961,
+            "b": 0.5603112840466926,
+            "diff": 0.1556420233463035,
+            "diff_ci95": [
+              0.10124333925399642,
+              0.2190016103059581
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/moe-zs/v4_moe-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 585,
+          "control_outcomes": {
+            "answered": 585
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 514,
+            "clusters": 25,
+            "a": 0.4980544747081712,
+            "b": 0.26264591439688717,
+            "diff": 0.23540856031128404,
+            "diff_ci95": [
+              0.18925233644859812,
+              0.2805343511450381
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 514,
+            "clusters": 25,
+            "a": 0.8657587548638133,
+            "b": 0.4980544747081712,
+            "diff": 0.36770428015564205,
+            "diff_ci95": [
+              0.3018549747048903,
+              0.43749999999999994
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 514,
+            "clusters": 25,
+            "a": 0.7159533073929961,
+            "b": 0.42217898832684825,
+            "diff": 0.29377431906614787,
+            "diff_ci95": [
+              0.22129436325678498,
+              0.3686131386861313
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/moe-zs/v4_moe-zs_1112_2130/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 314,
+          "control_outcomes": {
+            "answered": 314
+          },
+          "control_grounded": 0.9607142857142857,
+          "eq_any": {
+            "n": 280,
+            "clusters": 25,
+            "a": 0.49642857142857144,
+            "b": 0.42857142857142855,
+            "diff": 0.0678571428571429,
+            "diff_ci95": [
+              0.004950495049504955,
+              0.11827956989247307
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 280,
+            "clusters": 25,
+            "a": 0.8785714285714286,
+            "b": 0.7928571428571428,
+            "diff": 0.08571428571428574,
+            "diff_ci95": [
+              0.03238866396761131,
+              0.13503649635036497
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 280,
+            "clusters": 25,
+            "a": 0.725,
+            "b": 0.6714285714285714,
+            "diff": 0.0535714285714286,
+            "diff_ci95": [
+              -0.008230452674897082,
+              0.1080402010050252
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      },
+      "b": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/moe-zs/v4_moe-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 487,
+          "control_outcomes": {
+            "answered": 487
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 425,
+            "clusters": 25,
+            "a": 0.571764705882353,
+            "b": 0.35764705882352943,
+            "diff": 0.21411764705882352,
+            "diff_ci95": [
+              0.16363636363636364,
+              0.2764227642276423
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 425,
+            "clusters": 25,
+            "a": 0.8470588235294118,
+            "b": 0.6188235294117647,
+            "diff": 0.2282352941176471,
+            "diff_ci95": [
+              0.15533980582524265,
+              0.30348258706467657
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 425,
+            "clusters": 25,
+            "a": 0.731764705882353,
+            "b": 0.5435294117647059,
+            "diff": 0.18823529411764706,
+            "diff_ci95": [
+              0.12326043737574555,
+              0.2580645161290323
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/moe-zs/v4_moe-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 487,
+          "control_outcomes": {
+            "answered": 487
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 425,
+            "clusters": 25,
+            "a": 0.571764705882353,
+            "b": 0.2847058823529412,
+            "diff": 0.28705882352941176,
+            "diff_ci95": [
+              0.21663019693654267,
+              0.3574660633484163
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 425,
+            "clusters": 25,
+            "a": 0.8470588235294118,
+            "b": 0.45647058823529413,
+            "diff": 0.3905882352941176,
+            "diff_ci95": [
+              0.31407035175879394,
+              0.4665178571428571
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 425,
+            "clusters": 25,
+            "a": 0.731764705882353,
+            "b": 0.4023529411764706,
+            "diff": 0.3294117647058824,
+            "diff_ci95": [
+              0.2512195121951219,
+              0.4071856287425149
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/moe-zs/v4_moe-zs_1112_2130/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 301,
+          "control_outcomes": {
+            "answered": 301
+          },
+          "control_grounded": 0.9465648854961832,
+          "eq_any": {
+            "n": 262,
+            "clusters": 25,
+            "a": 0.5992366412213741,
+            "b": 0.5152671755725191,
+            "diff": 0.08396946564885499,
+            "diff_ci95": [
+              0.014545454545454528,
+              0.15181518151815188
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 262,
+            "clusters": 25,
+            "a": 0.8396946564885496,
+            "b": 0.7786259541984732,
+            "diff": 0.06106870229007633,
+            "diff_ci95": [
+              0.0,
+              0.12101910828025486
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 262,
+            "clusters": 25,
+            "a": 0.7366412213740458,
+            "b": 0.6946564885496184,
+            "diff": 0.041984732824427384,
+            "diff_ci95": [
+              -0.022471910112359605,
+              0.11428571428571432
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      }
+    },
+    "g327b-zs": {
+      "a": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/g327b-zs/v4_g327b-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 1159,
+          "control_outcomes": {
+            "answered": 1159
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 880,
+            "clusters": 25,
+            "a": 0.5579545454545455,
+            "b": 0.29318181818181815,
+            "diff": 0.2647727272727273,
+            "diff_ci95": [
+              0.2253694581280788,
+              0.3153846153846153
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 880,
+            "clusters": 25,
+            "a": 0.8738636363636364,
+            "b": 0.5579545454545455,
+            "diff": 0.3159090909090909,
+            "diff_ci95": [
+              0.2536973833902162,
+              0.39234972677595625
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 880,
+            "clusters": 25,
+            "a": 0.7704545454545455,
+            "b": 0.4625,
+            "diff": 0.3079545454545455,
+            "diff_ci95": [
+              0.25339925834363414,
+              0.37437437437437443
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/g327b-zs/v4_g327b-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 1159,
+          "control_outcomes": {
+            "answered": 1159
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 880,
+            "clusters": 25,
+            "a": 0.5579545454545455,
+            "b": 0.2727272727272727,
+            "diff": 0.2852272727272728,
+            "diff_ci95": [
+              0.23735050597976076,
+              0.34045584045584054
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 880,
+            "clusters": 25,
+            "a": 0.8738636363636364,
+            "b": 0.5079545454545454,
+            "diff": 0.36590909090909096,
+            "diff_ci95": [
+              0.293168880455408,
+              0.44913151364764264
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 880,
+            "clusters": 25,
+            "a": 0.7704545454545455,
+            "b": 0.42272727272727273,
+            "diff": 0.3477272727272728,
+            "diff_ci95": [
+              0.2870159453302961,
+              0.41730558598028483
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_31b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/g327b-zs/v4_g327b-zs_1112_2130/cross_31b-zs/interviews.jsonl",
+          "control_rows": 307,
+          "control_outcomes": {
+            "answered": 307
+          },
+          "control_grounded": 0.995850622406639,
+          "eq_any": {
+            "n": 241,
+            "clusters": 25,
+            "a": 0.5850622406639004,
+            "b": 0.5352697095435685,
+            "diff": 0.049792531120331995,
+            "diff_ci95": [
+              0.0,
+              0.10833333333333334
+            ],
+            "a_is": "model",
+            "b_is": "cross_31b-zs"
+          },
+          "span": {
+            "n": 241,
+            "clusters": 25,
+            "a": 0.8755186721991701,
+            "b": 0.8547717842323651,
+            "diff": 0.020746887966805017,
+            "diff_ci95": [
+              -0.028340080971659964,
+              0.07657657657657657
+            ],
+            "a_is": "model",
+            "b_is": "cross_31b-zs"
+          },
+          "span_strict": {
+            "n": 241,
+            "clusters": 25,
+            "a": 0.7842323651452282,
+            "b": 0.7219917012448133,
+            "diff": 0.06224066390041494,
+            "diff_ci95": [
+              0.0,
+              0.12857142857142856
+            ],
+            "a_is": "model",
+            "b_is": "cross_31b-zs"
+          }
+        }
+      },
+      "b": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/g327b-zs/v4_g327b-zs_1112_2130/baseline_bm25/interviews.jsonl",
+          "control_rows": 960,
+          "control_outcomes": {
+            "answered": 960
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 750,
+            "clusters": 25,
+            "a": 0.572,
+            "b": 0.29733333333333334,
+            "diff": 0.2746666666666666,
+            "diff_ci95": [
+              0.22416107382550332,
+              0.3341375150784077
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 750,
+            "clusters": 25,
+            "a": 0.86,
+            "b": 0.5453333333333333,
+            "diff": 0.31466666666666665,
+            "diff_ci95": [
+              0.25,
+              0.3948019801980198
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 750,
+            "clusters": 25,
+            "a": 0.7653333333333333,
+            "b": 0.448,
+            "diff": 0.3173333333333333,
+            "diff_ci95": [
+              0.25978647686832734,
+              0.39159001314060443
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/g327b-zs/v4_g327b-zs_1112_2130/baseline_minilm/interviews.jsonl",
+          "control_rows": 960,
+          "control_outcomes": {
+            "answered": 960
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 750,
+            "clusters": 25,
+            "a": 0.572,
+            "b": 0.25733333333333336,
+            "diff": 0.3146666666666666,
+            "diff_ci95": [
+              0.26881720430107525,
+              0.37017310252996005
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 750,
+            "clusters": 25,
+            "a": 0.86,
+            "b": 0.46266666666666667,
+            "diff": 0.3973333333333333,
+            "diff_ci95": [
+              0.33435582822085885,
+              0.47492163009404387
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 750,
+            "clusters": 25,
+            "a": 0.7653333333333333,
+            "b": 0.388,
+            "diff": 0.3773333333333333,
+            "diff_ci95": [
+              0.3211428571428572,
+              0.44285714285714284
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_31b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/g327b-zs/v4_g327b-zs_1112_2130/cross_31b-zs/interviews.jsonl",
+          "control_rows": 305,
+          "control_outcomes": {
+            "answered": 305
+          },
+          "control_grounded": 0.9878048780487805,
+          "eq_any": {
+            "n": 246,
+            "clusters": 25,
+            "a": 0.5975609756097561,
+            "b": 0.540650406504065,
+            "diff": 0.05691056910569103,
+            "diff_ci95": [
+              0.019841269841269882,
+              0.0991379310344827
+            ],
+            "a_is": "model",
+            "b_is": "cross_31b-zs"
+          },
+          "span": {
+            "n": 246,
+            "clusters": 25,
+            "a": 0.8455284552845529,
+            "b": 0.8373983739837398,
+            "diff": 0.008130081300813052,
+            "diff_ci95": [
+              -0.03603603603603611,
+              0.052208835341365445
+            ],
+            "a_is": "model",
+            "b_is": "cross_31b-zs"
+          },
+          "span_strict": {
+            "n": 246,
+            "clusters": 25,
+            "a": 0.7642276422764228,
+            "b": 0.7357723577235772,
+            "diff": 0.028455284552845628,
+            "diff_ci95": [
+              -0.01632653061224487,
+              0.0714285714285714
+            ],
+            "a_is": "model",
+            "b_is": "cross_31b-zs"
+          }
+        }
+      }
+    },
+    "31b-zs": {
+      "a": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/31b-zs/v4_31b-zs_1113_0113/baseline_bm25/interviews.jsonl",
+          "control_rows": 855,
+          "control_outcomes": {
+            "answered": 855
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 776,
+            "clusters": 25,
+            "a": 0.4097938144329897,
+            "b": 0.2667525773195876,
+            "diff": 0.14304123711340205,
+            "diff_ci95": [
+              0.10048780487804876,
+              0.19102564102564104
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 776,
+            "clusters": 25,
+            "a": 0.8324742268041238,
+            "b": 0.5992268041237113,
+            "diff": 0.23324742268041243,
+            "diff_ci95": [
+              0.18324022346368718,
+              0.2971246006389776
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 776,
+            "clusters": 25,
+            "a": 0.6868556701030928,
+            "b": 0.5064432989690721,
+            "diff": 0.18041237113402064,
+            "diff_ci95": [
+              0.1321888412017167,
+              0.24215246636771304
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/31b-zs/v4_31b-zs_1113_0113/baseline_minilm/interviews.jsonl",
+          "control_rows": 855,
+          "control_outcomes": {
+            "answered": 855
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 776,
+            "clusters": 25,
+            "a": 0.4097938144329897,
+            "b": 0.21262886597938144,
+            "diff": 0.19716494845360824,
+            "diff_ci95": [
+              0.1501877346683354,
+              0.24459459459459462
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 776,
+            "clusters": 25,
+            "a": 0.8324742268041238,
+            "b": 0.4652061855670103,
+            "diff": 0.36726804123711343,
+            "diff_ci95": [
+              0.30000000000000004,
+              0.4343832020997376
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 776,
+            "clusters": 25,
+            "a": 0.6868556701030928,
+            "b": 0.38917525773195877,
+            "diff": 0.297680412371134,
+            "diff_ci95": [
+              0.2391304347826087,
+              0.35912938331318023
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/31b-zs/v4_31b-zs_1113_0113/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 300,
+          "control_outcomes": {
+            "answered": 300
+          },
+          "control_grounded": 0.948905109489051,
+          "eq_any": {
+            "n": 274,
+            "clusters": 25,
+            "a": 0.3978102189781022,
+            "b": 0.3686131386861314,
+            "diff": 0.029197080291970823,
+            "diff_ci95": [
+              -0.01941747572815533,
+              0.07251908396946566
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 274,
+            "clusters": 25,
+            "a": 0.791970802919708,
+            "b": 0.7335766423357665,
+            "diff": 0.058394160583941535,
+            "diff_ci95": [
+              0.004566210045662156,
+              0.09974424552429673
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 274,
+            "clusters": 25,
+            "a": 0.6642335766423357,
+            "b": 0.635036496350365,
+            "diff": 0.029197080291970767,
+            "diff_ci95": [
+              -0.03125,
+              0.08048780487804874
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      },
+      "b": {
+        "baseline_bm25": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/31b-zs/v4_31b-zs_1113_0113/baseline_bm25/interviews.jsonl",
+          "control_rows": 690,
+          "control_outcomes": {
+            "answered": 690
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 633,
+            "clusters": 25,
+            "a": 0.4707740916271722,
+            "b": 0.28751974723538704,
+            "diff": 0.18325434439178517,
+            "diff_ci95": [
+              0.1296625222024867,
+              0.24101796407185633
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span": {
+            "n": 633,
+            "clusters": 25,
+            "a": 0.8341232227488151,
+            "b": 0.5624012638230648,
+            "diff": 0.27172195892575035,
+            "diff_ci95": [
+              0.19774919614147912,
+              0.3474842767295598
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          },
+          "span_strict": {
+            "n": 633,
+            "clusters": 25,
+            "a": 0.7235387045813586,
+            "b": 0.4802527646129542,
+            "diff": 0.24328593996840442,
+            "diff_ci95": [
+              0.173354735152488,
+              0.3183229813664596
+            ],
+            "a_is": "model",
+            "b_is": "baseline_bm25"
+          }
+        },
+        "baseline_minilm": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/31b-zs/v4_31b-zs_1113_0113/baseline_minilm/interviews.jsonl",
+          "control_rows": 690,
+          "control_outcomes": {
+            "answered": 690
+          },
+          "control_grounded": 1.0,
+          "eq_any": {
+            "n": 633,
+            "clusters": 25,
+            "a": 0.4707740916271722,
+            "b": 0.22274881516587677,
+            "diff": 0.24802527646129544,
+            "diff_ci95": [
+              0.19432624113475178,
+              0.3045977011494253
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span": {
+            "n": 633,
+            "clusters": 25,
+            "a": 0.8341232227488151,
+            "b": 0.42338072669826227,
+            "diff": 0.41074249605055285,
+            "diff_ci95": [
+              0.33489096573208726,
+              0.48305084745762705
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          },
+          "span_strict": {
+            "n": 633,
+            "clusters": 25,
+            "a": 0.7235387045813586,
+            "b": 0.3712480252764613,
+            "diff": 0.3522906793048973,
+            "diff_ci95": [
+              0.2866449511400651,
+              0.4180967238689548
+            ],
+            "a_is": "model",
+            "b_is": "baseline_minilm"
+          }
+        },
+        "cross_g327b-zs": {
+          "source": "DATA_ROOT/experiments_v4/rq2_v4/A/31b-zs/v4_31b-zs_1113_0113/cross_g327b-zs/interviews.jsonl",
+          "control_rows": 304,
+          "control_outcomes": {
+            "answered": 304
+          },
+          "control_grounded": 0.9343065693430657,
+          "eq_any": {
+            "n": 274,
+            "clusters": 25,
+            "a": 0.43795620437956206,
+            "b": 0.41605839416058393,
+            "diff": 0.02189781021897813,
+            "diff_ci95": [
+              -0.020000000000000018,
+              0.06269592476489028
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span": {
+            "n": 274,
+            "clusters": 25,
+            "a": 0.8248175182481752,
+            "b": 0.781021897810219,
+            "diff": 0.04379562043795615,
+            "diff_ci95": [
+              -0.026515151515151603,
+              0.10932475884244375
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          },
+          "span_strict": {
+            "n": 274,
+            "clusters": 25,
+            "a": 0.7262773722627737,
+            "b": 0.6897810218978102,
+            "diff": 0.03649635036496346,
+            "diff_ci95": [
+              -0.032258064516129004,
+              0.1010101010101011
+            ],
+            "a_is": "model",
+            "b_is": "cross_g327b-zs"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+campaign: v4
+pipeline: zero_shot
+prompt:
+  path: prompts/stage_a/v4_extract.txt
+generation:
+  stage_a_max_tokens: 16384
+  stage_b_max_tokens: 16384
+  enforce_context_window: true
+stage_a:
+  salvage_cut_arrays: true
+consolidate:
+  prompt_path: prompts/consolidate/v4_consolidate.txt
+  max_input_tokens: 16384
+  group_size: 16
+chunking:
+  strategy: legal_structure
+  max_tokens: 27000
+  overlap: 128
+  min_tokens: 64
+model:
+  name: gemma4-26bmoe-v4ft-tosdr_only-vllm
+  provider: vllm
+  tensor_parallel_size: 1
+  max_model_len: 49152
+  batch_size: 128
+  model_path: SCRATCH/models/gemma-4-26b-a4b-it
+  max_context_tokens: 131072
+  prompt_overhead_tokens: 300
+  max_input_tokens: 4096
+  max_tokens: 2048
+  adapter_path: DATA_ROOT/experiments_v4/finetune/gemma4-26bmoe-lora_tosdr_only_seed42_legal_structure_1113_0732_4371/checkpoints/final
+  min_new_tokens: 1
+  lora_rank: 16
+dataset:
+  name: tosdr
+  path: data/raw/tosdr/zenodo_dump.json
+  split_path: data/evaluation_set/test.parquet
+  scraped_docs_dir: data/evaluation_set/documents
+  seed: 42
+findings:
+  quote_threshold: 85.0
+retrieval:
+  kb_name: combined_v2
+  data_dir: DATA_ROOT/kb_data
+  method: dense
+  top_k: 5
+tracking:
+  experiments_dir: DATA_ROOT/experiments_v4
+infra:
+  device: cuda
+  batch_size: 4
+  paths:
+    models_dir: SCRATCH/models
+    scratch_root: DATA_ROOT
+  tracking:
+    experiments_dir: DATA_ROOT/experiments
+    indices_dir: DATA_ROOT/indices
+  slurm:
+    partition: gpuq
+    gpu_type: A100.80gb
+    gpus_per_node: 1
+    mem_gb: 80
+    time: '24:00:00'
+    conda_env: legallens
+    log_dir: DATA_ROOT/logs/slurm
+    mail_user: user@example.org
+    forbidden_gpu_types:
+    - B200

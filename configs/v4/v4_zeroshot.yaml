@@ -1,0 +1,98 @@
+# The v4 Stage A + Stage B base config. Every v4 arm starts from this file.
+#
+#   python scripts/run_stage_a.py configs/v4/v4_zeroshot.yaml \
+#       generation.stage_a_max_tokens=<N> generation.stage_b_max_tokens=<M> \
+#       model._ref=models/vllm_gemma4_31b_bf16.yaml
+#   python scripts/run_stage_a.py configs/v4/v4_zeroshot.yaml ... \
+#       model._ref=v4/models/api_gpt54.yaml
+#   python scripts/consolidate.py --run-dir <run_dir> --group-size 1     # hosted arms
+#
+# Differences from configs/v3_zeroshot.yaml, each a code change logged in
+# docs/v4/CHANGELOG.md:
+#
+#   campaign: v4          outputs go to experiments_v4, and run_stage_a.py refuses the
+#                         v3 tree for a v4 config.
+#   generation.*          one Stage A and one Stage B output cap for every arm, local
+#                         and hosted, instead of the per-model yaml values (2,048 on
+#                         Gemma-4, 4,096 on Gemma-3 27B and hosted in v3). The values
+#                         are deliberately left null: they are a decision for the
+#                         author (AUDIT question 5), and both scripts refuse a v4 run
+#                         that does not set them. The largest values that fit the
+#                         49,152-token vLLM window are in docs/v4/CHANGELOG.md.
+#   generation.enforce_context_window
+#                         a prompt whose length plus the output cap exceeds the model's
+#                         window is not sent and is recorded as a failure with reason
+#                         "context overflow", instead of vLLM silently stopping the
+#                         output at the window.
+#   stage_a.salvage_cut_arrays
+#                         Stage A keeps every complete object of a cut-off array and
+#                         marks the chunk partial, instead of keeping the first object.
+#   chunking.max_tokens   whole-document mode, see the chunking block.
+#
+# Prompts: prompts/stage_a/v4_extract.txt and prompts/consolidate/v4_consolidate.txt
+# (approved before the runs). Unchanged on purpose: the chunker and the RAG settings.
+
+campaign: v4
+pipeline: zero_shot
+
+prompt:
+  path: prompts/stage_a/v4_extract.txt
+
+generation:
+  # One output cap for every arm and both stages (author decision, 2026-11-12).
+  stage_a_max_tokens: 16384
+  stage_b_max_tokens: 16384
+  enforce_context_window: true
+
+stage_a:
+  salvage_cut_arrays: true
+
+consolidate:
+  prompt_path: prompts/consolidate/v4_consolidate.txt
+  # As in v3. Stage B's output cap now comes from generation.stage_b_max_tokens.
+  max_input_tokens: 16384
+  # Services per batched round, which is also the resume checkpoint. Hosted arms
+  # should run with 1 (consolidate.py --group-size 1) so an interrupted run re-pays
+  # for at most one service. Local arms keep v3's 16.
+  group_size: 16
+
+chunking:
+  _ref: chunking/legal_structure.yaml
+  # Whole-document mode. The chunker cuts only when a document exceeds the budget, so a
+  # budget above the longest document gives one chunk per document. Dry run on the 20
+  # v3 evaluation services (60 documents): 60 chunks, longest 13,548 cl100k tokens
+  # (14,438 Gemma tokens). A document above 16,000 cl100k tokens is split by the
+  # unchanged legal_structure logic. Whether a document fits is checked against the
+  # model's window at send time (generation.enforce_context_window), and an overflow
+  # fails loudly rather than being cut.
+  # Raised from 16000 on 2026-11-12 (author question): split only when a document cannot
+  # fit. 49,152 window - 16,384 output cap - about 1,300 prompt - about 1,850 RAG block
+  # leaves about 29,600 Gemma tokens, which is about 27,800 cl100k tokens.
+  max_tokens: 27000
+
+model:
+  _ref: models/vllm_gemma4_31b_bf16.yaml
+
+dataset:
+  _ref: datasets/example.yaml
+  split_path: data/evaluation_set/test.parquet
+  scraped_docs_dir: data/evaluation_set/documents
+  seed: 42
+
+findings:
+  quote_threshold: 85.0
+
+retrieval:
+  # Unchanged from v3. See configs/v3_zeroshot.yaml for why kb_name must stay set.
+  kb_name: combined_v2
+  data_dir: DATA_ROOT/kb_data
+  method: dense
+  top_k: 5
+
+tracking:
+  # Read before infra.tracking.experiments_dir by run_stage_a.py, so v4 never writes
+  # into DATA_ROOT/experiments (the v3 tree).
+  experiments_dir: DATA_ROOT/experiments_v4
+
+infra:
+  _ref: infra/cluster_v2.yaml

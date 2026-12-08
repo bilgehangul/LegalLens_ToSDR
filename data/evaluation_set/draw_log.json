@@ -1,0 +1,323 @@
+[
+  {
+    "rank": 1,
+    "service": "orchid vpn",
+    "stratum": 1,
+    "stratum_chunk_range": [
+      1,
+      6
+    ],
+    "v2_chunks": 5,
+    "reasons": [],
+    "docs": {
+      "dir": "orchid_vpn",
+      "files": [
+        {
+          "file": "privacy_policy.txt",
+          "bytes": 6204,
+          "chars": 6204,
+          "tokens_cl100k": 1229,
+          "sha256": "54cedbfb1d729e7b23c30263bc6f89cd47697e9453fb435e5f303267cd8d6ce7"
+        },
+        {
+          "file": "terms_of_service.txt",
+          "bytes": 9479,
+          "chars": 9477,
+          "tokens_cl100k": 1839,
+          "sha256": "ec6c1172d389d5095bf09962431d6e5f16819849b2ecef5f318a9b3410e3680d"
+        }
+      ],
+      "unusable": [],
+      "dups": []
+    },
+    "points": 19,
+    "staleness": {
+      "PRESENT": 15,
+      "ABSENT": 3,
+      "PARTIAL": 1
+    },
+    "points_with_quote": 19,
+    "present_share": 0.789,
+    "review": {
+      "verdict": "pass",
+      "reviewer": "Claude (agent), 2026-11-12, head/middle/tail read",
+      "reason": "both files are Orchid legal text",
+      "files": {
+        "privacy_policy.txt": "Orchid privacy policy (Introduction, Traffic activity, Website-only scope, Consent, Update 'last updated on: Friday, August 16th, 2019'). FLAG: the same policy text appears three times in the file (section headings at lines 1-18, 22-38, 42-63; the copies differ only in line wrapping). Kept: it is the legal document, not a banner or chrome.",
+        "terms_of_service.txt": "Website terms and conditions of Orchid Labs Inc. (cookies, license, hyperlinking, disclaimer). Begins at the 'Cookies' section with no title line."
+      }
+    },
+    "decision": "accept"
+  },
+  {
+    "rank": 2,
+    "service": "moodle",
+    "stratum": 2,
+    "stratum_chunk_range": [
+      7,
+      13
+    ],
+    "v2_chunks": 10,
+    "reasons": [],
+    "docs": {
+      "dir": "moodle",
+      "files": [
+        {
+          "file": "cookies_policy.txt",
+          "bytes": 5199,
+          "chars": 5163,
+          "tokens_cl100k": 1057,
+          "sha256": "a4be2d8aacd02ca9f5c504fb0818a3b0d215baaff62cab5353c33e99cb5ddf03"
+        },
+        {
+          "file": "point_source.txt",
+          "bytes": 1476,
+          "chars": 1464,
+          "tokens_cl100k": 299,
+          "sha256": "3f96bfee5dd89c4332a7bd2d61aff61668653cb7ea2adeb9438667d3364bf392"
+        },
+        {
+          "file": "privacy_notice.txt",
+          "bytes": 24888,
+          "chars": 24724,
+          "tokens_cl100k": 4892,
+          "sha256": "0e2708ff6609bab730e6464e3dda19418fa67d35e3b56b74fedc158c7c58c6c4"
+        }
+      ],
+      "unusable": [],
+      "dups": []
+    },
+    "points": 22,
+    "staleness": {
+      "PRESENT": 17,
+      "NO QUOTE": 5
+    },
+    "points_with_quote": 17,
+    "present_share": 1.0,
+    "review": {
+      "verdict": "pass",
+      "reviewer": "Claude (agent), 2026-11-12, head/middle/tail read",
+      "reason": "privacy notice and cookies policy are Moodle Pty Ltd legal text; point_source.txt is the Moodle Shop refunds/exchanges page",
+      "files": {
+        "privacy_notice.txt": "Moodle Pty Ltd Privacy Notice; first line carries WordPress byline/date chrome 'Privacy NoticeChrisApril 4, 2019October 4, 2021'; ends with a processing table and 'Close'.",
+        "cookies_policy.txt": "Moodle Cookies Policy ('Effective: 6 June 2018'), same byline chrome on line 1; ends with the cookie table.",
+        "point_source.txt": "Moodle Shop refunds/exchanges FAQ (manifest line 1810, https://moodle.com/faq/refunds-exchanges/), with help-centre feedback chrome at the end ('Was this article helpful?'). FLAG: manifest line 1809 wrote a different 'Point Source' (MoodleCloud data-hosting FAQ, 865 chars) to the same file name, so that page is not on disk; the one point citing it has no quote. Kept: it is a policy page of the service, cited by one point."
+      }
+    },
+    "decision": "accept"
+  },
+  {
+    "rank": 3,
+    "service": "bandcamp",
+    "stratum": 3,
+    "stratum_chunk_range": [
+      13,
+      26
+    ],
+    "v2_chunks": 23,
+    "reasons": [],
+    "docs": {
+      "dir": "bandcamp",
+      "files": [
+        {
+          "file": "copyright_policy.txt",
+          "bytes": 8096,
+          "chars": 8084,
+          "tokens_cl100k": 1582,
+          "sha256": "ebfbbd4cbc91fa2eeb8f5dbbbf380dce498ff81350f8737488c368977e464644"
+        },
+        {
+          "file": "privacy_policy.txt",
+          "bytes": 23389,
+          "chars": 23289,
+          "tokens_cl100k": 4462,
+          "sha256": "df0406b1fb36ca5c8167924355416267924cafae3b5c3fd247d251b106168b4d"
+        },
+        {
+          "file": "terms_of_use.txt",
+          "bytes": 52152,
+          "chars": 51885,
+          "tokens_cl100k": 10025,
+          "sha256": "cc04ee16db812cc8d4160a902f9405bf45d3744329116d4e619e7837652ced76"
+        }
+      ],
+      "unusable": [],
+      "dups": []
+    },
+    "points": 41,
+    "staleness": {
+      "PRESENT": 41
+    },
+    "points_with_quote": 41,
+    "present_share": 1.0,
+    "review": {
+      "verdict": "pass",
+      "reviewer": "Claude (agent), 2026-11-12, head/middle/tail read",
+      "reason": "all three files are Bandcamp legal documents wrapped in site navigation chrome (chrome is part of the file, not the whole file)",
+      "files": {
+        "terms_of_use.txt": "Bandcamp Terms of Use, 'Effective Date: November 17, 2017', ends with the change log. FLAG: about 10 lines of bandcamp.com site navigation at the top (genre list, 'sign up', 'log in', gift cards, email-verification notice) and about 60 lines of footer links and language menu at the end; the legal text between is complete.",
+        "privacy_policy.txt": "Bandcamp Privacy Policy, 'Effective Date: May 25, 2018'. FLAG: about 10 lines of bandcamp.com site navigation at the top (genre list, 'sign up', 'log in', gift cards, email-verification notice) and about 60 lines of footer links and language menu at the end; the legal text between is complete.",
+        "copyright_policy.txt": "Bandcamp Intellectual Property Policy (DMCA). FLAG: about 10 lines of bandcamp.com site navigation at the top (genre list, 'sign up', 'log in', gift cards, email-verification notice) and about 60 lines of footer links and language menu at the end; the legal text between is complete."
+      }
+    },
+    "decision": "accept"
+  },
+  {
+    "rank": 4,
+    "service": "forbes",
+    "stratum": 4,
+    "stratum_chunk_range": [
+      26,
+      312
+    ],
+    "v2_chunks": 66,
+    "reasons": [],
+    "docs": {
+      "dir": "forbes",
+      "files": [
+        {
+          "file": "point_source.txt",
+          "bytes": 103108,
+          "chars": 102753,
+          "tokens_cl100k": 19551,
+          "sha256": "c56fa8214a22e7aea81ed3fe1c71d8216ef434a0f97e8a52af8ed183aa696059"
+        },
+        {
+          "file": "privacy_statement.txt",
+          "bytes": 103108,
+          "chars": 102753,
+          "tokens_cl100k": 19551,
+          "sha256": "c56fa8214a22e7aea81ed3fe1c71d8216ef434a0f97e8a52af8ed183aa696059"
+        },
+        {
+          "file": "terms_and_conditions.txt",
+          "bytes": 43356,
+          "chars": 43276,
+          "tokens_cl100k": 8856,
+          "sha256": "71a47e9f439634a4f47003c629b203eed1c614801cb4a039dff97ac8dee7f72c"
+        }
+      ],
+      "unusable": [],
+      "dups": [
+        {
+          "a": "point_source.txt",
+          "b": "privacy_statement.txt",
+          "exact": true,
+          "jaccard8": 1.0,
+          "containment8": 1.0
+        }
+      ]
+    },
+    "points": 26,
+    "staleness": {
+      "PRESENT": 19,
+      "PARTIAL": 4,
+      "ABSENT": 3
+    },
+    "points_with_quote": 26,
+    "present_share": 0.731,
+    "review": {
+      "verdict": "pass",
+      "reviewer": "Claude (agent), 2026-11-12, head/middle/tail read",
+      "reason": "Forbes Media privacy statement and terms of service; point_source.txt is an exact duplicate of privacy_statement.txt and is left out of the v4 tree",
+      "leave_out": {
+        "point_source.txt": "exact duplicate (identical sha256, 103,108 bytes) of privacy_statement.txt; manifest.jsonl line 133 'Point Source' https://www.forbes.com/privacy/english/#5629dfb53061 is the same page as line 132 with a different #fragment"
+      },
+      "files": {
+        "privacy_statement.txt": "FORBES MEDIA PRIVACY STATEMENT, 'Last updated: April 23, 2026'; ends inside the CCPA category table (table rendered as '|'-separated text).",
+        "terms_and_conditions.txt": "FORBES Terms of Service, 'Revised and posted as of the Effective Date: March 31, 2024'; ends with 'Service Contact'. Clean, no chrome.",
+        "point_source.txt": "see leave_out"
+      }
+    },
+    "decision": "accept"
+  },
+  {
+    "rank": 5,
+    "service": "alan thomson simulation",
+    "stratum": 1,
+    "stratum_chunk_range": [
+      1,
+      6
+    ],
+    "v2_chunks": 4,
+    "reasons": [],
+    "docs": {
+      "dir": "alan_thomson_simulation",
+      "files": [
+        {
+          "file": "privacy_policy.txt",
+          "bytes": 8222,
+          "chars": 8186,
+          "tokens_cl100k": 1577,
+          "sha256": "e79e3dbb8bd833dec2bfc930c604d3a9416e6b5aebe375fea0bcec69f1bdbd21"
+        },
+        {
+          "file": "terms_and_conditions.txt",
+          "bytes": 6932,
+          "chars": 6902,
+          "tokens_cl100k": 1391,
+          "sha256": "2fc85b9f533641ddf0ee99a848270da075f72eda8f375ffa3c327541b5d02549"
+        }
+      ],
+      "unusable": [],
+      "dups": []
+    },
+    "points": 32,
+    "staleness": {
+      "PRESENT": 29,
+      "NO QUOTE": 3
+    },
+    "points_with_quote": 29,
+    "present_share": 1.0,
+    "review": {
+      "verdict": "pass",
+      "reviewer": "Claude (agent), 2026-11-12, head/middle/tail read",
+      "reason": "both files are Alan Thomson Simulation Limited legal text (template-based, with unfilled '[Business name & other trading names]' placeholder in the privacy notice)",
+      "files": {
+        "privacy_policy.txt": "'Privacy Policy Notice' served by Alan Thomson Simulation Limited; GDPR/PECR template text; ends with a resources link list. No chrome.",
+        "terms_and_conditions.txt": "'Generic Terms of Service' of ALAN THOMSON SIMULATION LIMITED (UK company 11784130); ends with limitation of liability. No chrome."
+      }
+    },
+    "decision": "accept"
+  },
+  {
+    "rank": 6,
+    "service": "sparknotes",
+    "stratum": 2,
+    "stratum_chunk_range": [
+      7,
+      13
+    ],
+    "v2_chunks": 11,
+    "reasons": [],
+    "docs": {
+      "dir": "sparknotes",
+      "files": [
+        {
+          "file": "terms_of_use.txt",
+          "bytes": 45716,
+          "chars": 45623,
+          "tokens_cl100k": 8814,
+          "sha256": "342c7efad10efcc5198c75d3513ce69bbbd15cad1a1b43a809a409662f77f1c4"
+        }
+      ],
+      "unusable": [],
+      "dups": []
+    },
+    "points": 21,
+    "staleness": {
+      "PRESENT": 21
+    },
+    "points_with_quote": 21,
+    "present_share": 1.0,
+    "review": {
+      "verdict": "pass",
+      "reviewer": "Claude (agent), 2026-11-12, head/middle/tail read",
+      "reason": "SparkNotes Terms of Use wrapped in site navigation",
+      "files": {
+        "terms_of_use.txt": "SparkNotes Terms of Use ('These terms were last revised on August 6, 2010.'). FLAG: about 30 lines of site search/menu chrome at the top (book titles, 'No Fear Shakespeare', sweepstakes links) and footer links at the end ('Copyright (c) 2020 SparkNotes LLC')."
+      }
+    },
+    "decision": "accept"
+  }
+]

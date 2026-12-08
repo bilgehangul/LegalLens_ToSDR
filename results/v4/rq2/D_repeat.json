@@ -1,0 +1,421 @@
+{
+  "generated": "2026-11-13T05:28:06Z",
+  "arms": {
+    "e2b-zs": {
+      "runs": [
+        "results/runs/v4_e2b-zs_1112_2130",
+        "results/runs/v4_e2b-zs-rep2_1113_0115",
+        "results/runs/v4_e2b-zs-rep3_1113_0115"
+      ],
+      "chunks_compared": 73,
+      "chunks_dropped_manifest_mismatch": 0,
+      "cited_sentences_per_run": [
+        2204,
+        2252,
+        2143
+      ],
+      "sentence_recurrence_mean": 0.738431449584224,
+      "sentence_jaccard_mean": 0.5852130659431326,
+      "sentences_cited_by_every_run_share": 0.444015444015444,
+      "findings_per_run": [
+        815,
+        744,
+        693
+      ],
+      "finding_recurrence": {
+        "estimate": 0.61101243339254,
+        "ci95": [
+          0.5622990353697749,
+          0.6616751269035533
+        ],
+        "n": 4504,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "grade_units": 2111,
+      "alpha_ordinal": {
+        "estimate": 0.8349391084028649,
+        "ci95": [
+          0.7852989624469843,
+          0.8806586720341082
+        ],
+        "n": 2111,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_nominal": {
+        "estimate": 0.8046770208415392,
+        "ci95": [
+          0.7601386709032564,
+          0.8464752554525045
+        ],
+        "n": 2111,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_ordinal_by_first_grade": {
+        "good": 0.12333574305821005,
+        "neutral": 0.15446012723635638,
+        "bad": 0.11158223447457527,
+        "blocker": 0.09538902168518071
+      },
+      "rq1_matcher_spread": {
+        "n_findings": {
+          "mean": 758.6666666666666,
+          "sd": 61.69548875998417,
+          "min": 700,
+          "max": 823,
+          "n_runs": 3
+        },
+        "n_matched": {
+          "mean": 371.6666666666667,
+          "sd": 35.90728802532062,
+          "min": 331,
+          "max": 399,
+          "n_runs": 3
+        },
+        "coverage_live_points": {
+          "mean": 0.5136298421807748,
+          "sd": 0.0510082893389704,
+          "min": 0.4562410329985653,
+          "max": 0.5538020086083214,
+          "n_runs": 3
+        },
+        "judgment_exact": {
+          "mean": 0.39759671081025827,
+          "sd": 0.005803661249775243,
+          "min": 0.39097744360902253,
+          "max": 0.40181268882175225,
+          "n_runs": 3
+        },
+        "same_clause_exact": {
+          "mean": 0.4280012440389799,
+          "sd": 0.01734582328064258,
+          "min": 0.41037735849056606,
+          "max": 0.44505494505494503,
+          "n_runs": 3
+        },
+        "n_same_clause": {
+          "mean": 201.33333333333334,
+          "sd": 16.772994167212165,
+          "min": 182,
+          "max": 212,
+          "n_runs": 3
+        }
+      },
+      "matcher_missing_commands": []
+    },
+    "e4b-zs": {
+      "runs": [
+        "results/runs/v4_e4b-zs_1112_2130",
+        "results/runs/v4_e4b-zs-rep2_1113_0115",
+        "results/runs/v4_e4b-zs-rep3_1113_0115"
+      ],
+      "chunks_compared": 73,
+      "chunks_dropped_manifest_mismatch": 0,
+      "cited_sentences_per_run": [
+        2366,
+        2366,
+        2366
+      ],
+      "sentence_recurrence_mean": 1.0,
+      "sentence_jaccard_mean": 1.0,
+      "sentences_cited_by_every_run_share": 1.0,
+      "findings_per_run": [
+        1392,
+        1346,
+        1463
+      ],
+      "finding_recurrence": {
+        "estimate": 0.8326588907403,
+        "ci95": [
+          0.7975261655566127,
+          0.8734756097560976
+        ],
+        "n": 8402,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "grade_units": 2366,
+      "alpha_ordinal": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 2366,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_nominal": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 2366,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_ordinal_by_first_grade": {
+        "good": 1.0,
+        "neutral": 1.0,
+        "bad": 1.0,
+        "blocker": 1.0
+      },
+      "rq1_matcher_spread": {
+        "n_findings": {
+          "mean": 1424,
+          "sd": 62.7933117457584,
+          "min": 1365,
+          "max": 1490,
+          "n_runs": 3
+        },
+        "n_matched": {
+          "mean": 484.6666666666667,
+          "sd": 5.131601439446884,
+          "min": 479,
+          "max": 489,
+          "n_runs": 3
+        },
+        "coverage_live_points": {
+          "mean": 0.6724055475848877,
+          "sd": 0.008283361107455206,
+          "min": 0.6628407460545194,
+          "max": 0.6771879483500718,
+          "n_runs": 3
+        },
+        "judgment_exact": {
+          "mean": 0.3933209474738042,
+          "sd": 0.013643524902908218,
+          "min": 0.38413361169102295,
+          "max": 0.40899795501022496,
+          "n_runs": 3
+        },
+        "same_clause_exact": {
+          "mean": 0.4608340548340548,
+          "sd": 0.007888678123927417,
+          "min": 0.4523809523809524,
+          "max": 0.468,
+          "n_runs": 3
+        },
+        "n_same_clause": {
+          "mean": 255.33333333333334,
+          "sd": 7.571877794400365,
+          "min": 250,
+          "max": 264,
+          "n_runs": 3
+        }
+      },
+      "matcher_missing_commands": []
+    },
+    "moe-zs": {
+      "runs": [
+        "results/runs/v4_moe-zs_1112_2130",
+        "results/runs/v4_moe-zs-rep2_1113_0115",
+        "results/runs/v4_moe-zs-rep3_1113_0115"
+      ],
+      "chunks_compared": 73,
+      "chunks_dropped_manifest_mismatch": 0,
+      "cited_sentences_per_run": [
+        952,
+        946,
+        998
+      ],
+      "sentence_recurrence_mean": 0.8310509275757145,
+      "sentence_jaccard_mean": 0.7109710692420829,
+      "sentences_cited_by_every_run_share": 0.5998370008149959,
+      "findings_per_run": [
+        464,
+        460,
+        461
+      ],
+      "finding_recurrence": {
+        "estimate": 0.7924187725631769,
+        "ci95": [
+          0.7553559087767795,
+          0.8286792452830188
+        ],
+        "n": 2770,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "grade_units": 933,
+      "alpha_ordinal": {
+        "estimate": 0.9312525418476213,
+        "ci95": [
+          0.896625604623064,
+          0.9611736469448989
+        ],
+        "n": 933,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_nominal": {
+        "estimate": 0.9083216504098621,
+        "ci95": [
+          0.8719409058458922,
+          0.9431599875324497
+        ],
+        "n": 933,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_ordinal_by_first_grade": {
+        "good": 0.2438672438672439,
+        "neutral": 0.11367099999195984,
+        "bad": 0.2068162903345444,
+        "blocker": 0.4464285714285714
+      },
+      "rq1_matcher_spread": {
+        "n_findings": {
+          "mean": 484.3333333333333,
+          "sd": 2.516611478423583,
+          "min": 482,
+          "max": 487,
+          "n_runs": 3
+        },
+        "n_matched": {
+          "mean": 341.6666666666667,
+          "sd": 8.504900548115382,
+          "min": 333,
+          "max": 350,
+          "n_runs": 3
+        },
+        "coverage_live_points": {
+          "mean": 0.46915351506456243,
+          "sd": 0.013149428106042579,
+          "min": 0.45767575322812054,
+          "max": 0.4835007173601148,
+          "n_runs": 3
+        },
+        "judgment_exact": {
+          "mean": 0.3621996432522748,
+          "sd": 0.01506626795542821,
+          "min": 0.3485714285714286,
+          "max": 0.3783783783783784,
+          "n_runs": 3
+        },
+        "same_clause_exact": {
+          "mean": 0.3949153178301554,
+          "sd": 0.01682766878586707,
+          "min": 0.3781094527363184,
+          "max": 0.4117647058823529,
+          "n_runs": 3
+        },
+        "n_same_clause": {
+          "mean": 194.33333333333334,
+          "sd": 7.023769168568492,
+          "min": 187,
+          "max": 201,
+          "n_runs": 3
+        }
+      },
+      "matcher_missing_commands": []
+    },
+    "g327b-zs": {
+      "runs": [
+        "results/runs/v4_g327b-zs_1112_2130",
+        "results/runs/v4_g327b-zs-rep2_1113_0115",
+        "results/runs/v4_g327b-zs-rep3_1113_0115"
+      ],
+      "chunks_compared": 73,
+      "chunks_dropped_manifest_mismatch": 0,
+      "cited_sentences_per_run": [
+        1675,
+        1675,
+        1726
+      ],
+      "sentence_recurrence_mean": 0.8650612522555242,
+      "sentence_jaccard_mean": 0.7753871230643846,
+      "sentences_cited_by_every_run_share": 0.663080684596577,
+      "findings_per_run": [
+        893,
+        882,
+        886
+      ],
+      "finding_recurrence": {
+        "estimate": 0.7933107854190155,
+        "ci95": [
+          0.7413793103448276,
+          0.8493909191583611
+        ],
+        "n": 5322,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "grade_units": 1675,
+      "alpha_ordinal": {
+        "estimate": 0.9380042284933762,
+        "ci95": [
+          0.9114786184855314,
+          0.9617156304495683
+        ],
+        "n": 1675,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_nominal": {
+        "estimate": 0.92809361634541,
+        "ci95": [
+          0.908228607919339,
+          0.9465230081467592
+        ],
+        "n": 1675,
+        "clusters": 25,
+        "valid_reps": 2000
+      },
+      "alpha_ordinal_by_first_grade": {
+        "good": -0.034557485576043545,
+        "neutral": -0.003995123031943937,
+        "bad": -0.0217825678694894,
+        "blocker": -0.1578947368421053
+      },
+      "rq1_matcher_spread": {
+        "n_findings": {
+          "mean": 950.3333333333334,
+          "sd": 8.504900548115382,
+          "min": 944,
+          "max": 960,
+          "n_runs": 3
+        },
+        "n_matched": {
+          "mean": 463,
+          "sd": 8.54400374531753,
+          "min": 455,
+          "max": 472,
+          "n_runs": 3
+        },
+        "coverage_live_points": {
+          "mean": 0.640363462458154,
+          "sd": 0.008766285404028386,
+          "min": 0.6327116212338594,
+          "max": 0.6499282639885222,
+          "n_runs": 3
+        },
+        "judgment_exact": {
+          "mean": 0.3909422498405549,
+          "sd": 0.004517064898273381,
+          "min": 0.3877118644067797,
+          "max": 0.3961038961038961,
+          "n_runs": 3
+        },
+        "same_clause_exact": {
+          "mean": 0.4255402887250854,
+          "sd": 0.00396303585455215,
+          "min": 0.4219409282700422,
+          "max": 0.4297872340425532,
+          "n_runs": 3
+        },
+        "n_same_clause": {
+          "mean": 235,
+          "sd": 2.0,
+          "min": 233,
+          "max": 237,
+          "n_runs": 3
+        }
+      },
+      "matcher_missing_commands": []
+    }
+  }
+}

@@ -1,0 +1,2564 @@
+{
+  "layer": 31,
+  "threshold_rule": "20th percentile of out-of-fold selection scores of reported sentences, per fold",
+  "noticed_rate": {
+    "point_missed_not_quoted": 0.4942528735632184,
+    "point_matched": 0.8861788617886179,
+    "point_missed_quoted_at_stage_a": 0.9
+  },
+  "counts": {
+    "point_missed_not_quoted": 174,
+    "point_matched": 123,
+    "point_missed_quoted_at_stage_a": 20
+  },
+  "noticed_rate_random_unreported": 0.18165467625899281,
+  "noticed_rate_reported": 0.7997373604727511,
+  "missed_minus_random_unreported_ci95": [
+    0.19767610252214543,
+    0.466744109461186
+  ],
+  "points": {
+    "point_missed_not_quoted": [
+      {
+        "point_id": 21357,
+        "service": "10minutemail",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.5286120615962027,
+        "adv_score": -5.423158213491929
+      },
+      {
+        "point_id": 15149,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.07802476202551256,
+        "adv_score": -1.8350899705339976
+      },
+      {
+        "point_id": 15148,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.07802476202551256,
+        "adv_score": -1.8350899705339976
+      },
+      {
+        "point_id": 15155,
+        "service": "alan thomson simulation",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.4704891692349775,
+        "adv_score": -3.9300887501776427
+      },
+      {
+        "point_id": 15152,
+        "service": "alan thomson simulation",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.11160013444045891,
+        "adv_score": -4.752248874180255
+      },
+      {
+        "point_id": 15156,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.8076667663950534,
+        "adv_score": -2.8062479518073578
+      },
+      {
+        "point_id": 15144,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.685643042594219,
+        "adv_score": -3.3658154502095536
+      },
+      {
+        "point_id": 15147,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.7396434381478874,
+        "adv_score": -1.531811232588721
+      },
+      {
+        "point_id": 19713,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.358999459832355,
+        "adv_score": -3.3921269399199696
+      },
+      {
+        "point_id": 20942,
+        "service": "apple services",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": -0.5627356734217375,
+        "adv_score": -0.4803216472213523
+      },
+      {
+        "point_id": 75653,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.6955706416742764,
+        "adv_score": -3.8508556760559864
+      },
+      {
+        "point_id": 75655,
+        "service": "apple services",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.8577883072843164,
+        "adv_score": -1.206588977555879
+      },
+      {
+        "point_id": 75675,
+        "service": "apple services",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.2771424115443986,
+        "adv_score": 3.4423938224368844
+      },
+      {
+        "point_id": 75680,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.2853772031505097,
+        "adv_score": -3.044018539501453
+      },
+      {
+        "point_id": 192317,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.5450590141321203,
+        "adv_score": 0.21723666554066456
+      },
+      {
+        "point_id": 237259,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.7455170253307664,
+        "adv_score": 1.5200175905982278
+      },
+      {
+        "point_id": 240403,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.4757740811469926,
+        "adv_score": 0.6342898642956523
+      },
+      {
+        "point_id": 304999,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.15761128958913773,
+        "adv_score": -1.584327075185659
+      },
+      {
+        "point_id": 156710,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.40422462105607115,
+        "adv_score": 0.6736631591190387
+      },
+      {
+        "point_id": 267970,
+        "service": "apple services",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.5091763585704747,
+        "adv_score": 0.18831410288050598
+      },
+      {
+        "point_id": 5542,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.375634155888047,
+        "adv_score": -2.6097453370347647
+      },
+      {
+        "point_id": 20940,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.248747326815245,
+        "adv_score": -4.104113548135626
+      },
+      {
+        "point_id": 75654,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.5180319855371023,
+        "adv_score": -0.8975201709345619
+      },
+      {
+        "point_id": 5406,
+        "service": "askfm",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -5.160582123687822,
+        "adv_score": -0.7950815327974006
+      },
+      {
+        "point_id": 5389,
+        "service": "askfm",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.731026603064644,
+        "adv_score": 1.5415997832140418
+      },
+      {
+        "point_id": 5412,
+        "service": "askfm",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.093912892766316,
+        "adv_score": 0.2577423144355455
+      },
+      {
+        "point_id": 5410,
+        "service": "askfm",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.3634688810203948,
+        "adv_score": 0.06664109223814352
+      },
+      {
+        "point_id": 5413,
+        "service": "askfm",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.865566925170162,
+        "adv_score": 1.3615361751122852
+      },
+      {
+        "point_id": 5400,
+        "service": "askfm",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.2789028081594362,
+        "adv_score": -4.4441370863405645
+      },
+      {
+        "point_id": 5403,
+        "service": "askfm",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.0599791253481374,
+        "adv_score": -4.57968253909279
+      },
+      {
+        "point_id": 5409,
+        "service": "askfm",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.64176059453747,
+        "adv_score": -3.778850726387075
+      },
+      {
+        "point_id": 5411,
+        "service": "askfm",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.8981854279928514,
+        "adv_score": 2.076897621099103
+      },
+      {
+        "point_id": 7392,
+        "service": "atlassian",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.448910524615922,
+        "adv_score": -4.616006626040635
+      },
+      {
+        "point_id": 24005,
+        "service": "atlassian",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -5.020804241948173,
+        "adv_score": -1.0055556392387335
+      },
+      {
+        "point_id": 24007,
+        "service": "atlassian",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -2.013719695416942,
+        "adv_score": 1.6196592828495553
+      },
+      {
+        "point_id": 24014,
+        "service": "atlassian",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.8392519655113517,
+        "adv_score": -5.232955742971544
+      },
+      {
+        "point_id": 24017,
+        "service": "atlassian",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -4.190765951497086,
+        "adv_score": 1.9766713832993603
+      },
+      {
+        "point_id": 14832,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.574653676425762,
+        "adv_score": -2.6049672214512616
+      },
+      {
+        "point_id": 14831,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -5.483165680005802,
+        "adv_score": -4.227190412290264
+      },
+      {
+        "point_id": 14833,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.9387743022183637,
+        "adv_score": -4.48730780093547
+      },
+      {
+        "point_id": 10233,
+        "service": "bandcamp",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.3766721256421408,
+        "adv_score": -1.2955259174800897
+      },
+      {
+        "point_id": 10226,
+        "service": "bandcamp",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.6489170750542486,
+        "adv_score": -7.498450523944524
+      },
+      {
+        "point_id": 10227,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -1.969124488583549,
+        "adv_score": -0.22196855501809853
+      },
+      {
+        "point_id": 10235,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -1.611811318348596,
+        "adv_score": -5.156445774777802
+      },
+      {
+        "point_id": 10237,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -1.9719646548595213,
+        "adv_score": -5.912702856517896
+      },
+      {
+        "point_id": 10234,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -1.5594126802665587,
+        "adv_score": -3.6482629767820676
+      },
+      {
+        "point_id": 10243,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.9659380860017768,
+        "adv_score": -6.999597068557635
+      },
+      {
+        "point_id": 10230,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.157686896999846,
+        "adv_score": -3.3343090741423147
+      },
+      {
+        "point_id": 10236,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -1.6986817029069414,
+        "adv_score": -4.360209874614103
+      },
+      {
+        "point_id": 10244,
+        "service": "bandcamp",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.446075267748063,
+        "adv_score": -0.05563817231717971
+      },
+      {
+        "point_id": 10283,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.4302963239143445,
+        "adv_score": -1.9817960537614476
+      },
+      {
+        "point_id": 8487,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.698616582383917,
+        "adv_score": -3.0445574556122432
+      },
+      {
+        "point_id": 14844,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.9086692724477139,
+        "adv_score": 3.6756290633415594
+      },
+      {
+        "point_id": 14837,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.8266022929436185,
+        "adv_score": -0.5212963009714162
+      },
+      {
+        "point_id": 14836,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.552936509243579,
+        "adv_score": -4.540750056721229
+      },
+      {
+        "point_id": 14834,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.9387743022183637,
+        "adv_score": -4.48730780093547
+      },
+      {
+        "point_id": 8485,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.2265012903525494,
+        "adv_score": -4.072981521449304
+      },
+      {
+        "point_id": 8484,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.6399471245680712,
+        "adv_score": -6.130007694767655
+      },
+      {
+        "point_id": 14839,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -4.944326289214705,
+        "adv_score": -2.9888702148637853
+      },
+      {
+        "point_id": 14835,
+        "service": "bandcamp",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.6905452856421657,
+        "adv_score": -5.24633444651988
+      },
+      {
+        "point_id": 19554,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.23465692282266026,
+        "adv_score": -5.929651520572689
+      },
+      {
+        "point_id": 19556,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.3786246633477246,
+        "adv_score": -1.5069963891299087
+      },
+      {
+        "point_id": 19557,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.7439156818521244,
+        "adv_score": -1.8921265448404399
+      },
+      {
+        "point_id": 19567,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.143522229739073,
+        "adv_score": -3.339365333979848
+      },
+      {
+        "point_id": 19606,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.2219676489483406,
+        "adv_score": -4.840329029465439
+      },
+      {
+        "point_id": 14946,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.6107085925569131,
+        "adv_score": -1.9721187604782096
+      },
+      {
+        "point_id": 14967,
+        "service": "cisco",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.1759356184636536,
+        "adv_score": -1.5651288730872157
+      },
+      {
+        "point_id": 14970,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.9083171593510238,
+        "adv_score": -2.887188743896804
+      },
+      {
+        "point_id": 14972,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.4909004048643568,
+        "adv_score": -3.7395010151965082
+      },
+      {
+        "point_id": 15010,
+        "service": "cisco",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.8909972953039436,
+        "adv_score": -2.5120403220499847
+      },
+      {
+        "point_id": 15013,
+        "service": "cisco",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.8774224003534865,
+        "adv_score": -0.8765765332311495
+      },
+      {
+        "point_id": 15002,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.2283342099905354,
+        "adv_score": 3.1920408011939547
+      },
+      {
+        "point_id": 15014,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.4369172852929109,
+        "adv_score": 4.250234131855549
+      },
+      {
+        "point_id": 16771,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.9556929547402726,
+        "adv_score": -2.542242822587932
+      },
+      {
+        "point_id": 16772,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.3247797181794079,
+        "adv_score": -4.700402454519761
+      },
+      {
+        "point_id": 16784,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.503257549555838,
+        "adv_score": 1.9529890514326698
+      },
+      {
+        "point_id": 16790,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.047080861533917,
+        "adv_score": -1.3576392809387743
+      },
+      {
+        "point_id": 16794,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.9744354290259576,
+        "adv_score": -2.4011392348210614
+      },
+      {
+        "point_id": 16793,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.9744354290259576,
+        "adv_score": -2.4011392348210614
+      },
+      {
+        "point_id": 16797,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.2198013897085844,
+        "adv_score": 2.3398987876054878
+      },
+      {
+        "point_id": 16806,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.6041727536718193,
+        "adv_score": -1.4755065961734761
+      },
+      {
+        "point_id": 16789,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -5.735299669105917,
+        "adv_score": -4.092107123309189
+      },
+      {
+        "point_id": 16795,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.9744354290259576,
+        "adv_score": -2.4011392348210614
+      },
+      {
+        "point_id": 16780,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -4.269761179767538,
+        "adv_score": -1.5189677741036218
+      },
+      {
+        "point_id": 16820,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.7871812653581403,
+        "adv_score": -6.838954627442897
+      },
+      {
+        "point_id": 16792,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.3302868084791504,
+        "adv_score": -2.426639903532847
+      },
+      {
+        "point_id": 16801,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.3411438783740648,
+        "adv_score": -4.500280103069706
+      },
+      {
+        "point_id": 6817,
+        "service": "crowdmark",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.1735380581339419,
+        "adv_score": -4.583948109953674
+      },
+      {
+        "point_id": 6800,
+        "service": "crowdmark",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.894282113674953,
+        "adv_score": -3.3119493930459463
+      },
+      {
+        "point_id": 6812,
+        "service": "crowdmark",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -1.8189481547756605,
+        "adv_score": 1.8762414516148578
+      },
+      {
+        "point_id": 6808,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.6560623635188265,
+        "adv_score": 2.2567206869227254
+      },
+      {
+        "point_id": 20543,
+        "service": "doctolib",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.1148812321199264,
+        "adv_score": -4.6022920802719165
+      },
+      {
+        "point_id": 20544,
+        "service": "doctolib",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.5321797861457624,
+        "adv_score": -2.94043479516647
+      },
+      {
+        "point_id": 23338,
+        "service": "doctolib",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.2685436579002114,
+        "adv_score": -3.6728998255586416
+      },
+      {
+        "point_id": 17231,
+        "service": "expressvpn",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.9937262415587,
+        "adv_score": -5.239269398465758
+      },
+      {
+        "point_id": 23090,
+        "service": "expressvpn",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.7214398253291237,
+        "adv_score": -4.242590347846331
+      },
+      {
+        "point_id": 31663,
+        "service": "forbes",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.750704685381162,
+        "adv_score": -4.435002394561661
+      },
+      {
+        "point_id": 31664,
+        "service": "forbes",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.337254785464154,
+        "adv_score": -1.7316583690938474
+      },
+      {
+        "point_id": 31654,
+        "service": "forbes",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": -0.44180449070659433,
+        "adv_score": 1.1791092557231142
+      },
+      {
+        "point_id": 8729,
+        "service": "fur affinity",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.1140994451261101,
+        "adv_score": -0.17458419987809926
+      },
+      {
+        "point_id": 20013,
+        "service": "google analytics",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.6601707520338183,
+        "adv_score": -3.7883596039012453
+      },
+      {
+        "point_id": 20022,
+        "service": "google analytics",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.830968350234092,
+        "adv_score": 3.3662927557344773
+      },
+      {
+        "point_id": 20016,
+        "service": "google analytics",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.6532295445689171,
+        "adv_score": -2.6889413032392273
+      },
+      {
+        "point_id": 20031,
+        "service": "google analytics",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.8291998139039296,
+        "adv_score": 5.700674290155902
+      },
+      {
+        "point_id": 20030,
+        "service": "google analytics",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.6298689743026964,
+        "adv_score": -1.5791697943233396
+      },
+      {
+        "point_id": 20027,
+        "service": "google analytics",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.157410388308922,
+        "adv_score": -0.0451585256759488
+      },
+      {
+        "point_id": 20024,
+        "service": "google analytics",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -4.0327171922240925,
+        "adv_score": 0.543411945842617
+      },
+      {
+        "point_id": 20020,
+        "service": "google analytics",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.274148379819887,
+        "adv_score": -0.4374310905541463
+      },
+      {
+        "point_id": 20028,
+        "service": "google analytics",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.535579726747237,
+        "adv_score": -0.8008739145716555
+      },
+      {
+        "point_id": 21645,
+        "service": "instabridge",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.6490530634579739,
+        "adv_score": 5.373978448628835
+      },
+      {
+        "point_id": 29873,
+        "service": "leetify",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.8583227527881321,
+        "adv_score": -0.6852977044714113
+      },
+      {
+        "point_id": 29875,
+        "service": "leetify",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.117815249316431,
+        "adv_score": -1.7098761608730833
+      },
+      {
+        "point_id": 318355,
+        "service": "leetify",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.6981367977582722,
+        "adv_score": -1.2833313250478033
+      },
+      {
+        "point_id": 29199,
+        "service": "moodle",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.3660723794064085,
+        "adv_score": -3.234561462030592
+      },
+      {
+        "point_id": 29214,
+        "service": "moodle",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.341678439836341,
+        "adv_score": -2.85357679753662
+      },
+      {
+        "point_id": 29228,
+        "service": "moodle",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.804169607474816,
+        "adv_score": -3.6291559556978155
+      },
+      {
+        "point_id": 13295,
+        "service": "nextdns",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.30083978580274673,
+        "adv_score": -1.9294059606964697
+      },
+      {
+        "point_id": 8270,
+        "service": "nextdns",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.2980967199780551,
+        "adv_score": -3.302429365237752
+      },
+      {
+        "point_id": 13224,
+        "service": "orchid vpn",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.578709443320047,
+        "adv_score": -1.2697768958863023
+      },
+      {
+        "point_id": 13226,
+        "service": "orchid vpn",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.4054689982867701,
+        "adv_score": -3.3529350679447285
+      },
+      {
+        "point_id": 15495,
+        "service": "orchid vpn",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.244002695681247,
+        "adv_score": 1.6555471087825393
+      },
+      {
+        "point_id": 6423,
+        "service": "pexgle",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.6777701253915858,
+        "adv_score": -3.42353956907583
+      },
+      {
+        "point_id": 20199,
+        "service": "pexgle",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.6401128906342617,
+        "adv_score": -5.0822385499977125
+      },
+      {
+        "point_id": 20200,
+        "service": "pexgle",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.4034131216636552,
+        "adv_score": -5.138317522171571
+      },
+      {
+        "point_id": 20214,
+        "service": "pexgle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.1777401579642843,
+        "adv_score": -2.405224214219678
+      },
+      {
+        "point_id": 20207,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.590008200130748,
+        "adv_score": 1.4132060105693136
+      },
+      {
+        "point_id": 20205,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.7005823241340794,
+        "adv_score": -1.5201467184655453
+      },
+      {
+        "point_id": 20219,
+        "service": "pexgle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.237449048201601,
+        "adv_score": -6.386810768278192
+      },
+      {
+        "point_id": 20217,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.782217486925787,
+        "adv_score": 0.47646589753049184
+      },
+      {
+        "point_id": 20208,
+        "service": "pexgle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -5.0085161603535635,
+        "adv_score": -3.602950457930525
+      },
+      {
+        "point_id": 20215,
+        "service": "pexgle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.285004956147555,
+        "adv_score": 1.0595344093933834
+      },
+      {
+        "point_id": 20213,
+        "service": "pexgle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.1777401579642843,
+        "adv_score": -2.405224214219678
+      },
+      {
+        "point_id": 20198,
+        "service": "pexgle",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.16545375989795552,
+        "adv_score": -5.733769237679061
+      },
+      {
+        "point_id": 28544,
+        "service": "privacy guides",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.6318666732255664,
+        "adv_score": -2.998094052046201
+      },
+      {
+        "point_id": 28540,
+        "service": "privacy guides",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.4371718872755483,
+        "adv_score": -1.7273625792999658
+      },
+      {
+        "point_id": 28541,
+        "service": "privacy guides",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.23156905378288295,
+        "adv_score": -3.0183397212155256
+      },
+      {
+        "point_id": 28543,
+        "service": "privacy guides",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.084809256812068,
+        "adv_score": -3.102185269765531
+      },
+      {
+        "point_id": 26869,
+        "service": "privacy guides",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.2119500858867531,
+        "adv_score": -3.7708047630693073
+      },
+      {
+        "point_id": 8678,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.7308304193314434,
+        "adv_score": -2.3575240099431882
+      },
+      {
+        "point_id": 8679,
+        "service": "sparknotes",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.3307188910511356,
+        "adv_score": -0.3231510449040227
+      },
+      {
+        "point_id": 8690,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.8680836209547365,
+        "adv_score": -5.618344232372564
+      },
+      {
+        "point_id": 8682,
+        "service": "sparknotes",
+        "polarity": "blocker",
+        "noticed": false,
+        "sel_score": -3.14348844612673,
+        "adv_score": -0.7594509348180947
+      },
+      {
+        "point_id": 8691,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.8255262440707725,
+        "adv_score": -3.6396272866814474
+      },
+      {
+        "point_id": 8694,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.0099446269823047,
+        "adv_score": -4.140056024464095
+      },
+      {
+        "point_id": 8683,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.8903238533114779,
+        "adv_score": -0.8502661698494631
+      },
+      {
+        "point_id": 8688,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.04633106471591608,
+        "adv_score": -4.187811719037748
+      },
+      {
+        "point_id": 8680,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.6539047292582119,
+        "adv_score": -1.5793110341841914
+      },
+      {
+        "point_id": 8685,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.5207738556989421,
+        "adv_score": -4.38885959960182
+      },
+      {
+        "point_id": 876,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.5230738071679504,
+        "adv_score": -3.8406650350586062
+      },
+      {
+        "point_id": 1015,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -6.088903287365494,
+        "adv_score": -1.5089512847275461
+      },
+      {
+        "point_id": 1347,
+        "service": "tumblr",
+        "polarity": "blocker",
+        "noticed": false,
+        "sel_score": -2.075259954061883,
+        "adv_score": -0.9660638292167094
+      },
+      {
+        "point_id": 965,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.4104391791722746,
+        "adv_score": 0.27540795416250496
+      },
+      {
+        "point_id": 20055,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -5.247663815697673,
+        "adv_score": -2.9598888661886855
+      },
+      {
+        "point_id": 20039,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.3652547800520876,
+        "adv_score": -1.637018048712122
+      },
+      {
+        "point_id": 20051,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -3.6436880125082283,
+        "adv_score": -4.921036939779459
+      },
+      {
+        "point_id": 20046,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.123564985671644,
+        "adv_score": -3.8733618557314564
+      },
+      {
+        "point_id": 20048,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.6111731873318411,
+        "adv_score": -2.687768772255802
+      },
+      {
+        "point_id": 20045,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.560053963506337,
+        "adv_score": -0.13665390193957117
+      },
+      {
+        "point_id": 20042,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.7991177445380693,
+        "adv_score": 4.8648021977918
+      },
+      {
+        "point_id": 20066,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.792702675890963,
+        "adv_score": 3.007521890352505
+      },
+      {
+        "point_id": 20054,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.369231836763153,
+        "adv_score": 2.6876457740224016
+      },
+      {
+        "point_id": 20067,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.6952261103812791,
+        "adv_score": 1.747055809107362
+      },
+      {
+        "point_id": 20074,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.120182694357253,
+        "adv_score": -2.822965557764816
+      },
+      {
+        "point_id": 20070,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.5663213411678871,
+        "adv_score": -0.24341418771609247
+      },
+      {
+        "point_id": 20053,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.090653495621925,
+        "adv_score": 1.9477031893960586
+      },
+      {
+        "point_id": 26946,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.4543044687289677,
+        "adv_score": -0.3797155594611188
+      },
+      {
+        "point_id": 26944,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.7731143584414664,
+        "adv_score": -3.589091461768612
+      },
+      {
+        "point_id": 26943,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.7808318744539977,
+        "adv_score": -0.9578324608275328
+      },
+      {
+        "point_id": 20057,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.2800491364214297,
+        "adv_score": -1.2436659971288004
+      },
+      {
+        "point_id": 35050,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.485163247501518,
+        "adv_score": -2.18089511723571
+      },
+      {
+        "point_id": 35047,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.21593841425703,
+        "adv_score": -2.797450794815048
+      },
+      {
+        "point_id": 35048,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.5305286460866947,
+        "adv_score": -7.608386372075903
+      },
+      {
+        "point_id": 35051,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -4.009094751501748,
+        "adv_score": -2.778642094246537
+      },
+      {
+        "point_id": 19943,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 1.6759283287203326,
+        "adv_score": 1.44734825421965
+      }
+    ],
+    "point_matched": [
+      {
+        "point_id": 21366,
+        "service": "10minutemail",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.7803462127252416,
+        "adv_score": 3.320875820140885
+      },
+      {
+        "point_id": 21365,
+        "service": "10minutemail",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.38709740861983954,
+        "adv_score": 4.4943358271133995
+      },
+      {
+        "point_id": 21359,
+        "service": "10minutemail",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.4009621197448912,
+        "adv_score": -5.27601681497738
+      },
+      {
+        "point_id": 15154,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.5254646879963203,
+        "adv_score": -1.0532650974436935
+      },
+      {
+        "point_id": 15160,
+        "service": "alan thomson simulation",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.07676352555125199,
+        "adv_score": 2.3081474741665953
+      },
+      {
+        "point_id": 15141,
+        "service": "alan thomson simulation",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.7586855959762118,
+        "adv_score": 0.25175321070565815
+      },
+      {
+        "point_id": 15142,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.6503832169650567,
+        "adv_score": -2.57718550337759
+      },
+      {
+        "point_id": 15625,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.9332370526987226,
+        "adv_score": -0.305613829289725
+      },
+      {
+        "point_id": 15624,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.3980445393262984,
+        "adv_score": -1.493958497407121
+      },
+      {
+        "point_id": 15623,
+        "service": "alan thomson simulation",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.9018794569382025,
+        "adv_score": -3.2869913599862706
+      },
+      {
+        "point_id": 15143,
+        "service": "alan thomson simulation",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.95965524177779,
+        "adv_score": -2.2746763764222138
+      },
+      {
+        "point_id": 20941,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.7102180135417968,
+        "adv_score": -2.793463907285773
+      },
+      {
+        "point_id": 75635,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.6405979394387824,
+        "adv_score": -0.0517611228624717
+      },
+      {
+        "point_id": 75656,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.32138058400272,
+        "adv_score": -2.7650048117250607
+      },
+      {
+        "point_id": 75642,
+        "service": "apple services",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.3495991489930761,
+        "adv_score": -4.028423671097867
+      },
+      {
+        "point_id": 197095,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.5108913905788723,
+        "adv_score": -0.019273672234322525
+      },
+      {
+        "point_id": 233204,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.03629222185585057,
+        "adv_score": -2.9859325455582866
+      },
+      {
+        "point_id": 5402,
+        "service": "askfm",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.1185848316669476,
+        "adv_score": -5.775086178700015
+      },
+      {
+        "point_id": 5404,
+        "service": "askfm",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.581275565669469,
+        "adv_score": -3.3310717831412298
+      },
+      {
+        "point_id": 5209,
+        "service": "atlassian",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.7124808657933657,
+        "adv_score": 0.5847509612251973
+      },
+      {
+        "point_id": 5203,
+        "service": "atlassian",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.09699534418805955,
+        "adv_score": -4.845455152851504
+      },
+      {
+        "point_id": 7709,
+        "service": "atlassian",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.5646521058654184,
+        "adv_score": -0.7569706447366658
+      },
+      {
+        "point_id": 24008,
+        "service": "atlassian",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.7722163347975552,
+        "adv_score": -4.661960744162599
+      },
+      {
+        "point_id": 8383,
+        "service": "bandcamp",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.5763278428550072,
+        "adv_score": -1.4832877468277592
+      },
+      {
+        "point_id": 14840,
+        "service": "bandcamp",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.021391662291537,
+        "adv_score": -2.8869498974573036
+      },
+      {
+        "point_id": 19553,
+        "service": "chapril",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.06603750288592725,
+        "adv_score": -2.8893486225971134
+      },
+      {
+        "point_id": 19559,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.8826497753810099,
+        "adv_score": -4.3139068658532205
+      },
+      {
+        "point_id": 19568,
+        "service": "chapril",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.8705645806121494,
+        "adv_score": -1.0739837052241905
+      },
+      {
+        "point_id": 14927,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.055000825447228,
+        "adv_score": 0.23533188753958578
+      },
+      {
+        "point_id": 14924,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.32513694448189856,
+        "adv_score": -2.015725559894583
+      },
+      {
+        "point_id": 14938,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.3351217034122778,
+        "adv_score": -1.4432846224747777
+      },
+      {
+        "point_id": 14937,
+        "service": "cisco",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": 1.3351217034122778,
+        "adv_score": -1.4432846224747777
+      },
+      {
+        "point_id": 14945,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.3351217034122778,
+        "adv_score": -1.4432846224747777
+      },
+      {
+        "point_id": 14968,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.811850020988861,
+        "adv_score": -0.9782308501006198
+      },
+      {
+        "point_id": 14978,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.1935439467468179,
+        "adv_score": -4.632420030257816
+      },
+      {
+        "point_id": 14979,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.4653108391755585,
+        "adv_score": -3.214598487821447
+      },
+      {
+        "point_id": 14980,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.2794324840499476,
+        "adv_score": -2.3456144252039914
+      },
+      {
+        "point_id": 14966,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.7258510138532233,
+        "adv_score": -5.406646455034295
+      },
+      {
+        "point_id": 14936,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.2375506980334814,
+        "adv_score": -2.9950908370152765
+      },
+      {
+        "point_id": 14969,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.811850020988861,
+        "adv_score": -0.9782308501006198
+      },
+      {
+        "point_id": 14993,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.25212589053537116,
+        "adv_score": 0.6812251748851943
+      },
+      {
+        "point_id": 14982,
+        "service": "cisco",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.18468606733245974,
+        "adv_score": 2.125197988294157
+      },
+      {
+        "point_id": 16768,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.366672408900409,
+        "adv_score": -3.463936572591538
+      },
+      {
+        "point_id": 16774,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.0720363327056974,
+        "adv_score": -0.31169063981614364
+      },
+      {
+        "point_id": 16775,
+        "service": "crain's chicago business",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": 1.0720363327056974,
+        "adv_score": 0.11497929474590007
+      },
+      {
+        "point_id": 16786,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.4388539607195137,
+        "adv_score": 0.5666762085542136
+      },
+      {
+        "point_id": 16791,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.189310212878285,
+        "adv_score": -3.6129275424012786
+      },
+      {
+        "point_id": 16766,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.4364915075072715,
+        "adv_score": -2.136284639667637
+      },
+      {
+        "point_id": 16773,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 1.0720363327056974,
+        "adv_score": -0.31169063981614364
+      },
+      {
+        "point_id": 16815,
+        "service": "crain's chicago business",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.111288025417032,
+        "adv_score": -6.053442765911482
+      },
+      {
+        "point_id": 16783,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.7985969575236607,
+        "adv_score": -0.873454800434903
+      },
+      {
+        "point_id": 16767,
+        "service": "crain's chicago business",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.366672408900409,
+        "adv_score": -3.463936572591538
+      },
+      {
+        "point_id": 6796,
+        "service": "crowdmark",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.3469455508419568,
+        "adv_score": -3.7326892283149684
+      },
+      {
+        "point_id": 6815,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.23341069923930435,
+        "adv_score": 0.5329992427333488
+      },
+      {
+        "point_id": 6814,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.9261965080175534,
+        "adv_score": 0.006218237293476037
+      },
+      {
+        "point_id": 6799,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 2.4329965067397734,
+        "adv_score": 0.5783550572488787
+      },
+      {
+        "point_id": 6806,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.19408255109003436,
+        "adv_score": -0.2822143505334984
+      },
+      {
+        "point_id": 6803,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.5146311587527497,
+        "adv_score": 0.09620027704609901
+      },
+      {
+        "point_id": 23331,
+        "service": "doctolib",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -4.17515092593707,
+        "adv_score": -2.0653077482635496
+      },
+      {
+        "point_id": 23329,
+        "service": "doctolib",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -3.450879534987204,
+        "adv_score": -3.450755772437023
+      },
+      {
+        "point_id": 31653,
+        "service": "forbes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.7110210349270996,
+        "adv_score": -1.6920326059641324
+      },
+      {
+        "point_id": 31652,
+        "service": "forbes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.4515402227225471,
+        "adv_score": -4.241819909205184
+      },
+      {
+        "point_id": 5666,
+        "service": "fur affinity",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 3.972044561629826,
+        "adv_score": -0.16252408647628247
+      },
+      {
+        "point_id": 5662,
+        "service": "fur affinity",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": 1.902648525273865,
+        "adv_score": -0.02903853667705203
+      },
+      {
+        "point_id": 5664,
+        "service": "fur affinity",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.6518486491940174,
+        "adv_score": 0.0939169451844033
+      },
+      {
+        "point_id": 5663,
+        "service": "fur affinity",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.902648525273865,
+        "adv_score": -0.02903853667705203
+      },
+      {
+        "point_id": 8726,
+        "service": "fur affinity",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.05246033623753332,
+        "adv_score": -1.7704458772799854
+      },
+      {
+        "point_id": 8725,
+        "service": "fur affinity",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.3042531755286881,
+        "adv_score": -5.601797580482492
+      },
+      {
+        "point_id": 8728,
+        "service": "fur affinity",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.8616670841620166,
+        "adv_score": -4.244836928392884
+      },
+      {
+        "point_id": 8731,
+        "service": "fur affinity",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": 2.1401034366625393,
+        "adv_score": -1.0714772795414087
+      },
+      {
+        "point_id": 8727,
+        "service": "fur affinity",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.9403523488531094,
+        "adv_score": 3.131257085051435
+      },
+      {
+        "point_id": 8723,
+        "service": "fur affinity",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.0703047889043185,
+        "adv_score": -0.8813670083383642
+      },
+      {
+        "point_id": 20012,
+        "service": "google analytics",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.5523988741713095,
+        "adv_score": -3.830086345933714
+      },
+      {
+        "point_id": 20032,
+        "service": "google analytics",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -5.103115640262381,
+        "adv_score": 0.5864782284653214
+      },
+      {
+        "point_id": 20029,
+        "service": "google analytics",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.06669985941874401,
+        "adv_score": 0.3461682856548123
+      },
+      {
+        "point_id": 28060,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 2.0172384282305527,
+        "adv_score": -4.298685555228459
+      },
+      {
+        "point_id": 28061,
+        "service": "leetify",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.3183090842969034,
+        "adv_score": -2.0650912427870862
+      },
+      {
+        "point_id": 28355,
+        "service": "leetify",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.5195575717036665,
+        "adv_score": -2.277079070695026
+      },
+      {
+        "point_id": 29872,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.835210399244231,
+        "adv_score": -2.5072789297874643
+      },
+      {
+        "point_id": 29874,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 2.3712322509581534,
+        "adv_score": -4.357204205727616
+      },
+      {
+        "point_id": 28057,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.6592500603326825,
+        "adv_score": -2.003615750240363
+      },
+      {
+        "point_id": 28588,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.9254440333504701,
+        "adv_score": -4.110208463392984
+      },
+      {
+        "point_id": 298667,
+        "service": "leetify",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.916194367361824,
+        "adv_score": -3.013204260103705
+      },
+      {
+        "point_id": 206958,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.3010932720222739,
+        "adv_score": -7.673690671817484
+      },
+      {
+        "point_id": 147338,
+        "service": "leetify",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.299731540366699,
+        "adv_score": -1.7635511891248226
+      },
+      {
+        "point_id": 29090,
+        "service": "moodle",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.9166445401513665,
+        "adv_score": -3.2360152801516255
+      },
+      {
+        "point_id": 29125,
+        "service": "moodle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.790453549190986,
+        "adv_score": -5.985805927394164
+      },
+      {
+        "point_id": 29213,
+        "service": "moodle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.18963727176473144,
+        "adv_score": 1.2121670584897668
+      },
+      {
+        "point_id": 8271,
+        "service": "nextdns",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 1.7649761617903459,
+        "adv_score": -2.4528652004759257
+      },
+      {
+        "point_id": 14200,
+        "service": "nextdns",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 2.0102702378291624,
+        "adv_score": -3.554875834726224
+      },
+      {
+        "point_id": 22510,
+        "service": "nextdns",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.11058396349111588,
+        "adv_score": -3.21094449471681
+      },
+      {
+        "point_id": 13232,
+        "service": "orchid vpn",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 3.8206736549902427,
+        "adv_score": -3.1097517100078145
+      },
+      {
+        "point_id": 13227,
+        "service": "orchid vpn",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.9317838646902739,
+        "adv_score": -0.9156209262069179
+      },
+      {
+        "point_id": 13230,
+        "service": "orchid vpn",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.6527078033857814,
+        "adv_score": -3.894215174073379
+      },
+      {
+        "point_id": 6429,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 3.1773181233124923,
+        "adv_score": 1.5512176900432921
+      },
+      {
+        "point_id": 20197,
+        "service": "pexgle",
+        "polarity": "good",
+        "noticed": false,
+        "sel_score": -2.419775569978954,
+        "adv_score": -1.884627097020819
+      },
+      {
+        "point_id": 20201,
+        "service": "pexgle",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.6231058709892618,
+        "adv_score": -2.1767537699707487
+      },
+      {
+        "point_id": 20204,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.8705101211606703,
+        "adv_score": 5.359771546654891
+      },
+      {
+        "point_id": 6427,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 2.5281828847511685,
+        "adv_score": 1.3433124315537945
+      },
+      {
+        "point_id": 26867,
+        "service": "privacy guides",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.1855268990320651,
+        "adv_score": -4.291132881238879
+      },
+      {
+        "point_id": 8696,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.2657551226788581,
+        "adv_score": -1.9943365118462537
+      },
+      {
+        "point_id": 8689,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.8680836209547365,
+        "adv_score": -5.618344232372564
+      },
+      {
+        "point_id": 8699,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.9794874491860117,
+        "adv_score": -0.18920532998546014
+      },
+      {
+        "point_id": 8695,
+        "service": "sparknotes",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.9306885741811892,
+        "adv_score": -4.305821279868065
+      },
+      {
+        "point_id": 1329,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.5508375212542624,
+        "adv_score": 3.971066780617382
+      },
+      {
+        "point_id": 20052,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.4752480979740592,
+        "adv_score": -0.5263130065717636
+      },
+      {
+        "point_id": 20043,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.3429929398229752,
+        "adv_score": -0.8435977653306699
+      },
+      {
+        "point_id": 20041,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.1375296342183452,
+        "adv_score": -4.837587966575834
+      },
+      {
+        "point_id": 20065,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.6918751836110921,
+        "adv_score": -2.7194562032687086
+      },
+      {
+        "point_id": 20059,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.6737836199009664,
+        "adv_score": 1.337807065405177
+      },
+      {
+        "point_id": 20063,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -1.0086568974940846,
+        "adv_score": 3.8036565558965494
+      },
+      {
+        "point_id": 20072,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.5363055938005825,
+        "adv_score": 0.1869137169836752
+      },
+      {
+        "point_id": 20040,
+        "service": "tumblr",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -2.7859193558635997,
+        "adv_score": -2.2108126795823795
+      },
+      {
+        "point_id": 20058,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.0701693219495034,
+        "adv_score": -3.335791094956576
+      },
+      {
+        "point_id": 20071,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.8474493069072118,
+        "adv_score": -0.14918419345476286
+      },
+      {
+        "point_id": 1254,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.151179451126091,
+        "adv_score": 1.4281599538569143
+      },
+      {
+        "point_id": 19426,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 1.139182310569029,
+        "adv_score": -2.907159810743855
+      },
+      {
+        "point_id": 19418,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 1.7020282711225114,
+        "adv_score": -2.8387049100515456
+      },
+      {
+        "point_id": 19419,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -0.7842810312287836,
+        "adv_score": -3.7247145591902853
+      },
+      {
+        "point_id": 19424,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 1.3967313866806412,
+        "adv_score": -2.4673223745971966
+      },
+      {
+        "point_id": 19427,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.4030492925400555,
+        "adv_score": -2.207288978563151
+      },
+      {
+        "point_id": 19420,
+        "service": "vpn.ac",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.47801911911012507,
+        "adv_score": -4.397092309045098
+      },
+      {
+        "point_id": 19422,
+        "service": "vpn.ac",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.2520782720786592,
+        "adv_score": -1.8449919320879178
+      }
+    ],
+    "point_missed_quoted_at_stage_a": [
+      {
+        "point_id": 247709,
+        "service": "apple services",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.5283465306802304,
+        "adv_score": 0.6314273720545991
+      },
+      {
+        "point_id": 5398,
+        "service": "askfm",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.5621752136404243,
+        "adv_score": 1.0453059200993078
+      },
+      {
+        "point_id": 10231,
+        "service": "bandcamp",
+        "polarity": "blocker",
+        "noticed": true,
+        "sel_score": -0.5523844491002659,
+        "adv_score": 1.6423423154385874
+      },
+      {
+        "point_id": 14930,
+        "service": "cisco",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.5282810103654507,
+        "adv_score": -1.2167137649538327
+      },
+      {
+        "point_id": 16777,
+        "service": "crain's chicago business",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 0.6590526328374162,
+        "adv_score": -0.3618961238869438
+      },
+      {
+        "point_id": 6801,
+        "service": "crowdmark",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.5146311587527497,
+        "adv_score": 0.09620027704609901
+      },
+      {
+        "point_id": 6802,
+        "service": "crowdmark",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": 1.5146311587527497,
+        "adv_score": 0.09620027704609901
+      },
+      {
+        "point_id": 17236,
+        "service": "expressvpn",
+        "polarity": "neutral",
+        "noticed": false,
+        "sel_score": -2.166008468115849,
+        "adv_score": -6.227509604146681
+      },
+      {
+        "point_id": 23089,
+        "service": "expressvpn",
+        "polarity": "bad",
+        "noticed": false,
+        "sel_score": -3.490671622208791,
+        "adv_score": -6.957626230308824
+      },
+      {
+        "point_id": 8722,
+        "service": "fur affinity",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.05246033623753332,
+        "adv_score": -1.7704458772799854
+      },
+      {
+        "point_id": 20015,
+        "service": "google analytics",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.0982746360139375,
+        "adv_score": -4.270052157289881
+      },
+      {
+        "point_id": 28056,
+        "service": "leetify",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": -1.2721278869293307,
+        "adv_score": -3.2178860199967465
+      },
+      {
+        "point_id": 13231,
+        "service": "orchid vpn",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -0.6527078033857814,
+        "adv_score": -3.894215174073379
+      },
+      {
+        "point_id": 6432,
+        "service": "pexgle",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.461396768345522,
+        "adv_score": -4.483086890867387
+      },
+      {
+        "point_id": 20195,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.16796158384232296,
+        "adv_score": 1.705752831145134
+      },
+      {
+        "point_id": 20202,
+        "service": "pexgle",
+        "polarity": "bad",
+        "noticed": true,
+        "sel_score": -0.8399329071287087,
+        "adv_score": -0.21882515262457414
+      },
+      {
+        "point_id": 20056,
+        "service": "tumblr",
+        "polarity": "good",
+        "noticed": true,
+        "sel_score": 0.6874951060088668,
+        "adv_score": -3.0284741009973364
+      },
+      {
+        "point_id": 20044,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 0.3429929398229752,
+        "adv_score": -0.8435977653306699
+      },
+      {
+        "point_id": 20050,
+        "service": "tumblr",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": -1.1104542989035635,
+        "adv_score": -5.6429894000742395
+      },
+      {
+        "point_id": 19423,
+        "service": "vpn.ac",
+        "polarity": "neutral",
+        "noticed": true,
+        "sel_score": 1.3967313866806412,
+        "adv_score": -2.4673223745971966
+      }
+    ]
+  }
+}

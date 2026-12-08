@@ -1,0 +1,25 @@
+{
+ "rule_version": "v2.3",
+ "variant": "B",
+ "text": "contained passage (no confirmation needed); or similarity with entailment between closest partners.",
+ "selection": {
+  "meet_bound": [
+   "A",
+   "B",
+   "G"
+  ],
+  "meet_gain": [
+   "C",
+   "D",
+   "E"
+  ],
+  "meet_both": [],
+  "chosen": "B",
+  "claim_route_loosened": false
+ },
+ "similarity_cutoff": 0.6864515542984009,
+ "similarity_cutoff_p999": 0.7509015798568726,
+ "similarity_cutoff_view_F": 0.6838723081350321,
+ "calibration_file": "./configs/v4/matcher_v2_calibration.json",
+ "source": "./results/v4/matcher_v2/variants.json"
+}

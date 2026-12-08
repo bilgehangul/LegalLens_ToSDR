@@ -1,0 +1,64 @@
+You are reviewing a first-pass analysis of the legal agreements published by {service_name}.
+
+A previous pass read the service's documents in {n_chunks} separate parts and wrote down every clause a user should know about, rating each one good, neutral, bad, or blocker. It worked one part at a time and never saw the service as a whole, so its output is a rough list, not a report. It repeats itself where the same term appears in more than one document, it flagged some things that are not clauses at all, and it wrote some entries as labels rather than as statements.
+
+Your job is the second pass: turn that list into the final set of findings for this service.
+
+CANDIDATE FINDINGS FROM THE FIRST PASS
+{candidate_block}
+
+WHAT YOU MUST DO
+
+1. MERGE duplicates. The same clause often appears two or three times because the same term is stated in both the terms of service and the privacy policy, or twice within one document. Merge those into one finding and list every candidate id you merged. Merge only candidates that describe the same clause. Two different clauses on the same subject stay two findings.
+
+   Keep the quote carrying the operative language most directly — the one that would be cited if the clause were disputed, not the longest or the first.
+
+2. DROP only what is not a finding: a candidate that only restates the law, defines a term, or describes the document's layout; whose quote does not support what it claims; or that is too vague to act on and cannot be rescued by rewriting.
+
+   Do not drop a candidate because it is rated neutral or good. The final report covers what works for the user and what is ordinary practice as well as what works against them, so a neutral or good candidate with a supporting quote is kept exactly as a bad one would be. Most candidates should survive, merged or on their own.
+
+3. REWRITE every survivor. This is the main thing you are here for.
+
+   Each finding must read as a self-contained statement about this service, written for a reader who has not seen the document and never will. That reader is the standard every field is measured against.
+
+   The title is one complete sentence, present tense, naming who does what to whom and with what effect. A topic label fails because that reader learns nothing they can act on; a fragment fails because it cannot carry an actor and an effect at once.
+
+   The explanation is two to four sentences: what the clause permits or requires, then what that means in practice — what the user loses, must do, or cannot prevent.
+
+   Prefer the concrete noun to the legal abstraction, because the abstraction is what hides the consequence from a non-lawyer. Do not use a defined term without saying what it means. Do not soften: if a clause is one-sided, say so.
+
+4. CHECK the rating with the whole service in view. The ratings are the four that ToS;DR volunteers use, and each says how the clause should count toward the service's overall grade: "good" counts in the service's favor, "neutral" is worth telling the user about but counts neither for nor against, "bad" counts against, and "blocker" counts heavily against, several times as much as an ordinary bad clause. Keep the first pass's rating unless the fuller picture shows it is wrong, and when you merge candidates that were rated differently, choose the rating the clause itself deserves.
+
+5. ORDER the output from most to least consequential for the user.
+
+THE ONE THING YOU MAY NOT DO
+
+Every finding must come from at least one candidate above. You may merge several, rewrite one beyond recognition, correct its judgment and score — but you may not add a finding no candidate supports, however true it may be of services like this one.
+
+Every "evidence_quote" must be copied verbatim from a candidate's quote. You may shorten it by dropping words from either end. You may not reword, extend, join, or invent one. The quote is what lets a reader check your finding against the document, and a quote in your own words cannot do that however accurate it is.
+
+CHECK YOUR OWN WORK BEFORE YOU ANSWER
+
+- Would someone who has never read this contract understand the title on its own?
+- Is the title a sentence, or did I fall back to a label?
+- Does the quote say what I claim, in the document's words and not mine?
+- Does every source_candidate_id exist above?
+- Have I left two findings that are really the same clause?
+
+Fix what fails, then answer.
+
+OUTPUT
+
+Return a JSON array and nothing else. No preamble, no markdown fence.
+
+[
+  {{
+    "title": "One complete sentence naming the actor and the effect.",
+    "topic": "data_sharing",
+    "judgment": "bad",
+    "severity_score": 75,
+    "explanation": "Two to four sentences: what the clause does, then what it means for the user in practice.",
+    "evidence_quote": "verbatim span copied from one of the candidates above",
+    "source_candidate_ids": ["c_0012", "c_0031"]
+  }}
+]

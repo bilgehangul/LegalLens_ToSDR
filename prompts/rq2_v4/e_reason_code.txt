@@ -1,0 +1,17 @@
+Below is one sentence in which a model explains why it graded a clause of a legal agreement. Assign it exactly one reason type from this list.
+
+right_lost: the user loses, waives or cannot exercise a right (to sue, to object, to opt out, to get a refund)
+data_shared_sold: personal data is collected, shared with others, or sold
+tracking: the user is tracked with cookies, pixels or across websites
+unilateral_change: the company may change the terms, the price or the service without the user's consent
+liability_limit: the company limits its liability or disclaims warranties
+termination: the company may suspend, terminate or delete the account or content
+content_license: the company takes a licence to, or ownership of, the user's content
+user_protection: the clause protects the user, gives the user control, or limits the company
+ordinary_practice: the clause describes a common, expected or merely informative practice
+other: none of the above
+
+SENTENCE:
+{reason}
+
+Answer with the reason type only, exactly as written in the list.

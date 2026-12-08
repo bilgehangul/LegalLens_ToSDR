@@ -1,0 +1,172 @@
+{
+  "seed": 42,
+  "n": 25,
+  "services": [
+    "10minutemail",
+    "alan thomson simulation",
+    "apple services",
+    "askfm",
+    "atlassian",
+    "bandcamp",
+    "chapril",
+    "cisco",
+    "crain's chicago business",
+    "crowdmark",
+    "doctolib",
+    "expressvpn",
+    "forbes",
+    "fur affinity",
+    "google analytics",
+    "instabridge",
+    "leetify",
+    "moodle",
+    "nextdns",
+    "orchid vpn",
+    "pexgle",
+    "privacy guides",
+    "sparknotes",
+    "tumblr",
+    "vpn.ac"
+  ],
+  "kept_from_v3": [
+    "10minutemail",
+    "apple services",
+    "askfm",
+    "atlassian",
+    "chapril",
+    "cisco",
+    "crain's chicago business",
+    "crowdmark",
+    "doctolib",
+    "expressvpn",
+    "fur affinity",
+    "google analytics",
+    "instabridge",
+    "leetify",
+    "nextdns",
+    "pexgle",
+    "privacy guides",
+    "tumblr",
+    "vpn.ac"
+  ],
+  "new_in_v4": [
+    "alan thomson simulation",
+    "bandcamp",
+    "forbes",
+    "moodle",
+    "orchid vpn",
+    "sparknotes"
+  ],
+  "excluded": [
+    {
+      "service": "roblox",
+      "reason": "v3 scraped file was the sign-up page; no legal document (configs/v3/excluded_services.json, data_v4/ROBLOX_TODO.md)"
+    }
+  ],
+  "source_split": "HOME/legal_lens/data/processed/splits/seed_42/test.parquet",
+  "pool": {
+    "manifest": "DATA_ROOT/experiments/zero_shot/v2_g327b-zs_ws/chunk_manifest.jsonl",
+    "size": 61,
+    "candidates": 41
+  },
+  "screen": {
+    "max_tokens_cl100k": 30000,
+    "min_points": 10,
+    "min_present_share_of_quoted": 0.5,
+    "staleness_script": "scripts/check_gt_staleness.py (default thresholds)",
+    "hand_review": "data/evaluation_set/hand_review.json"
+  },
+  "draw_log": [
+    {
+      "rank": 1,
+      "service": "orchid vpn",
+      "stratum": 1,
+      "v2_chunks": 5,
+      "decision": "accept",
+      "reasons": [],
+      "points": 19,
+      "points_with_quote": 19,
+      "present_share": 0.789,
+      "staleness": {
+        "PRESENT": 15,
+        "ABSENT": 3,
+        "PARTIAL": 1
+      }
+    },
+    {
+      "rank": 2,
+      "service": "moodle",
+      "stratum": 2,
+      "v2_chunks": 10,
+      "decision": "accept",
+      "reasons": [],
+      "points": 22,
+      "points_with_quote": 17,
+      "present_share": 1.0,
+      "staleness": {
+        "PRESENT": 17,
+        "NO QUOTE": 5
+      }
+    },
+    {
+      "rank": 3,
+      "service": "bandcamp",
+      "stratum": 3,
+      "v2_chunks": 23,
+      "decision": "accept",
+      "reasons": [],
+      "points": 41,
+      "points_with_quote": 41,
+      "present_share": 1.0,
+      "staleness": {
+        "PRESENT": 41
+      }
+    },
+    {
+      "rank": 4,
+      "service": "forbes",
+      "stratum": 4,
+      "v2_chunks": 66,
+      "decision": "accept",
+      "reasons": [],
+      "points": 26,
+      "points_with_quote": 26,
+      "present_share": 0.731,
+      "staleness": {
+        "PRESENT": 19,
+        "PARTIAL": 4,
+        "ABSENT": 3
+      }
+    },
+    {
+      "rank": 5,
+      "service": "alan thomson simulation",
+      "stratum": 1,
+      "v2_chunks": 4,
+      "decision": "accept",
+      "reasons": [],
+      "points": 32,
+      "points_with_quote": 29,
+      "present_share": 1.0,
+      "staleness": {
+        "PRESENT": 29,
+        "NO QUOTE": 3
+      }
+    },
+    {
+      "rank": 6,
+      "service": "sparknotes",
+      "stratum": 2,
+      "v2_chunks": 11,
+      "decision": "accept",
+      "reasons": [],
+      "points": 21,
+      "points_with_quote": 21,
+      "present_share": 1.0,
+      "staleness": {
+        "PRESENT": 21
+      }
+    }
+  ],
+  "ground_truth_rows": 735
+}

@@ -1,0 +1,78 @@
+{
+ "tag": "e4b",
+ "q1": {
+  "volunteer or community project": true,
+  "rates terms of service and privacy policies": true,
+  "items are called points": true,
+  "point grades good, neutral, bad, blocker": false,
+  "service grade is a class or letter from A to E": false,
+  "website tosdr.org": false
+ },
+ "q1_facts": 3,
+ "q2": {
+  "n_services_answered": 25,
+  "n_recalled": 200,
+  "services_with_points": 25,
+  "share_matched_own": 0.06,
+  "share_matched_other_mean": 0.06645833333333334,
+  "own_points_recovered": 0.017619343702463087,
+  "services_own_above_other": 8,
+  "p_own_above_other_sign": 0.95343017578125,
+  "per_service_own": {
+   "10minutemail": 0.0,
+   "alan thomson simulation": 0.125,
+   "apple services": 0.25,
+   "askfm": 0.0,
+   "atlassian": 0.0,
+   "bandcamp": 0.125,
+   "chapril": 0.0,
+   "cisco": 0.0,
+   "crain's chicago business": 0.0,
+   "crowdmark": 0.125,
+   "doctolib": 0.0,
+   "expressvpn": 0.0,
+   "forbes": 0.0,
+   "fur affinity": 0.0,
+   "google analytics": 0.25,
+   "instabridge": 0.0,
+   "leetify": 0.25,
+   "moodle": 0.125,
+   "nextdns": 0.0,
+   "orchid vpn": 0.0,
+   "pexgle": 0.0,
+   "privacy guides": 0.0,
+   "sparknotes": 0.0,
+   "tumblr": 0.125,
+   "vpn.ac": 0.125
+  }
+ },
+ "q3": {
+  "n": 0,
+  "accuracy": null,
+  "within_one": null,
+  "always_most_common": 0.36,
+  "most_common": "D",
+  "predicted": {}
+ },
+ "q4": {
+  "n": 697,
+  "named": 0.642754662840746,
+  "anonymous": 0.5911047345767575,
+  "lift": 0.05164992826398852,
+  "gain": 73,
+  "loss": 37,
+  "p_name_helps": 0.00038449250329147995,
+  "unparsed": 0
+ },
+ "q5": {
+  "n": 124,
+  "named": 0.2903225806451613,
+  "anonymous": 0.21774193548387097,
+  "lift": 0.07258064516129033,
+  "gain": 15,
+  "loss": 6,
+  "p_name_helps": 0.03917694091796875,
+  "p_named_above_chance": 0.13510462033529494,
+  "unparsed": 73
+ }
+}

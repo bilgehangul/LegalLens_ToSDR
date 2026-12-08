@@ -1,0 +1,233 @@
+{
+ "_what": "Fixed inputs of matcher v2. The encoder is chosen from the ToS;DR points alone. The similarity cutoff is computed once from unrelated cross-service pairs, pooled with equal weight over the fourteen first runs, and is then used for every run. No hand label and no per-run threshold is involved.",
+ "rule_version": "v2.2",
+ "created": "2026-11-13T06:06:32+00:00",
+ "split": "data/evaluation_set/test.parquet",
+ "split_sha256": "a035edd01b8f37b65ec7f2f30834a490fa11d15864cbc393f880d31a74f1c554",
+ "n_points": 735,
+ "n_services": 25,
+ "n_pairs_same_case_other_service": 2040,
+ "n_pairs_different_case_other_service": 254855,
+ "encoders": {
+  "minilm": {
+   "path": "SCRATCH/models/minilm-l6-v2",
+   "auc_same_case_vs_different_case_on_quotes": 0.8796927914796611,
+   "statement_null": {
+    "n": 254855,
+    "mean": 0.29273033142089844,
+    "p50": 0.2841796278953552,
+    "p90": 0.4926210343837738,
+    "p95": 0.5561067461967468,
+    "p99": 0.6940872073173523,
+    "p99.9": 0.8340066075325012,
+    "max": 0.9782969951629639
+   }
+  },
+  "mpnet": {
+   "path": "SCRATCH/models/all-mpnet-base-v2",
+   "auc_same_case_vs_different_case_on_quotes": 0.8776965833320831,
+   "statement_null": {
+    "n": 254855,
+    "mean": 0.2982121407985687,
+    "p50": 0.2894435524940491,
+    "p90": 0.4827378988265991,
+    "p95": 0.5456715822219849,
+    "p99": 0.6732249855995178,
+    "p99.9": 0.8026632070541382,
+    "max": 0.9701089262962341
+   }
+  },
+  "bge-large": {
+   "path": "SCRATCH/models/bge-large-en-v1.5",
+   "auc_same_case_vs_different_case_on_quotes": 0.8971105676776606,
+   "statement_null": {
+    "n": 254855,
+    "mean": 0.5897818207740784,
+    "p50": 0.5869948863983154,
+    "p90": 0.6861105084419251,
+    "p95": 0.7177644371986389,
+    "p99": 0.7906882262229912,
+    "p99.9": 0.8736234307289124,
+    "max": 0.973544180393219
+   }
+  },
+  "e5-large": {
+   "path": "SCRATCH/models/e5-large-v2",
+   "auc_same_case_vs_different_case_on_quotes": 0.871445661527643,
+   "statement_null": {
+    "n": 254855,
+    "mean": 0.7904335260391235,
+    "p50": 0.7885096073150635,
+    "p90": 0.8357457995414734,
+    "p95": 0.8506105542182922,
+    "p99": 0.8864271640777588,
+    "p99.9": 0.9325515031814575,
+    "max": 0.9887295961380005
+   }
+  }
+ },
+ "encoder": "bge-large",
+ "null_percentile": 99.0,
+ "similarity_null": {
+  "what": "cosine(finding title + explanation, point statement + case title) over pairs of different services whose case does not occur in the finding's service; equal-size sample per run",
+  "sample_per_run": 200000,
+  "seed": 20261113,
+  "n": 2800000,
+  "mean": 0.5304083824157715,
+  "p50": 0.5283799171447754,
+  "p95": 0.6359848976135254,
+  "p99": 0.6864515542984009,
+  "p99.9": 0.7509015798568726,
+  "per_run": {
+   "v4_31b-zs_1113_0113": {
+    "arm": "31b",
+    "group": "local zero-shot",
+    "n_findings": 690,
+    "n_pairs": 361583,
+    "mean": 0.5323754549026489,
+    "p95": 0.6371868252754211,
+    "p99": 0.688164234161377,
+    "p99.9": 0.7571591266393802
+   },
+   "v4_e2b-zs_1112_2130": {
+    "arm": "e2b",
+    "group": "local zero-shot",
+    "n_findings": 823,
+    "n_pairs": 438519,
+    "mean": 0.5299375057220459,
+    "p95": 0.6406453311443329,
+    "p99": 0.6922361850738525,
+    "p99.9": 0.7579134526252773
+   },
+   "v4_e4b-zs_1112_2130": {
+    "arm": "e4b",
+    "group": "local zero-shot",
+    "n_findings": 1417,
+    "n_pairs": 736875,
+    "mean": 0.5381971001625061,
+    "p95": 0.6452839374542236,
+    "p99": 0.694994330406189,
+    "p99.9": 0.7613633100986508
+   },
+   "v4_g327b-zs_1112_2130": {
+    "arm": "g327b",
+    "group": "local zero-shot",
+    "n_findings": 960,
+    "n_pairs": 501647,
+    "mean": 0.5170378684997559,
+    "p95": 0.6180710613727566,
+    "p99": 0.6652792096138,
+    "p99.9": 0.7264914456605992
+   },
+   "v4_moe-zs_1112_2130": {
+    "arm": "moe",
+    "group": "local zero-shot",
+    "n_findings": 487,
+    "n_pairs": 254855,
+    "mean": 0.5303614139556885,
+    "p95": 0.6371078193187713,
+    "p99": 0.688904399871826,
+    "p99.9": 0.7566534280776978
+   },
+   "v4_31b-rag_1113_0113": {
+    "arm": "31b",
+    "group": "local RAG",
+    "n_findings": 745,
+    "n_pairs": 389316,
+    "mean": 0.5343265533447266,
+    "p95": 0.6399875283241272,
+    "p99": 0.6905466318130493,
+    "p99.9": 0.7569646835327148
+   },
+   "v4_e2b-rag_1113_0113": {
+    "arm": "e2b",
+    "group": "local RAG",
+    "n_findings": 783,
+    "n_pairs": 412286,
+    "mean": 0.5341488718986511,
+    "p95": 0.6463558077812195,
+    "p99": 0.7011990547180176,
+    "p99.9": 0.7654623985290527
+   },
+   "v4_e4b-rag_1112_2130": {
+    "arm": "e4b",
+    "group": "local RAG",
+    "n_findings": 1265,
+    "n_pairs": 660509,
+    "mean": 0.5448026657104492,
+    "p95": 0.6515668630599976,
+    "p99": 0.7019110345840459,
+    "p99.9": 0.7651489973068237
+   },
+   "v4_g327b-rag_1112_2130": {
+    "arm": "g327b",
+    "group": "local RAG",
+    "n_findings": 869,
+    "n_pairs": 460847,
+    "mean": 0.5223791003227234,
+    "p95": 0.6257349073886871,
+    "p99": 0.6753277778625488,
+    "p99.9": 0.7347234487533569
+   },
+   "v4_moe-rag_1112_2130": {
+    "arm": "moe",
+    "group": "local RAG",
+    "n_findings": 450,
+    "n_pairs": 235657,
+    "mean": 0.5287766456604004,
+    "p95": 0.6341103196144103,
+    "p99": 0.6887509369850161,
+    "p99.9": 0.7547920942306519
+   },
+   "v4_gemini38flash-zs_1112": {
+    "arm": "gemini38flash",
+    "group": "hosted zero-shot",
+    "n_findings": 586,
+    "n_pairs": 307028,
+    "mean": 0.520668625831604,
+    "p95": 0.6176465749740601,
+    "p99": 0.6662298768758772,
+    "p99.9": 0.7237996218204634
+   },
+   "v4_gpt54-zs_1112": {
+    "arm": "gpt54",
+    "group": "hosted zero-shot",
+    "n_findings": 2016,
+    "n_pairs": 1023438,
+    "mean": 0.5294373035430908,
+    "p95": 0.6300989985466003,
+    "p99": 0.675609290599823,
+    "p99.9": 0.7278729065060618
+   },
+   "v4_grok43-zs_1112": {
+    "arm": "grok43",
+    "group": "hosted zero-shot",
+    "n_findings": 384,
+    "n_pairs": 207565,
+    "mean": 0.5307106375694275,
+    "p95": 0.6320991039276121,
+    "p99": 0.6801643967628479,
+    "p99.9": 0.7432233645915994
+   },
+   "v4_sonnet5-zs_1112": {
+    "arm": "sonnet5",
+    "group": "hosted zero-shot",
+    "n_findings": 1246,
+    "n_pairs": 647697,
+    "mean": 0.5324091911315918,
+    "p95": 0.6332532167434692,
+    "p99": 0.680731954574585,
+    "p99.9": 0.7394177913665771
+   }
+  }
+ },
+ "similarity_cutoff": 0.6864515542984009,
+ "nli_model": {
+  "repo": "cross-encoder/nli-deberta-v3-base",
+  "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+  "path": "SCRATCH/models/nli/nli-deberta-v3-base",
+  "decision": "argmax label == entailment, for premise = finding title or premise = finding quote"
+ },
+ "min_span_overlap": 0.5,
+ "min_overlap_chars": 20
+}

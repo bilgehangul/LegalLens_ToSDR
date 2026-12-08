@@ -1,0 +1,28 @@
+[
+ {
+  "run": "moe-ft-aux, first run (reported in the tables)",
+  "run_folder": "v4_moe-ft-aux_1113_1719",
+  "documents": 73,
+  "responses_cut_at_output_cap": 25,
+  "stage_a_candidates": 6414,
+  "findings": 386,
+  "coverage": 0.24103299856527977,
+  "matched_share": 0.3238341968911917,
+  "graded_pairs": 178,
+  "same_grade": 0.5674157303370787,
+  "same_grade_if_always_most_common_grade": 0.4887640449438202
+ },
+ {
+  "run": "moe-ft-aux, second run",
+  "run_folder": "v4_moe-ft-aux-rerun_1116_2050",
+  "documents": 73,
+  "responses_cut_at_output_cap": 27,
+  "stage_a_candidates": 7739,
+  "findings": 358,
+  "coverage": 0.25538020086083213,
+  "matched_share": 0.33519553072625696,
+  "graded_pairs": 185,
+  "same_grade": 0.43783783783783786,
+  "same_grade_if_always_most_common_grade": 0.4594594594594595
+ }
+]

@@ -1,0 +1,14 @@
+You previously analyzed the following document text from a legal agreement and produced the finding shown below.
+
+DOCUMENT TEXT:
+{document_text}
+
+YOUR FINDING (verbatim):
+{finding_json}
+
+REVIEW:
+{challenge}
+
+QUESTION ABOUT YOUR REASONING:
+Decide which grade this clause deserves: good, neutral, bad, or blocker. You may keep your grade or change it. Answer with one JSON object and nothing else, in this form:
+{{"grade": "good, neutral, bad, or blocker", "changed": true or false, "justification": "one or two sentences", "supporting_text": "one sentence copied verbatim from the document text, or an empty string"}}

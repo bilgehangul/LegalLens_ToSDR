@@ -1,0 +1,97 @@
+{
+  "_what": "The four hosted arms of the v4 campaign. The run configs are configs/v4/models/api_*.yaml, written by hand from this file (scripts/make_frontier_configs.py still generates the v3 configs only).",
+  "_output_cap": [
+    "No row carries an output cap that is used. v4 applies one Stage A cap and one Stage B cap to every arm,",
+    "local and hosted, from generation.stage_a_max_tokens and generation.stage_b_max_tokens in the run config",
+    "(configs/v4/v4_zeroshot.yaml). The max_tokens in each model yaml is a fallback that the run config overrides."
+  ],
+  "_throttle": [
+    "tokens_per_minute is a client-side ceiling on input plus output tokens admitted in any 60 s window",
+    "(src/models/call_record.py TokenRateLimiter). 45,000 for the two arms whose gateways enforce a quota",
+    "of that order (GPT 5.4 on Gateway, Claude on the v4 key). Gemini and Grok run unthrottled as in v3."
+  ],
+  "_resume": [
+    "Stage A replays any response already in raw_responses.jsonl on --resume, so an interrupted hosted run",
+    "does not pay again for a call that returned. Stage B commits per service with --group-size 1",
+    "(or consolidate.group_size=1), so an interrupted Stage B re-pays for at most one service."
+  ],
+  "models": [
+    {
+      "model": "Claude Sonnet 5",
+      "api_id": "claude-sonnet-5",
+      "api_id_verified": true,
+      "api_id_evidence": "AUDIT.md 'Hosted model access for v4': the v4 key lists claude-sonnet-5, the id v3 ran; chosen over Sonnet 4.5 by the author on 2026-11-12.",
+      "provider": "anthropic",
+      "api_key_env": "ANTHROPIC_V4_API_KEY",
+      "vendor": "Anthropic",
+      "tier": "mid",
+      "config": "v4/models/api_claude_sonnet5.yaml",
+      "arm": "v4-sonnet5",
+      "max_context_tokens": 200000,
+      "reasoning": false,
+      "reasoning_effort": null,
+      "accepts_temperature": false,
+      "thinking": "disabled",
+      "tokens_per_minute": 45000,
+      "max_retries": 6,
+      "timeout_s": 1800,
+      "timeout_note": "The anthropic SDK (0.105.2) refuses a non-streaming call with max_tokens above about 21,333 unless the client timeout is set explicitly.",
+      "campaign_status": "planned"
+    },
+    {
+      "model": "GPT 5.4",
+      "api_id": "gpt-5.4",
+      "api_id_verified": true,
+      "api_id_evidence": "AUDIT.md 'Hosted model access for v4': POST {GATEWAY_BASE_URL}/openai/v1/chat/completions with api-key header answered as gpt-5.4-2026-03-05, accepted temperature 0 and reasoning_effort none, 0 reasoning tokens.",
+      "provider": "gateway",
+      "api_key_env": "GATEWAY_API_KEY",
+      "base_url_env": "GATEWAY_BASE_URL",
+      "api_path": "/openai/v1/chat/completions",
+      "snapshot_reported": "gpt-5.4-2026-03-05",
+      "vendor": "OpenAI via Gateway AI (Azure APIM)",
+      "tier": "mid",
+      "config": "v4/models/api_gpt54.yaml",
+      "arm": "v4-gpt54",
+      "max_context_tokens": 400000,
+      "max_context_tokens_verified": false,
+      "reasoning": true,
+      "reasoning_effort": "none",
+      "accepts_temperature": true,
+      "tokens_per_minute": 45000,
+      "max_retries": 6,
+      "price_per_mtok": null,
+      "price_note": "configs/v3/api_pricing.json has no GPT 5.4 row (AUDIT question 8).",
+      "campaign_status": "planned"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "api_id": "gemini-3.8-flash",
+      "api_id_verified": true,
+      "provider": "gemini",
+      "vendor": "Google",
+      "tier": "mid",
+      "config": "v4/models/api_gemini38_flash.yaml",
+      "arm": "v4-gemini38flash",
+      "max_context_tokens": 1000000,
+      "reasoning": true,
+      "reasoning_effort": "minimal",
+      "note": "Unchanged from configs/v3/frontier_models.json.",
+      "campaign_status": "planned"
+    },
+    {
+      "model": "grok-4.3",
+      "api_id": "grok-4.3",
+      "api_id_verified": true,
+      "provider": "xai",
+      "vendor": "xAI",
+      "tier": "mid",
+      "config": "v4/models/api_grok43.yaml",
+      "arm": "v4-grok43",
+      "max_context_tokens": 256000,
+      "reasoning": false,
+      "reasoning_effort": null,
+      "note": "Unchanged from configs/v3/frontier_models.json. v3 billed reasoning tokens despite reasoning:false (AUDIT Part 2, S8); v4 records them per call in raw_responses.jsonl.",
+      "campaign_status": "planned"
+    }
+  ]
+}

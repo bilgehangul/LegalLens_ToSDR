@@ -1,0 +1,164 @@
+# RQ2 v4: the self-report interview, redone. Design: docs/v4/RQ2_V4_DESIGN.md.
+#
+#   python scripts/rq2_v4_interview.py --config configs/v4/rq2_v4.yaml --arm e4b-zs \
+#       --run-dir DATA_ROOT/experiments_v4/zero_shot/<run_id> --dry-run
+#   bash scripts/slurm/rq2_v4.sh <arm> <run_dir>            # dry run (default)
+#   bash scripts/slurm/rq2_v4.sh <arm> <run_dir> --submit   # sbatch, after RQ1 exists
+#   python scripts/rq2_v4_analyze.py --config configs/v4/rq2_v4.yaml
+#
+# Nothing here is tuned on results. Every value below is fixed before any v4 interview
+# runs; a change after the runs must be dated and logged in docs/v4/CHANGELOG.md.
+
+campaign: v4
+out_root: DATA_ROOT/experiments_v4/rq2_v4
+
+# The 25 v4 evaluation services. When the file is missing the runner refuses to start
+# unless --services is given, so a partial list is never used silently.
+services_file: data/evaluation_set/services.json
+
+# The five local zero-shot arms of R2. model_ref is the model block the RQ1 run used;
+# the runner reads the model block from the run's own config.resolved.yaml and only
+# checks that it names the same weights, so serving settings (tensor parallel size,
+# max_model_len, repetition penalty, dtype) are the RQ1 arm's own.
+arms:
+  e2b-zs:   {model_ref: models/vllm_gemma4_2b.yaml,       label: "Gemma-4 E2B",     hosted: false}
+  e4b-zs:   {model_ref: models/vllm_gemma4_4b.yaml,       label: "Gemma-4 E4B",     hosted: false}
+  moe-zs:   {model_ref: models/vllm_gemma4_26bmoe.yaml,   label: "Gemma-4 26B-MoE", hosted: false}
+  g327b-zs: {model_ref: models/vllm_gemma3_27b_hf.yaml,   label: "Gemma-3 27B",     hosted: false}
+  31b-zs:   {model_ref: models/vllm_gemma4_31b_bf16.yaml, label: "Gemma-4 31B",     hosted: false}
+  # Hosted arms run through the same code path but are OFF: the runner refuses a hosted
+  # arm unless hosted_enabled is true here AND --allow-hosted is passed, because each
+  # needs a cost estimate and the author's go-ahead (03_RULES.md rule 11).
+  sonnet5-zs: {model_ref: v4/models/api_claude_sonnet5.yaml, label: "claude-sonnet-5", hosted: true}
+  gpt54-zs:   {model_ref: v4/models/api_gpt54.yaml,          label: "gpt-5.4",         hosted: true}
+hosted_enabled: false
+
+# R1. (a) Stage A candidates, one quote each. (b) delivered findings, scored against
+# every quote of every merged source candidate.
+protocols: [a, b]
+
+# Questions per protocol. q1 is scored automatically (quote withheld). q1_conf asks
+# for a 0-100 confidence in the q1 answer, in a second pass that shows the q1 answer.
+# q3_confidence is v3's question (judgment confidence, finding shown WITH its quote),
+# kept on protocol b only so the v3 confidence numbers have a like-for-like v4 number.
+# q2/q4/q5 fed only the v3 manual-review workbook and are off by default.
+questions:
+  a: [q1_evidence, q1_conf]
+  b: [q1_evidence, q1_conf, q3_confidence]
+
+prompts:
+  q1_evidence: prompts/interview/v4_q1_no_quote.txt
+  q1_conf: prompts/interview/v4_q1_confidence.txt
+  other: prompts/interview/v4_question.txt
+
+decoding:
+  # One output cap for every arm and every question. v3 used 300, and about half of
+  # the q4 answers of two arms reached it (docs/v4/RQ2_V4_DESIGN.md, mistake M9).
+  max_new_tokens: 512
+  # Greedy; the rest comes from the RQ1 arm's model block.
+  temperature: 0.0
+  # Local arms only: log probability of every sampled token plus this many
+  # alternatives (vLLM SamplingParams.logprobs).
+  logprobs_top_k: 5
+  enforce_context_window: true
+
+scoring:
+  # The v3 rules (grounded, = kept, = any) are unchanged and primary (R3).
+  primary_rule: eq_any
+  # v4 sensitivity rule "same span", stated before any v4 run.
+  span_overlap_min_share: 0.5
+  span_overlap_min_words: 5
+  # Near-leak flag: share of a withheld quote's content words that also occur in the
+  # finding block the model is shown (title, topic, explanation).
+  near_leak_token_share: 0.8
+  # Quotes shorter than this are not checked for literal leaks (v3 used 40). v4 checks
+  # every quote of 20 characters or more.
+  leak_min_quote_chars: 20
+
+confidence:
+  # Token-probability confidence of the q1 answer. Primary: geometric mean probability
+  # of the answer tokens. Secondary: joint probability, minimum token probability.
+  token_prob_primary: geo_mean
+  reliability_bins: 10
+  bootstrap_reps: 2000
+  bootstrap_seed: 20261112
+
+sampling:
+  # Off. The census fits the budget (docs/v4/RQ2_V4_DESIGN.md, cost section). If it is
+  # switched on, the runner draws a seeded sample stratified by service and grade and
+  # records the draw in plan.json.
+  enabled: false
+  per_arm_items: 400
+  seed: 20261112
+
+# v3 sources for the side-by-side columns of the report.
+v3:
+  interviews_dir: DATA_ROOT/experiments/stage2_v3
+  aggregate: results/v3/v3_aggregate.json
+  runs:
+    e2b-zs: DATA_ROOT/experiments/zero_shot/v2_v3-e2b-zs_0818_1134
+    e4b-zs: DATA_ROOT/experiments/zero_shot/v2_v3-e4b-zs_0818_1135
+    g327b-zs: DATA_ROOT/experiments/zero_shot/v2_v3-g327b-zs_0818_1106
+    31b-zs: DATA_ROOT/experiments/zero_shot/v2_v3-31b-zs_0818_1107
+
+# Module A outputs (the analysis script's defaults).
+results_json: results/v4/rq2/A_reidentification.json
+report_md: docs/v4/rq2/A_REIDENTIFICATION.md
+
+# ---------------------------------------------------------------------------
+# The five RQ2 modules (docs/v4/rq2/README.md). Each can be run, rerun or dropped on its
+# own; outputs go to <out_root>/<letter>/<arm>/<run_id>/.
+# ---------------------------------------------------------------------------
+modules:
+  A:
+    name: reidentification
+    # Cross-model control (Binder et al. design): a different local model answers q1 on a
+    # seeded sample of this arm's items. Gemma-4 arms are answered by Gemma-3 27B (another
+    # family); Gemma-3 27B is answered by Gemma-4 31B.
+    cross_model_answerer: {e2b-zs: g327b-zs, e4b-zs: g327b-zs, moe-zs: g327b-zs,
+                           31b-zs: g327b-zs, g327b-zs: 31b-zs}
+    cross_model_items_per_protocol: 300
+  B:
+    name: challenge
+    results_json: results/v4/rq2/B_challenge.json
+    report_md: docs/v4/rq2/B_CHALLENGE.md
+    prompt: prompts/rq2_v4/b_challenge.txt
+    reasons: prompts/rq2_v4/b_reasons.yaml
+    max_new_tokens: 512
+    # Delivered findings. Conditions i and iv: a seeded sample stratified by service and
+    # grade. Condition ii: matched findings whose grade differs from the volunteer grade.
+    # Condition iii: matched findings whose grade equals it. Each capped at this many.
+    items_per_condition: 150
+    seed: 20261112
+  C:
+    name: document_edit
+    results_json: results/v4/rq2/C_document_edit.json
+    report_md: docs/v4/rq2/C_DOCUMENT_EDIT.md
+    # Stage A candidates, seeded and stratified by grade and service.
+    items: 300
+    seed: 20261112
+    # Sentences of context on each side of the cited sentences in the "keep only" edit.
+    keep_context_sentences: 1
+    # A control sentence is uncited and within this relative length of the cited span.
+    control_length_tolerance: 0.3
+    # Stage A output cap: the RQ1 run's own generation.stage_a_max_tokens (read from the
+    # run), so the edited documents are extracted exactly as the original was.
+    logprobs_top_k: 5
+  D:
+    name: repeat
+    results_json: results/v4/rq2/D_repeat.json
+    report_md: docs/v4/rq2/D_REPEAT.md
+  E:
+    name: rule_naming
+    results_json: results/v4/rq2/E_rule_naming.json
+    report_md: docs/v4/rq2/E_RULE_NAMING.md
+    prompt: prompts/rq2_v4/e_case.txt
+    coder_prompt: prompts/rq2_v4/e_reason_code.txt
+    max_new_tokens: 256
+    # The whole case list is shown when prompt plus cap fits this many tokens; otherwise
+    # the top retrieve_k cases by MiniLM similarity to the finding are shown, and the row
+    # records that it was a retrieved list.
+    case_list_max_tokens: 40000
+    retrieve_k: 30
+    double_code_items: 100
+    seed: 20261112

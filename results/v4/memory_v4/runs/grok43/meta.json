@@ -1,0 +1,17 @@
+{
+ "model_config": "v4/models/api_grok43.yaml",
+ "max_tokens": 4096,
+ "seed": 20261117,
+ "n_services": 25,
+ "n_points": 697,
+ "n_items": 197,
+ "usage": {
+  "model": "grok-4.3",
+  "n_calls": 1839,
+  "prompt_tokens": 521529,
+  "completion_tokens": 26307,
+  "reasoning_tokens": 1131837,
+  "transport_errors": 0,
+  "is_reasoning": false
+ }
+}

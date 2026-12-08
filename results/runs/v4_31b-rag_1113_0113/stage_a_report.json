@@ -1,0 +1,42 @@
+{
+  "run_id": "v4_31b-rag_1113_0113",
+  "arm": "rag",
+  "model": "gemma-4-31b-it-bf16-vllm",
+  "provider": "vllm",
+  "prompt": "prompts/stage_a/v4_extract.txt",
+  "chunking": "legal_structure",
+  "split": "data/evaluation_set/test.parquet",
+  "documents": 73,
+  "services": 25,
+  "v4_manifest_parity": {
+    "pass": true,
+    "message": "V4 PASS: 73 chunks all accounted for (73 candidates)"
+  },
+  "v16_yield": {
+    "pass": true,
+    "message": "V16 PASS: 904 candidates from 73 chunks, 0 failures (0.0%)"
+  },
+  "chunks": 73,
+  "candidates": 904,
+  "parse_failures": 0,
+  "empty_but_valid": 0,
+  "short_titles": 35,
+  "candidates_per_chunk": 12.38,
+  "quote_verified": 848,
+  "unparsed_judgments": 0,
+  "wall_clock_s": 739.1,
+  "output_cap": 16384,
+  "truncated_responses": 0,
+  "partial_chunks": 0,
+  "first_object_only_chunks": 0,
+  "blocked_responses": 0,
+  "context_overflow": 0,
+  "output_cap_clipped_by_window": 0,
+  "objects_dropped_missing_keys": 0,
+  "malformed_json_objects_skipped": 0,
+  "finish_reasons": {
+    "stop": 73
+  },
+  "raw_responses_file": "raw_responses.jsonl",
+  "replayed_from_raw_responses": 0
+}
